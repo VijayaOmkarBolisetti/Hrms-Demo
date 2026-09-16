@@ -1,0 +1,93 @@
+{
+  "defaultOrganizationId": "org-platform",
+  "organizations": {
+    "org-platform": {
+      "incomeTax": {
+        "pan": "PLTFR5678B",
+        "tan": "HYDE98765B",
+        "tanCircleNumber": "54321",
+        "citLocation": "HYDERABAD"
+      },
+      "pf": {
+        "registrationNumber": "TSHYD9876543210",
+        "registrationDate": "15 Jan 2020"
+      },
+      "esi": {
+        "registrationNumber": "31009876543210987",
+        "registrationDate": "15 Jan 2020"
+      },
+      "pt": {
+        "telangana": {
+          "establishmentId": "36987654321",
+          "registrationDate": "01 Jun 2020"
+        }
+      }
+    },
+    "org-platform": {
+      "incomeTax": {
+        "pan": "AABCR1234D",
+        "tan": "HYDR12345D",
+        "tanCircleNumber": "11223",
+        "citLocation": "HYDERABAD"
+      },
+      "pf": {
+        "registrationNumber": "TSRDT1234567000",
+        "registrationDate": "01 Apr 2024"
+      },
+      "esi": {
+        "registrationNumber": "31001234567890001",
+        "registrationDate": "01 Apr 2024"
+      },
+      "pt": {
+        "telangana": {
+          "establishmentId": "36123456789",
+          "registrationDate": "01 Apr 2024"
+        }
+      }
+    },
+    "org-stelz": {
+      "incomeTax": {
+        "pan": "AABCS5678E",
+        "tan": "BLRS56789E",
+        "tanCircleNumber": "22334",
+        "citLocation": "BENGALURU"
+      },
+      "pf": {
+        "registrationNumber": "KNSTZ5678901000",
+        "registrationDate": "01 May 2024"
+      },
+      "esi": {
+        "registrationNumber": "31005678901230002",
+        "registrationDate": "01 May 2024"
+      },
+      "pt": {
+        "karnataka": {
+          "establishmentId": "56123456789",
+          "registrationDate": "01 May 2024"
+        }
+      }
+    },
+    "org-stocknavii": {
+      "incomeTax": {
+        "pan": "AABCN9012F",
+        "tan": "MUMN90123F",
+        "tanCircleNumber": "33445",
+        "citLocation": "MUMBAI"
+      },
+      "pf": {
+        "registrationNumber": "MHSNV9012345000",
+        "registrationDate": "01 Jun 2024"
+      },
+      "esi": {
+        "registrationNumber": "31009012345670003",
+        "registrationDate": "01 Jun 2024"
+      },
+      "pt": {
+        "maharashtra": {
+          "establishmentId": "27123456789",
+          "registrationDate": "01 Jun 2024"
+        }
+      }
+    }
+  }
+}

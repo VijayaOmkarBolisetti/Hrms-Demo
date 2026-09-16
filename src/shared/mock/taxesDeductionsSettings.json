@@ -1,0 +1,312 @@
+{
+  "copy": {
+    "learnHowDrawerTitle": "IT declaration settings",
+    "learnHowDrawerDescription": "Configure when employees can submit IT declarations and how approvals work.",
+    "learnHowPoints": [
+      "Set a monthly declaration window (e.g. 1st to 22nd) for all employees.",
+      "Define a financial year cut-off date after which declaration changes need approval.",
+      "New joiners after the FY cut-off get a grace period (days from joining or a fixed date).",
+      "Enable reminder emails so admins and employees are notified on pending approvals.",
+      "Use employee-level overrides to lock or unlock declaration for specific people."
+    ],
+    "incomeTaxTab": "Income Tax",
+    "professionalTaxTab": "Professional Tax",
+    "incomeTaxBannerPrefix": "Quickly update IT declaration cut-off dates and control employee submissions—",
+    "incomeTaxBannerLink": "learn how!",
+    "itDueDateModalTitle": "Income Tax Declaration Due Dates",
+    "itDueDateSectionTitle": "IT declarations due date",
+    "manageItEmployeeLevel": "Manage IT declaration due date on employee level",
+    "forAllEmployees": "For all Employees",
+    "forJoiningAfterCutoff": "For employees joining after the Financial Year cut-off date",
+    "declareFromTemplate": "Employees can declare from {fromDay} to {toDay} of every month but before the cutoff date in the financial year.",
+    "fyCutoffTemplate": "Cutoff date for declaration changes in financial year is {month} {day}",
+    "joiningDeclareTemplate": "Employees can declare upto {days} days within date of joining, or by {month} {day}, whichever is earlier.",
+    "approvalRequired": "Approval is required for IT declaration",
+    "allowAfterJan22": "Allow employee to submit IT Declaration after Jan 22",
+    "approvalAfterJan22": "Required Approval of any changes in IT declaration submitted after Jan 22",
+    "reminderEmails": "Enable Declaration Reminder Emails",
+    "reminderEmailsHint": "A reminder email awaiting approval will be sent to the administrator and an approval/rejection email will be sent to the employee.",
+    "proofSectionTitle": "IT Declaration proof submission",
+    "manageProofEmployeeLevel": "Manage Proof submission due date on employee level",
+    "proofRequired": "Employees are required to submit proof of IT declaration",
+    "proofDueTemplate": "IT declaration Proof submission by employees are due on {month} {day} of the Financial Year.",
+    "itEmployeeDrawerTitle": "Manage IT declaration due date on employee level",
+    "itEmployeeDrawerDescription": "Here you can lock or unlock IT declaration submission for individual employee or in bulk.",
+    "itEmployeeBanner": "All the employees can submit IT declarations from 1st to 22nd of every month until the cut off date of 22 Jan 2027. Any change on employee level will override the monthly due date.",
+    "unlockDeclaration": "Unlock Declaration Submission",
+    "lockDeclaration": "Lock Declaration Submission",
+    "proofEmployeeDrawerTitle": "Manage proof submission due date on employee level",
+    "proofEmployeeDrawerDescription": "Here you can lock or unlock proof submission window for individual employee or in bulk.",
+    "proofEmployeeBanner": "Proof submission is disabled for the selected pay group.",
+    "unlockProof": "Unlock Proof Submission",
+    "lockProof": "Lock Proof Submission",
+    "taxRegimeModalTitle": "Update Tax Regime Settings",
+    "taxRegimeBanner": "As proposed in the Union Budget 2023, new tax regime is the default regime for all individuals from FY 2023-24 onwards.",
+    "changeTaxRegime": "Change Tax Regime",
+    "allowChangeRegime": "Allow employees to change their tax regime",
+    "existingEmployeeCutoff": "Cutoff date in FY, to change the tax regime is",
+    "newEmployeeRule": "days within date of joining, or by",
+    "newEmployeeRuleSuffix": ", whichever is earlier.",
+    "investmentModalTitle": "Update Visibility of Investment Deductions",
+    "investmentBanner": "Any changes made to the visibility of deductions will be applied from current financial year to all future years, unless changed.",
+    "investmentSubtitle": "Visibility of Investment Deductions",
+    "investmentDescription": "You can toggle the visibility of declarations or sections under chapter VI(A) from 123/80C to 154/80U here.",
+    "hideDeductions": "Hide Deductions",
+    "showDeductions": "Show Deductions",
+    "selectedCount": "{selected} of {total} selected",
+    "filterSection": "Section",
+    "filterVisibility": "Visibility",
+    "searchPlaceholder": "Search",
+    "visible": "Visible",
+    "hidden": "Hidden",
+    "filterAllLabel": "All",
+    "filingDetailsLink": "Filing details",
+    "actions": {
+      "lock": "Lock",
+      "unlock": "Unlock",
+      "na": "NA"
+    },
+    "employeeLevelColumns": {
+      "employee": "Employee",
+      "joiningDate": "Joining Date",
+      "employmentStatus": "Employment Status",
+      "department": "Department",
+      "location": "Location",
+      "status": "Status",
+      "lastDateDeclaration": "Last Date To Declare",
+      "lastDateProof": "Last Date For Proof Submission",
+      "actions": "Actions"
+    },
+    "employeeLevelFilters": [
+      "Department",
+      "Location"
+    ],
+    "contextMenuActions": {
+      "Update IT Declaration Due Date": "it-due-date",
+      "Update Tax Regime": "tax-regime",
+      "Update Visibility of Investment Deductions": "investment-visibility"
+    }
+  },
+  "summaryDisplay": {
+    "itDeclarationsTitle": "IT Declarations due date",
+    "monthlyDeclarationWindow": "Monthly Declaration Window",
+    "itDueWindowValue": "1st to 22nd of every month",
+    "fyyCutOffDate": "Financial Year (FY) Cut-off Date",
+    "itFyCutoffValue": "22nd January",
+    "forEmployeesJoiningAfter": "For employees joining after the FY Cut-off date",
+    "itJoiningRule": "30 days from Date of Joining, or by 22nd February (whichever is earlier)",
+    "itRequiresApprovalBefore": "Requires approval for any IT Declaration submitted before Jan 22",
+    "itRequiresApprovalAfter": "Requires approval for any IT Declaration submitted after Jan 22",
+    "itReminderEmails": "Reminder emails are enabled",
+    "itProofSubmissionTitle": "IT Declaration proof submission",
+    "itProofSubmissionRule": "Proof submission is required while adding investment declarations",
+    "taxRegimeTitle": "Tax Regime",
+    "employeesAllowedChangeRegime": "Employees Allowed to Change Regime",
+    "taxRegimeAllowedValue": "Yes",
+    "taxRegimeCutoffDate": "Cut-Off Date",
+    "taxRegimeCutoffValue": "22nd January",
+    "taxRegimeDueRule": "30 days from Date of Joining, or by 22nd February (whichever is earlier)",
+    "ptEnabledTitle": "Professional Tax (PT) is Enabled",
+    "ptMaxLimit": "The maximum limit of Professional Tax (PT) is INR 2,500 exempted under Section 16(iii)",
+    "ptFilingNotePrefix": "To configure/update the PT registration details, mapping of states and view statutory slabs please navigate to ",
+    "ptFilingNoteSuffix": " section."
+  },
+  "monthOptions": [
+    {
+      "label": "Jan",
+      "value": "Jan"
+    },
+    {
+      "label": "Feb",
+      "value": "Feb"
+    },
+    {
+      "label": "Mar",
+      "value": "Mar"
+    },
+    {
+      "label": "Apr",
+      "value": "Apr"
+    },
+    {
+      "label": "May",
+      "value": "May"
+    },
+    {
+      "label": "Jun",
+      "value": "Jun"
+    },
+    {
+      "label": "Jul",
+      "value": "Jul"
+    },
+    {
+      "label": "Aug",
+      "value": "Aug"
+    },
+    {
+      "label": "Sep",
+      "value": "Sep"
+    },
+    {
+      "label": "Oct",
+      "value": "Oct"
+    },
+    {
+      "label": "Nov",
+      "value": "Nov"
+    },
+    {
+      "label": "Dec",
+      "value": "Dec"
+    }
+  ],
+  "dayOptions": [
+    {
+      "label": "1",
+      "value": "1"
+    },
+    {
+      "label": "15",
+      "value": "15"
+    },
+    {
+      "label": "22",
+      "value": "22"
+    },
+    {
+      "label": "28",
+      "value": "28"
+    },
+    {
+      "label": "30",
+      "value": "30"
+    },
+    {
+      "label": "31",
+      "value": "31"
+    }
+  ],
+  "itDeclarationDefaults": {
+    "fromDay": "1",
+    "toDay": "22",
+    "fyCutoffMonth": "Jan",
+    "fyCutoffDay": "22",
+    "joiningDays": "30",
+    "joiningCutoffMonth": "Feb",
+    "joiningCutoffDay": "22",
+    "approvalRequired": false,
+    "allowAfterJan22": true,
+    "approvalAfterJan22": true,
+    "reminderEmails": true,
+    "proofRequired": false,
+    "proofDueMonth": "Jan",
+    "proofDueDay": "22"
+  },
+  "taxRegimeDefaults": {
+    "allowChange": true,
+    "existingCutoffMonth": "Jan",
+    "existingCutoffDay": "22",
+    "newJoiningDays": "30",
+    "newJoiningMonth": "Feb",
+    "newJoiningDay": "22"
+  },
+  "employeeLevelSource": {
+    "employeeIds": [
+      "emp-024",
+      "emp-025",
+      "emp-023",
+      "emp-026"
+    ],
+    "subDepartmentDefault": "Not Available",
+    "employmentStatusMap": {
+      "Active": "Working",
+      "Probation": "Working",
+      "Inactive": "Inactive"
+    },
+    "declarationDefaults": {
+      "status": "Unlocked",
+      "lastDate": "22 Jul 2026"
+    },
+    "declarationOverrides": {},
+    "proofDefaults": {
+      "status": "NA",
+      "lastDate": "NA",
+      "action": "NA"
+    },
+    "proofOverrides": {}
+  },
+  "investmentDeductions": [
+    {
+      "id": "ded-1",
+      "section": "123 (Formerly 80C)",
+      "name": "PPF",
+      "maxLimit": "INR 1,50,000",
+      "visible": true
+    },
+    {
+      "id": "ded-2",
+      "section": "123 (Formerly 80C)",
+      "name": "Senior Citizen Savings Scheme",
+      "maxLimit": "INR 1,50,000",
+      "visible": true
+    },
+    {
+      "id": "ded-3",
+      "section": "123 (Formerly 80C)",
+      "name": "Housing loan (Principal)",
+      "maxLimit": "INR 1,50,000",
+      "visible": true
+    },
+    {
+      "id": "ded-4",
+      "section": "123 (Formerly 80C)",
+      "name": "Mutual Fund",
+      "maxLimit": "INR 1,50,000",
+      "visible": true
+    },
+    {
+      "id": "ded-5",
+      "section": "123 (Formerly 80C)",
+      "name": "National Saving Certificate",
+      "maxLimit": "INR 1,50,000",
+      "visible": true
+    },
+    {
+      "id": "ded-6",
+      "section": "123 (Formerly 80C)",
+      "name": "Unit Link Insurance Plan",
+      "maxLimit": "INR 1,50,000",
+      "visible": true
+    },
+    {
+      "id": "ded-7",
+      "section": "123 (Formerly 80C)",
+      "name": "Life Insurance Policy",
+      "maxLimit": "INR 1,50,000",
+      "visible": true
+    }
+  ],
+  "investmentFilterOptions": {
+    "section": [
+      {
+        "label": "All",
+        "value": "all"
+      }
+    ],
+    "visibility": [
+      {
+        "label": "All",
+        "value": "all"
+      },
+      {
+        "label": "Visible",
+        "value": "visible"
+      },
+      {
+        "label": "Hidden",
+        "value": "hidden"
+      }
+    ]
+  }
+}

@@ -1,0 +1,820 @@
+{
+  "educationByEmployee": {
+    "emp-000": [
+      {
+        "id": "edu-000",
+        "degree": "MBA",
+        "institution": "ISB Hyderabad",
+        "field": "Technology Management",
+        "startYear": "2006",
+        "endYear": "2008",
+        "grade": "Distinction"
+      }
+    ],
+    "emp-023": [
+      {
+        "id": "edu-023",
+        "degree": "MBA",
+        "institution": "XLRI Jamshedpur",
+        "field": "Human Resource Management",
+        "startYear": "2009",
+        "endYear": "2011",
+        "grade": "First Class"
+      }
+    ],
+    "emp-024": [
+      {
+        "id": "edu-024",
+        "degree": "M.Sc",
+        "institution": "University of Hyderabad",
+        "field": "Statistics",
+        "startYear": "2014",
+        "endYear": "2016",
+        "grade": "8.4 CGPA"
+      }
+    ],
+    "emp-025": [
+      {
+        "id": "edu-025",
+        "degree": "B.Sc",
+        "institution": "Christ University",
+        "field": "Economics & Analytics",
+        "startYear": "2011",
+        "endYear": "2014",
+        "grade": "8.2 CGPA"
+      }
+    ],
+    "emp-026": [
+      {
+        "id": "edu-026",
+        "degree": "PGDM",
+        "institution": "IMT Ghaziabad",
+        "field": "HR & Operations",
+        "startYear": "2010",
+        "endYear": "2012",
+        "grade": "First Class"
+      }
+    ],
+    "emp-027": [
+      {
+        "id": "edu-027",
+        "degree": "B.E.",
+        "institution": "RV College of Engineering",
+        "field": "Industrial Engineering",
+        "startYear": "2009",
+        "endYear": "2013",
+        "grade": "First Class"
+      }
+    ],
+    "emp-028": [
+      {
+        "id": "edu-028",
+        "degree": "BBA",
+        "institution": "Jain University",
+        "field": "Operations Management",
+        "startYear": "2014",
+        "endYear": "2017",
+        "grade": "7.9 CGPA"
+      }
+    ],
+    "emp-029": [
+      {
+        "id": "edu-029",
+        "degree": "MBA",
+        "institution": "NMIMS Mumbai",
+        "field": "HR & Compliance",
+        "startYear": "2011",
+        "endYear": "2013",
+        "grade": "Distinction"
+      }
+    ],
+    "emp-030": [
+      {
+        "id": "edu-030",
+        "degree": "B.Tech",
+        "institution": "IIT Bombay",
+        "field": "Computer Science",
+        "startYear": "2010",
+        "endYear": "2014",
+        "grade": "8.7 CGPA"
+      }
+    ],
+    "emp-031": [
+      {
+        "id": "edu-031",
+        "degree": "B.Com",
+        "institution": "HR College Mumbai",
+        "field": "Finance",
+        "startYear": "2015",
+        "endYear": "2018",
+        "grade": "First Class"
+      }
+    ]
+  },
+  "experienceByEmployee": {
+    "emp-000": [
+      {
+        "id": "exp-000",
+        "company": "CloudForge Systems",
+        "title": "Director of Customer Success",
+        "startDate": "2012-03",
+        "endDate": "2019-12",
+        "description": "Scaled multi-tenant SaaS customer operations across APAC."
+      }
+    ],
+    "emp-023": [
+      {
+        "id": "exp-023",
+        "company": "InsightWorks Analytics",
+        "title": "HR Business Partner",
+        "startDate": "2011-08",
+        "endDate": "2017-03",
+        "description": "Owned talent programs for research and consulting teams."
+      }
+    ],
+    "emp-024": [
+      {
+        "id": "exp-024",
+        "company": "Pulse Research Lab",
+        "title": "Junior Analyst",
+        "startDate": "2016-08",
+        "endDate": "2021-08",
+        "description": "Delivered industry research packs for enterprise clients."
+      }
+    ],
+    "emp-025": [
+      {
+        "id": "exp-025",
+        "company": "Northline Insights",
+        "title": "Analyst",
+        "startDate": "2014-07",
+        "endDate": "2022-02",
+        "description": "Built recurring research reports and client dashboards."
+      }
+    ],
+    "emp-026": [
+      {
+        "id": "exp-026",
+        "company": "Urban Mobility Co",
+        "title": "People Operations Lead",
+        "startDate": "2012-09",
+        "endDate": "2019-07",
+        "description": "Ran field-force hiring and attendance programs."
+      }
+    ],
+    "emp-027": [
+      {
+        "id": "exp-027",
+        "company": "ParkSmart India",
+        "title": "Operations Supervisor",
+        "startDate": "2013-08",
+        "endDate": "2020-10",
+        "description": "Managed multi-site parking operations in Bengaluru."
+      }
+    ],
+    "emp-028": [
+      {
+        "id": "exp-028",
+        "company": "CityLot Services",
+        "title": "Coordinator",
+        "startDate": "2017-06",
+        "endDate": "2022-12",
+        "description": "Handled customer escalations and site rostering."
+      }
+    ],
+    "emp-029": [
+      {
+        "id": "exp-029",
+        "company": "FinServe HR Partners",
+        "title": "HR Manager",
+        "startDate": "2013-05",
+        "endDate": "2021-04",
+        "description": "Led compliance and workforce planning for fintech clients."
+      }
+    ],
+    "emp-030": [
+      {
+        "id": "exp-030",
+        "company": "TradeStack Labs",
+        "title": "Associate Product Manager",
+        "startDate": "2014-08",
+        "endDate": "2022-06",
+        "description": "Shipped trading workflow tools for retail investors."
+      }
+    ],
+    "emp-031": [
+      {
+        "id": "exp-031",
+        "company": "MarketPulse Desk",
+        "title": "Research Associate",
+        "startDate": "2018-07",
+        "endDate": "2024-01",
+        "description": "Supported equity research and desk analytics."
+      }
+    ]
+  },
+  "documentsByEmployee": {
+    "emp-000": [
+      {
+        "id": "doc-emp-000-pan",
+        "name": "PAN Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2020-01-15",
+        "size": "1.1 MB",
+        "status": "Verified"
+      },
+      {
+        "id": "doc-emp-000-aadhaar",
+        "name": "Aadhaar Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2020-01-15",
+        "size": "1.3 MB",
+        "status": "Verified"
+      }
+    ],
+    "emp-023": [
+      {
+        "id": "doc-emp-023-pan",
+        "name": "PAN Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2017-04-10",
+        "size": "1.1 MB",
+        "status": "Verified"
+      },
+      {
+        "id": "doc-emp-023-aadhaar",
+        "name": "Aadhaar Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2017-04-10",
+        "size": "1.3 MB",
+        "status": "Verified"
+      }
+    ],
+    "emp-024": [
+      {
+        "id": "doc-emp-024-pan",
+        "name": "PAN Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2021-09-01",
+        "size": "1.1 MB",
+        "status": "Verified"
+      },
+      {
+        "id": "doc-emp-024-aadhaar",
+        "name": "Aadhaar Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2021-09-01",
+        "size": "1.3 MB",
+        "status": "Verified"
+      }
+    ],
+    "emp-025": [
+      {
+        "id": "doc-emp-025-pan",
+        "name": "PAN Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2022-03-15",
+        "size": "1.1 MB",
+        "status": "Verified"
+      },
+      {
+        "id": "doc-emp-025-aadhaar",
+        "name": "Aadhaar Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2022-03-15",
+        "size": "1.3 MB",
+        "status": "Verified"
+      }
+    ],
+    "emp-026": [
+      {
+        "id": "doc-emp-026-pan",
+        "name": "PAN Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2019-08-01",
+        "size": "1.1 MB",
+        "status": "Verified"
+      },
+      {
+        "id": "doc-emp-026-aadhaar",
+        "name": "Aadhaar Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2019-08-01",
+        "size": "1.3 MB",
+        "status": "Verified"
+      }
+    ],
+    "emp-027": [
+      {
+        "id": "doc-emp-027-pan",
+        "name": "PAN Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2020-11-10",
+        "size": "1.1 MB",
+        "status": "Verified"
+      },
+      {
+        "id": "doc-emp-027-aadhaar",
+        "name": "Aadhaar Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2020-11-10",
+        "size": "1.3 MB",
+        "status": "Verified"
+      }
+    ],
+    "emp-028": [
+      {
+        "id": "doc-emp-028-pan",
+        "name": "PAN Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2023-01-16",
+        "size": "1.1 MB",
+        "status": "Verified"
+      },
+      {
+        "id": "doc-emp-028-aadhaar",
+        "name": "Aadhaar Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2023-01-16",
+        "size": "1.3 MB",
+        "status": "Verified"
+      }
+    ],
+    "emp-029": [
+      {
+        "id": "doc-emp-029-pan",
+        "name": "PAN Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2021-05-03",
+        "size": "1.1 MB",
+        "status": "Verified"
+      },
+      {
+        "id": "doc-emp-029-aadhaar",
+        "name": "Aadhaar Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2021-05-03",
+        "size": "1.3 MB",
+        "status": "Verified"
+      }
+    ],
+    "emp-030": [
+      {
+        "id": "doc-emp-030-pan",
+        "name": "PAN Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2022-07-18",
+        "size": "1.1 MB",
+        "status": "Verified"
+      },
+      {
+        "id": "doc-emp-030-aadhaar",
+        "name": "Aadhaar Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2022-07-18",
+        "size": "1.3 MB",
+        "status": "Verified"
+      }
+    ],
+    "emp-031": [
+      {
+        "id": "doc-emp-031-pan",
+        "name": "PAN Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2024-02-05",
+        "size": "1.1 MB",
+        "status": "Verified"
+      },
+      {
+        "id": "doc-emp-031-aadhaar",
+        "name": "Aadhaar Card",
+        "type": "Identity Proof",
+        "uploadedOn": "2024-02-05",
+        "size": "1.3 MB",
+        "status": "Verified"
+      }
+    ]
+  },
+  "bankByEmployee": {
+    "emp-000": {
+      "accountHolder": "Vasanthi Rao",
+      "accountNumber": "XXXXXX4000",
+      "bankName": "State Bank of India",
+      "ifsc": "SBIN0004567",
+      "branch": "Hyderabad",
+      "accountType": "Salary Account"
+    },
+    "emp-023": {
+      "accountHolder": "Sneha Reddy",
+      "accountNumber": "XXXXXX4001",
+      "bankName": "Axis Bank",
+      "ifsc": "UTIB0003456",
+      "branch": "Hyderabad",
+      "accountType": "Salary Account"
+    },
+    "emp-024": {
+      "accountHolder": "Karthik Iyer",
+      "accountNumber": "XXXXXX4002",
+      "bankName": "Axis Bank",
+      "ifsc": "UTIB0003456",
+      "branch": "Hyderabad",
+      "accountType": "Salary Account"
+    },
+    "emp-025": {
+      "accountHolder": "Divya Nair",
+      "accountNumber": "XXXXXX4003",
+      "bankName": "Axis Bank",
+      "ifsc": "UTIB0003456",
+      "branch": "Hyderabad",
+      "accountType": "Salary Account"
+    },
+    "emp-026": {
+      "accountHolder": "Priya Menon",
+      "accountNumber": "XXXXXX4004",
+      "bankName": "HDFC Bank",
+      "ifsc": "HDFC0001234",
+      "branch": "Bengaluru",
+      "accountType": "Salary Account"
+    },
+    "emp-027": {
+      "accountHolder": "Arjun Rao",
+      "accountNumber": "XXXXXX4005",
+      "bankName": "HDFC Bank",
+      "ifsc": "HDFC0001234",
+      "branch": "Bengaluru",
+      "accountType": "Salary Account"
+    },
+    "emp-028": {
+      "accountHolder": "Lakshmi Patel",
+      "accountNumber": "XXXXXX4006",
+      "bankName": "HDFC Bank",
+      "ifsc": "HDFC0001234",
+      "branch": "Bengaluru",
+      "accountType": "Salary Account"
+    },
+    "emp-029": {
+      "accountHolder": "Meera Kapoor",
+      "accountNumber": "XXXXXX4007",
+      "bankName": "ICICI Bank",
+      "ifsc": "ICIC0002345",
+      "branch": "Mumbai",
+      "accountType": "Salary Account"
+    },
+    "emp-030": {
+      "accountHolder": "Aditya Shah",
+      "accountNumber": "XXXXXX4008",
+      "bankName": "ICICI Bank",
+      "ifsc": "ICIC0002345",
+      "branch": "Mumbai",
+      "accountType": "Salary Account"
+    },
+    "emp-031": {
+      "accountHolder": "Ishaan Verma",
+      "accountNumber": "XXXXXX4009",
+      "bankName": "ICICI Bank",
+      "ifsc": "ICIC0002345",
+      "branch": "Mumbai",
+      "accountType": "Salary Account"
+    }
+  },
+  "profileTimeline": [
+    {
+      "id": "profile-event-001",
+      "title": "Profile verified",
+      "description": "KYC and employment records verified by People Operations.",
+      "date": "2026-07-09",
+      "status": "success"
+    },
+    {
+      "id": "profile-event-002",
+      "title": "Emergency contact updated",
+      "description": "Emergency contact details were reviewed and updated.",
+      "date": "2026-06-18",
+      "status": "info"
+    },
+    {
+      "id": "profile-event-003",
+      "title": "Performance review completed",
+      "description": "FY26 annual review shared with the employee.",
+      "date": "2026-04-22",
+      "status": "brand"
+    },
+    {
+      "id": "profile-event-004",
+      "title": "Role confirmation",
+      "description": "Employment confirmation completed after probation.",
+      "date": "2022-02-16",
+      "status": "success"
+    }
+  ],
+  "notesByEmployee": {
+    "emp-000": [
+      {
+        "id": "note-000",
+        "author": "Board",
+        "date": "2026-01-10",
+        "note": "Platform owner for Eficens tenant operations.",
+        "visibility": "HR"
+      }
+    ],
+    "emp-023": [
+      {
+        "id": "note-023",
+        "author": "Board of Directors",
+        "date": "2025-12-01",
+        "note": "Primary org admin for Eficens.",
+        "visibility": "HR"
+      }
+    ],
+    "emp-024": [
+      {
+        "id": "note-024",
+        "author": "Sneha Reddy",
+        "date": "2026-07-02",
+        "note": "Strong research delivery and client-ready reports.",
+        "visibility": "Manager"
+      }
+    ],
+    "emp-026": [
+      {
+        "id": "note-026",
+        "author": "Board of Directors",
+        "date": "2025-11-15",
+        "note": "Primary org admin for STELZ.",
+        "visibility": "HR"
+      }
+    ],
+    "emp-027": [
+      {
+        "id": "note-027",
+        "author": "Priya Menon",
+        "date": "2026-06-20",
+        "note": "Reliable site operations lead for Bengaluru network.",
+        "visibility": "Manager"
+      }
+    ],
+    "emp-029": [
+      {
+        "id": "note-029",
+        "author": "Board of Directors",
+        "date": "2025-10-20",
+        "note": "Primary org admin for Stock Navii.",
+        "visibility": "HR"
+      }
+    ],
+    "emp-030": [
+      {
+        "id": "note-030",
+        "author": "Meera Kapoor",
+        "date": "2026-07-05",
+        "note": "Driving Wealth App roadmap with strong stakeholder alignment.",
+        "visibility": "Manager"
+      }
+    ]
+  },
+  "payrollAnalytics": {
+    "sliceColors": [
+      "#6366f1",
+      "#22c55e",
+      "#f59e0b",
+      "#ec4899",
+      "#06b6d4",
+      "#8b5cf6"
+    ],
+    "costPerEmployee": 42000,
+    "byOrganization": {
+      "org-platform": {
+        "projects": {
+          "all": [
+            {
+              "name": "Basic Salary",
+              "amountInr": 694400
+            },
+            {
+              "name": "HRA",
+              "amountInr": 309680
+            },
+            {
+              "name": "Special Allowance",
+              "amountInr": 324800
+            },
+            {
+              "name": "Employer PF & ESI",
+              "amountInr": 89180
+            },
+            {
+              "name": "TDS & Professional Tax",
+              "amountInr": 59360
+            }
+          ],
+          "proj-rdt-clinical": [
+            {
+              "name": "Basic Salary",
+              "amountInr": 436480
+            },
+            {
+              "name": "HRA",
+              "amountInr": 194656
+            },
+            {
+              "name": "Special Allowance",
+              "amountInr": 204160
+            },
+            {
+              "name": "Employer PF & ESI",
+              "amountInr": 56056
+            },
+            {
+              "name": "TDS & Professional Tax",
+              "amountInr": 37312
+            }
+          ],
+          "proj-rdt-labops": [
+            {
+              "name": "Basic Salary",
+              "amountInr": 257920
+            },
+            {
+              "name": "HRA",
+              "amountInr": 115024
+            },
+            {
+              "name": "Special Allowance",
+              "amountInr": 120640
+            },
+            {
+              "name": "Employer PF & ESI",
+              "amountInr": 33124
+            },
+            {
+              "name": "TDS & Professional Tax",
+              "amountInr": 22048
+            }
+          ]
+        },
+        "branches": [
+          {
+            "branchId": "branch-eficens-hyd",
+            "amountInr": 1480000
+          }
+        ],
+        "branchesByProject": {
+          "all": [
+            {
+              "branchId": "branch-eficens-hyd",
+              "amountInr": 1480000
+            }
+          ],
+          "proj-rdt-clinical": [
+            {
+              "branchId": "branch-eficens-hyd",
+              "amountInr": 920000
+            }
+          ],
+          "proj-rdt-labops": [
+            {
+              "branchId": "branch-eficens-hyd",
+              "amountInr": 560000
+            }
+          ]
+        }
+      },
+      "org-stelz": {
+        "projects": {
+          "all": [
+            {
+              "name": "Basic Salary",
+              "amountInr": 793600
+            },
+            {
+              "name": "HRA",
+              "amountInr": 353920
+            },
+            {
+              "name": "Special Allowance",
+              "amountInr": 371200
+            },
+            {
+              "name": "Employer PF & ESI",
+              "amountInr": 101920
+            },
+            {
+              "name": "TDS & Professional Tax",
+              "amountInr": 67840
+            }
+          ],
+          "proj-stz-elevate": [
+            {
+              "name": "Basic Salary",
+              "amountInr": 793600
+            },
+            {
+              "name": "HRA",
+              "amountInr": 353920
+            },
+            {
+              "name": "Special Allowance",
+              "amountInr": 371200
+            },
+            {
+              "name": "Employer PF & ESI",
+              "amountInr": 101920
+            },
+            {
+              "name": "TDS & Professional Tax",
+              "amountInr": 67840
+            }
+          ]
+        },
+        "branches": [
+          {
+            "branchId": "branch-stelz-blr",
+            "amountInr": 1690000
+          }
+        ],
+        "branchesByProject": {
+          "all": [
+            {
+              "branchId": "branch-stelz-blr",
+              "amountInr": 1690000
+            }
+          ],
+          "proj-stz-elevate": [
+            {
+              "branchId": "branch-stelz-blr",
+              "amountInr": 1690000
+            }
+          ]
+        }
+      },
+      "org-stocknavii": {
+        "projects": {
+          "all": [
+            {
+              "name": "Basic Salary",
+              "amountInr": 1091200
+            },
+            {
+              "name": "HRA",
+              "amountInr": 486640
+            },
+            {
+              "name": "Special Allowance",
+              "amountInr": 510400
+            },
+            {
+              "name": "Employer PF & ESI",
+              "amountInr": 140140
+            },
+            {
+              "name": "TDS & Professional Tax",
+              "amountInr": 93280
+            }
+          ],
+          "proj-snv-trading": [
+            {
+              "name": "Basic Salary",
+              "amountInr": 1091200
+            },
+            {
+              "name": "HRA",
+              "amountInr": 486640
+            },
+            {
+              "name": "Special Allowance",
+              "amountInr": 510400
+            },
+            {
+              "name": "Employer PF & ESI",
+              "amountInr": 140140
+            },
+            {
+              "name": "TDS & Professional Tax",
+              "amountInr": 93280
+            }
+          ]
+        },
+        "branches": [
+          {
+            "branchId": "branch-stocknavii-mum",
+            "amountInr": 2320000
+          }
+        ],
+        "branchesByProject": {
+          "all": [
+            {
+              "branchId": "branch-stocknavii-mum",
+              "amountInr": 2320000
+            }
+          ],
+          "proj-snv-trading": [
+            {
+              "branchId": "branch-stocknavii-mum",
+              "amountInr": 2320000
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+[
+    {
+        "label":  "Full Time",
+        "value":  "full_time",
+        "prefix":  "EFI"
+    },
+    {
+        "label":  "Consultant",
+        "value":  "consultant",
+        "prefix":  "EFI-C"
+    },
+    {
+        "label":  "Intern",
+        "value":  "intern",
+        "prefix":  "EFI-I"
+    },
+    {
+        "label":  "Manually",
+        "value":  "manual",
+        "prefix":  ""
+    }
+]

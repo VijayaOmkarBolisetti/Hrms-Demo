@@ -1,0 +1,311 @@
+{
+    "copy":  {
+                 "infoBannerPrefix":  "Want to show leave summary on payslips?",
+                 "infoBannerLink":  "Learn how to update payslip settings.",
+                 "payslipTab":  "Payslip Settings",
+                 "fullAndFinalTab":  "Full \u0026 Final Settings",
+                 "miscTab":  "Miscellaneous Settings",
+                 "payslipTitle":  "Payslip Settings",
+                 "fullAndFinalTitle":  "Full \u0026 Final Settings",
+                 "miscTitle":  "Miscellaneous Settings",
+                 "updateSettings":  "Update Settings",
+                 "previewTitle":  "Payslip Preview",
+                 "previewDescription":  "Uncertain about how payslip will appear with the current configuration?",
+                 "previewButton":  "Preview Payslip",
+                 "payslipDrawerTitle":  "Update Payslip Settings",
+                 "fullAndFinalDrawerTitle":  "Update Full \u0026 Final Settings",
+                 "miscDrawerTitle":  "Miscellaneous settings",
+                 "save":  "Save",
+                 "saveAndClose":  "Save \u0026 close",
+                 "enabled":  "Enabled",
+                 "disabled":  "Disabled",
+                 "yes":  "Yes",
+                 "no":  "No",
+                 "sections":  {
+                                  "general":  "General Settings",
+                                  "header":  "Header Customisation",
+                                  "body":  "Body Customisation",
+                                  "footer":  "Footer Customisation",
+                                  "generalPayslip":  "General Payslip Settings",
+                                  "payslipFields":  "Payslip Fields",
+                                  "separatePayments":  "Payment that are made separately from the regular salary",
+                                  "rounding":  "Rounding off of components",
+                                  "accessRestriction":  "Access Restriction to Employee\u0027s \u0027My Pay\u0027 Page",
+                                  "netPayable":  "Net Payable",
+                                  "hra":  "HRA declaration calculation and exemption",
+                                  "additionalSettings":  "Additional Settings",
+                                  "payRegisterFields":  "Pay Register Fields",
+                                  "componentRounding":  "Component rounding",
+                                  "pageRestriction":  "Page \u0026 section restriction settings",
+                                  "hraDeclarations":  "HRA Declarations",
+                                  "hraExemption":  "How do you want the HRA to be considered for Tax exemption?"
+                              },
+                 "labels":  {
+                                "passwordSettings":  "Password Settings",
+                                "payslipTemplate":  "Payslip Template",
+                                "logoAlignment":  "Company Logo Alignment",
+                                "addressVisibility":  "Address Visibility",
+                                "defaultFooterText":  "Default Footer Text",
+                                "additionalFooterText":  "Additional Footer Text",
+                                "defaultRentHra":  "Default Rent to be considered for HRA Exemption",
+                                "hraPeriod":  "Period to be considered for HRA Calculation",
+                                "considerFutureBonuses":  "Consider Future (Unpaid) Bonuses for Tax Projection",
+                                "deductTaxOnBonus":  "Deduct Complete Tax on Bonus in Month Paid",
+                                "managerHoldSalary":  "Can Reporting Manager Hold Salary",
+                                "employeeAuthorizeChanges":  "Allow Employees to Authorize Financial Changes",
+                                "roundNetPay":  "Round off monthly net pay of employees to the nearest digit",
+                                "hideMyPay":  "Hide \u0027My Pay\u0027 page from employees",
+                                "restrictNetPayable":  "Restrict Payroll process if the net payable is less than",
+                                "hraDefaultRent":  "Consider annual rent paid as INR 1,00,000 for HRA calculation in case of no declaration made by employee",
+                                "passwordDisabled":  "Disabled password protection for pay slips",
+                                "passwordEnabled":  "Enabled password protection for pay slips"
+                            },
+                 "hints":  {
+                               "roundNetPay":  "Eg: If the net pay value is 2.45 then it will be rounded to 2 and 2.65 will be rounded to 3",
+                               "pageRestriction":  "The restriction will be applied to all IP address by default. If you want to restrict for specific IP address you can add them below.",
+                               "hraDefaultRent":  "1,00,000 as annual rent paid will be considered until the cut-off date for that financial year. Employees are required to submit proof before the cut-off date.",
+                               "deductTaxOnBonus":  "Complete tax on bonus is deducted in the month it is paid"
+                           }
+             },
+    "templateOptions":  [
+                            {
+                                "label":  "Earnings, Contributions and Deductions",
+                                "value":  "earnings-contributions-deductions"
+                            }
+                        ],
+    "logoAlignmentOptions":  [
+                                 {
+                                     "label":  "Left aligned",
+                                     "value":  "left"
+                                 },
+                                 {
+                                     "label":  "Right aligned",
+                                     "value":  "right"
+                                 }
+                             ],
+    "addressVisibilityOptions":  [
+                                     {
+                                         "label":  "Legal entity address",
+                                         "value":  "legal-entity"
+                                     },
+                                     {
+                                         "label":  "Branch address",
+                                         "value":  "branch"
+                                     }
+                                 ],
+    "hraPeriodOptions":  [
+                             {
+                                 "label":  "Month On Month",
+                                 "value":  "month-on-month"
+                             },
+                             {
+                                 "label":  "Annual",
+                                 "value":  "annual"
+                             }
+                         ],
+    "netPayableBasisOptions":  [
+                                   {
+                                       "label":  "Gross",
+                                       "value":  "gross"
+                                   },
+                                   {
+                                       "label":  "CTC",
+                                       "value":  "ctc"
+                                   }
+                               ],
+    "componentRoundingOptions":  [
+                                     {
+                                         "label":  "Monthly value of components are not rounded off.",
+                                         "value":  "no-round"
+                                     },
+                                     {
+                                         "label":  "Monthly net pay of employees is rounded off to the nearest digit.",
+                                         "value":  "round-net"
+                                     }
+                                 ],
+    "miscDrawerRoundingOptions":  [
+                                      {
+                                          "label":  "Do not round of monthly value of components",
+                                          "value":  "no-round"
+                                      },
+                                      {
+                                          "label":  "Round monthly value of components",
+                                          "value":  "round-components"
+                                      }
+                                  ],
+    "separatePaymentOptions":  [
+                                   {
+                                       "id":  "bonuses",
+                                       "label":  "Bonuses"
+                                   },
+                                   {
+                                       "id":  "expenses",
+                                       "label":  "Expenses"
+                                   },
+                                   {
+                                       "id":  "cashAdvances",
+                                       "label":  "Cash Advances"
+                                   }
+                               ],
+    "bodyToggleOptions":  [
+                              {
+                                  "id":  "appendTaxSummary",
+                                  "label":  "Append tax calculation summary as an addendum in payslip"
+                              },
+                              {
+                                  "id":  "includeAdditionalSalaryColumn",
+                                  "label":  "Include additional salary column"
+                              },
+                              {
+                                  "id":  "excludeNaFields",
+                                  "label":  "Exclude N/A payslip fields"
+                              },
+                              {
+                                  "id":  "includeLoanDetails",
+                                  "label":  "Include loan details in payslip"
+                              },
+                              {
+                                  "id":  "includeLeaveSummary",
+                                  "label":  "Include leave summary in payslip"
+                              },
+                              {
+                                  "id":  "includeArrearBreakup",
+                                  "label":  "Include Arrear Breakup in payslip"
+                              },
+                              {
+                                  "id":  "displayImportedSalaries",
+                                  "label":  "Display payslip generated via imported salaries to employees"
+                              },
+                              {
+                                  "id":  "includeAllowancesOutsideAnnual",
+                                  "label":  "Include allowances and employer contributions outside annual salary in payslip"
+                              },
+                              {
+                                  "id":  "includeOvertimeHours",
+                                  "label":  "Include overtime hours in payslip"
+                              }
+                          ],
+    "payslipFieldLabels":  [
+                               "Employee Name",
+                               "Employee Number",
+                               "Date Joined",
+                               "Designation",
+                               "Bank Account",
+                               "UAN",
+                               "PAN Number"
+                           ],
+    "payRegisterFields":  [
+                              "Employee Number",
+                              "Employee Name",
+                              "Full Name as per PAN Card",
+                              "Job Title",
+                              "Date of Joining",
+                              "Bank Name",
+                              "Name on the Account",
+                              "Account Number",
+                              "IFSC Code",
+                              "PF Registration Date",
+                              "Name on PF Account",
+                              "PF Number",
+                              "UAN Number",
+                              "ESI Eligibility",
+                              "Employer ESI Number",
+                              "Employee ESI Number (IP Number)",
+                              "PAN Number",
+                              "Remuneration Details"
+                          ],
+    "fullAndFinalToggleOptions":  [
+                                      {
+                                          "id":  "includeLeaveEncashment",
+                                          "label":  "Include leave encashment in full \u0026 final settlement"
+                                      },
+                                      {
+                                          "id":  "includeBonusRecovery",
+                                          "label":  "Include bonus recovery in settlement"
+                                      },
+                                      {
+                                          "id":  "includeLoanRecovery",
+                                          "label":  "Include loan recovery in settlement"
+                                      },
+                                      {
+                                          "id":  "generateFnfPayslip",
+                                          "label":  "Generate F\u0026F payslip for employee"
+                                      },
+                                      {
+                                          "id":  "requireFnfApproval",
+                                          "label":  "Require approval before releasing F\u0026F settlement"
+                                      }
+                                  ],
+    "payslipDefaults":  {
+                            "passwordProtection":  false,
+                            "template":  "earnings-contributions-deductions",
+                            "logoAlignment":  "right",
+                            "addressVisibility":  "legal-entity",
+                            "bodyToggles":  {
+                                                "appendTaxSummary":  true,
+                                                "includeAdditionalSalaryColumn":  true,
+                                                "excludeNaFields":  true,
+                                                "includeLoanDetails":  true,
+                                                "includeLeaveSummary":  true,
+                                                "includeArrearBreakup":  true,
+                                                "displayImportedSalaries":  true,
+                                                "includeAllowancesOutsideAnnual":  true,
+                                                "includeOvertimeHours":  true
+                                            },
+                            "defaultFooterEnabled":  true,
+                            "defaultFooterText":  "Note : All amounts displayed in this payslip are in INR",
+                            "additionalFooterEnabled":  true,
+                            "additionalFooterText":  "This is a computer generated statement, does not require signature."
+                        },
+    "fullAndFinalDefaults":  {
+                                 "toggles":  {
+                                                 "includeLeaveEncashment":  true,
+                                                 "includeBonusRecovery":  true,
+                                                 "includeLoanRecovery":  true,
+                                                 "generateFnfPayslip":  true,
+                                                 "requireFnfApproval":  true
+                                             },
+                                 "settlementDueDays":  "30",
+                                 "noticePeriodRecovery":  true
+                             },
+    "miscDefaults":  {
+                         "separatePayments":  {
+                                                  "bonuses":  false,
+                                                  "expenses":  false,
+                                                  "cashAdvances":  false
+                                              },
+                         "componentRounding":  "no-round",
+                         "roundNetPay":  true,
+                         "hideMyPayPage":  false,
+                         "restrictNetPayable":  {
+                                                    "enabled":  false,
+                                                    "percent":  "0",
+                                                    "basis":  "gross"
+                                                },
+                         "hraDefaultRent":  true,
+                         "hraDefaultRentAmount":  "100000",
+                         "hraPeriod":  "month-on-month",
+                         "considerFutureBonusesForTax":  false,
+                         "deductCompleteTaxOnBonus":  true,
+                         "reportingManagerHoldSalary":  false,
+                         "allowEmployeesAuthorizeFinancialChanges":  false
+                     },
+    "displayValues":  {
+                          "templateLabels":  {
+                                                 "earnings-contributions-deductions":  "Earnings, Contributions and Deductions"
+                                             },
+                          "logoAlignmentLabels":  {
+                                                      "left":  "Left aligned",
+                                                      "right":  "Right aligned"
+                                                  },
+                          "addressVisibilityLabels":  {
+                                                          "legal-entity":  "Legal entity address",
+                                                          "branch":  "Branch address"
+                                                      },
+                          "hraPeriodLabels":  {
+                                                  "month-on-month":  "Month On Month",
+                                                  "annual":  "Annual"
+                                              },
+                          "defaultHraRent":  "INR 1,00,000"
+                      }
+}

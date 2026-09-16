@@ -1,0 +1,698 @@
+{
+    "copy":  {
+                 "declarationTitle":  "Declaration",
+                 "investmentDeclaration":  "Investment Declaration",
+                 "declareNow":  "Declare now",
+                 "currentWindowLabel":  "Current Window",
+                 "monthlyWindowLabel":  "Monthly Window",
+                 "netTaxableIncome":  "Net Taxable Income",
+                 "totalTaxPayable":  "Total Tax Payable",
+                 "taxAlreadyPaid":  "Tax Already Paid",
+                 "incomeTaxComputation":  "Income tax computation",
+                 "detailedTaxComputation":  "Detailed Tax computation",
+                 "monthlyTaxTitle":  "Monthly Tax Deduction Details",
+                 "taxPaidTillNow":  "Tax paid till now",
+                 "remainingTax":  "Remaining tax amount",
+                 "previousEmployer":  "Previous employer",
+                 "currentEmployer":  "Current employer",
+                 "projectedSalary":  "Projected salary",
+                 "regimeBannerNew":  "Your income and tax liability is being computed as per New Tax Regime. To learn more and switch to Old Tax Regime, {action}.",
+                 "regimeBannerOld":  "Your income and tax liability is being computed as per Old Tax Regime. To learn more and switch to New Tax Regime, {action}.",
+                 "clickHere":  "Click Here",
+                 "section150kTitle":  "1.5 Lac deductions",
+                 "section150kNotAllowedTitle":  "1.5 Lac deductions are not allowed in New Tax Regime",
+                 "section150kNotAllowedBody":  "Choose old tax regime to declare your investments and avail deduction.",
+                 "otherDeductionsTitle":  "Other Deductions",
+                 "otherDeductionsSubtitle":  "Other Deductions under chapter VI(A) which is from 124 to 153",
+                 "taxSavingAllowancesTitle":  "Tax Saving Allowances",
+                 "taxSavingAllowancesSubtitle":  "Following allowances are exempted from Gross for Income tax calculation only when claim is submitted against allowances.",
+                 "taxSavingAllowancesBanner":  "Tax exempted values are based on the amount allocated in your salary structure. Please check income tax calculation to view tax exempted amount.",
+                 "noRecordsFound":  "No records found.",
+                 "maxExemptionLimit":  "Max Exemption Limit",
+                 "autoApprovalAmount":  "Auto Approval Amount",
+                 "housePropertyTitle":  "House Property",
+                 "housePropertySubtitle":  "Here you can declare all the house property rented or owned.",
+                 "rentedResidenceTitle":  "I live in a rented residence",
+                 "ownedResidenceTitle":  "I own residence",
+                 "noRentalDetails":  "There are no rental details available.",
+                 "noOwnResidenceDetails":  "There are no own residence details available.",
+                 "addRentedResidence":  "+Add Rented Residence",
+                 "addOwnResidence":  "+Add Own Residence",
+                 "housePropertyGuideTitle":  "House property declaration",
+                 "housePropertyGuidePoints":  [
+                                                  "You can add more than one rented or own property for the financial year.",
+                                                  "For rented property, if total rent paid is more than INR 1,00,000, landlord PAN or a declaration letter is required.",
+                                                  "Rented property is eligible for HRA. If HRA is not paid by the employer, exemption under section 80GG may apply.",
+                                                  "Owned residences are eligible for house loan interest exemption under Section 24.",
+                                                  "As per tax rules, loss from house property will not be considered when employee opts for new tax regime."
+                                              ],
+                 "addRentedDrawerTitle":  "Add Rented Residence",
+                 "addOwnDrawerTitle":  "Add Own Residence",
+                 "rentalDetailsHeading":  "Rental Details",
+                 "fromMonth":  "From",
+                 "toMonth":  "To",
+                 "selectMonth":  "Select Month",
+                 "totalRent":  "Total Rent",
+                 "address":  "Address",
+                 "city":  "City",
+                 "selectCity":  "Select city",
+                 "rentReceiptsLink":  "Rent Receipts or Agreement",
+                 "chooseOccupancyType":  "Choose Occupancy Type",
+                 "occupancySelf":  "Self Occupied (either you or your dependents are staying at this residence)",
+                 "occupancyLetOut":  "Let Out Property (you have rented out this property)",
+                 "occupancyBoth":  "Both (Property is self-occupied as well as partially let out)",
+                 "landlordName":  "Landlord Name",
+                 "landlordPan":  "Landlord PAN",
+                 "propertyAddress":  "Property Address",
+                 "loanInterest":  "Interest on Housing Loan",
+                 "next":  "Next",
+                 "back":  "Back",
+                 "stepOf":  "{current} of {total}",
+                 "noLimit":  "No Limit",
+                 "maxLimit":  "Max Limit",
+                 "amountDeclared":  "Amount Declared",
+                 "autoApprovedAmount":  "Auto Approved Amount",
+                 "amountAccepted":  "Amount Accepted",
+                 "amountRejected":  "Amount Rejected",
+                 "columns":  {
+                                 "section":  "Section",
+                                 "deductionName":  "Deduction Name",
+                                 "maxLimit":  "Max Limit",
+                                 "declaration":  "Declaration",
+                                 "proof":  "Proof",
+                                 "status":  "Status",
+                                 "actions":  "Actions"
+                             },
+                 "noProof":  "No Proof",
+                 "uploadDocument":  "Upload Document",
+                 "amountPlaceholder":  "Amount",
+                 "statusFilterLabel":  "Status",
+                 "statusFilterAll":  "All statuses",
+                 "searchPlaceholder":  "Search",
+                 "save":  "Save",
+                 "statusAutoAccepted":  "Auto Accepted",
+                 "statusNotDeclared":  "Not Declared",
+                 "statusPending":  "Pending",
+                 "statusProvisionallyApproved":  "Provisionally Approved",
+                 "statusAccepted":  "Accepted",
+                 "statusRejected":  "Rejected",
+                 "paginationLabel":  "{from} to {to} of {total}",
+                 "pageLabel":  "Page {page} of {pages}",
+                 "currencyPrefix":  "INR",
+                 "switchToNewTitle":  "Switch To New Regime (Section 115BAC)",
+                 "switchToOldTitle":  "Switch To Old Regime",
+                 "currentRegimeOld":  "Your current tax regime is the old tax regime.",
+                 "currentRegimeNew":  "Your current tax regime is the New tax regime.",
+                 "defaultRegimeNote":  "New tax regime (Section 115BAC) is the default tax regime. You can exercise the option to switch till {deadline}.",
+                 "compareHint":  "Not sure which tax regime suits you best? Use this tax calculator to compare the regimes or read this blog to learn more.",
+                 "taxCalculator":  "tax calculator",
+                 "blog":  "blog",
+                 "slabsHeading":  "Income Tax Slabs for Individuals of any age group under new tax regime - FY 2026-27 (AY 2027-28)",
+                 "slabIncomeHeader":  "Income Tax Slab",
+                 "slabRateHeader":  "Tax Rate",
+                 "newRegimePoints":  [
+                                         "Tax rebate of up to Rs 60,000 is available under section 87A for taxable income up to Rs 12,00,000.",
+                                         "A health and education cess of 4% will be applied.",
+                                         "Standard deduction of Rs 75,000 is allowed to all individuals.",
+                                         "Individuals will have to give up certain exemptions and deductions."
+                                     ],
+                 "notAvailableHeading":  "Exemptions and deductions not available under New Tax Regime",
+                 "notAvailableItems":  [
+                                           "Leave Travel Allowance (LTA)",
+                                           "House Rent Allowance (HRA)",
+                                           "Conveyance",
+                                           "Daily expenses in the course of employment",
+                                           "Relocation allowance",
+                                           "Helper allowance",
+                                           "Children education allowance",
+                                           "Other special allowance [Section 10(14)]",
+                                           "Professional tax",
+                                           "Interest on housing loan (Section 24)",
+                                           "Chapter VI-A deductions (Section 80C / 1.5 Lac, 80D, 80E, etc.) except limited exceptions such as 80CCD(2)"
+                                       ],
+                 "continueOld":  "Continue with Old Tax Regime",
+                 "continueNew":  "Continue with New Tax Regime",
+                 "switchToNew":  "Switch to New Regime",
+                 "switchToOld":  "Switch to Old Tax Regime",
+                 "confirmSwitchTitle":  "Switch to new tax regime (Section 115BAC)",
+                 "confirmSwitchBody1":  "Switching to new tax regime (Section 115BAC) will change your Income tax computation.",
+                 "confirmSwitchBody2":  "Are you sure you want to change your tax regime?",
+                 "cancel":  "Cancel",
+                 "confirmSwitchNew":  "Switch to new regime",
+                 "edit":  "Edit",
+                 "remove":  "Remove"
+             },
+    "meta":  {
+                 "financialYear":  "APR 2026 - MAR 2027",
+                 "defaultRegime":  "new",
+                 "switchDeadline":  "January 22, 2027",
+                 "declarationWindow":  "Open",
+                 "declarationWindowActive":  "Active",
+                 "currentWindowEnds":  "Till Jul 22, 2026",
+                 "monthlyWindow":  "1st to 22nd of every month",
+                 "section150kMaxLimit":  150000,
+                 "standardDeductionNew":  75000,
+                 "standardDeductionOld":  50000
+             },
+    "section150kStatusFilters":  [
+                                     {
+                                         "label":  "All statuses",
+                                         "value":  "all"
+                                     },
+                                     {
+                                         "label":  "Auto Accepted",
+                                         "value":  "auto_accepted"
+                                     },
+                                     {
+                                         "label":  "Not Declared",
+                                         "value":  "not_declared"
+                                     },
+                                     {
+                                         "label":  "Provisionally Approved",
+                                         "value":  "pending"
+                                     },
+                                     {
+                                         "label":  "Accepted",
+                                         "value":  "accepted"
+                                     },
+                                     {
+                                         "label":  "Rejected",
+                                         "value":  "rejected"
+                                     }
+                                 ],
+    "newRegimeSlabs":  [
+                           {
+                               "income":  "Income upto 4,00,000",
+                               "rate":  "NIL"
+                           },
+                           {
+                               "income":  "Income between 4,00,001 and 8,00,000",
+                               "rate":  "5%"
+                           },
+                           {
+                               "income":  "Income between 8,00,001 and 12,00,000",
+                               "rate":  "10%"
+                           },
+                           {
+                               "income":  "Income between 12,00,001 and 16,00,000",
+                               "rate":  "15%"
+                           },
+                           {
+                               "income":  "Income between 16,00,001 and 20,00,000",
+                               "rate":  "20%"
+                           },
+                           {
+                               "income":  "Income between 20,00,001 and 24,00,000",
+                               "rate":  "25%"
+                           },
+                           {
+                               "income":  "Income above 24,00,000",
+                               "rate":  "30%"
+                           }
+                       ],
+    "section150kItems":  [
+                             {
+                                 "id":  "epf",
+                                 "section":  "80C",
+                                 "name":  "EPF (Deducted from Salary)",
+                                 "description":  "Employee Provident Fund (EPF) deducted from salary is eligible for deduction under section 80C.",
+                                 "declared":  21600,
+                                 "proof":  "none",
+                                 "status":  "auto_accepted",
+                                 "system":  true
+                             },
+                             {
+                                 "id":  "vpf",
+                                 "section":  "80C",
+                                 "name":  "VPF (Deducted from Salary)",
+                                 "description":  "Voluntary Provident Fund (VPF) is eligible for deduction under section 80C.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "auto_accepted",
+                                 "system":  true
+                             },
+                             {
+                                 "id":  "ppf",
+                                 "section":  "80C",
+                                 "name":  "Public Provident Fund (PPF)",
+                                 "description":  "Contributions to Public Provident Fund (PPF) qualify for deduction under section 80C.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "scss",
+                                 "section":  "80C",
+                                 "name":  "Senior Citizen Savings Scheme",
+                                 "description":  "Deposits in Senior Citizen Savings Scheme (SCSS) are eligible for tax deduction under section 80C.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "housing-principal",
+                                 "section":  "80C",
+                                 "name":  "Housing Loan (Principal)",
+                                 "description":  "Principal repayment on a housing loan is eligible for deduction under section 80C.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "elss",
+                                 "section":  "80C",
+                                 "name":  "Equity Linked Savings Scheme (Mutual Fund)",
+                                 "description":  "Investments in ELSS mutual funds qualify for section 80C deduction with a lock-in period.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "lic",
+                                 "section":  "80C",
+                                 "name":  "Life Insurance Policy",
+                                 "description":  "Premium paid towards life insurance policies for self, spouse, or children is deductible under section 80C.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "nsc",
+                                 "section":  "80C",
+                                 "name":  "National Savings Certificate (NSC)",
+                                 "description":  "Investments in National Savings Certificate (NSC) are eligible for section 80C deduction.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "ulip",
+                                 "section":  "80C",
+                                 "name":  "Unit Linked Insurance Plan (ULIP)",
+                                 "description":  "Premium paid for ULIP policies can be claimed under section 80C subject to applicable conditions.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "sukanya",
+                                 "section":  "80C",
+                                 "name":  "Sukanya Samriddhi Yojana",
+                                 "description":  "Deposits in Sukanya Samriddhi Yojana account qualify for section 80C deduction.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "tuition",
+                                 "section":  "80C",
+                                 "name":  "Tuition Fees",
+                                 "description":  "Tuition fees paid for up to two children for full-time education in India are eligible under section 80C.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "fd-5y",
+                                 "section":  "80C",
+                                 "name":  "5 Year Fixed Deposit",
+                                 "description":  "Tax-saving fixed deposits with a 5-year lock-in with scheduled banks qualify for section 80C deduction.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "nps-80ccd1",
+                                 "section":  "80CCD(1)",
+                                 "name":  "NPS Contribution (Employee)",
+                                 "description":  "Employee contribution to National Pension System (NPS) under section 80CCD(1) is eligible within prescribed limits under Chapter VI-A.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "stamp-duty",
+                                 "section":  "80C",
+                                 "name":  "Stamp Duty \u0026 Registration Charges",
+                                 "description":  "Stamp duty and registration charges paid for purchase of residential house property can be claimed under section 80C in the year of payment.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "pension-fund",
+                                 "section":  "80C",
+                                 "name":  "Pension Fund",
+                                 "description":  "Contributions to approved pension funds set up by mutual funds or insurance companies qualify under section 80C.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "post-office",
+                                 "section":  "80C",
+                                 "name":  "Post Office Time Deposit (5 Years)",
+                                 "description":  "5-year post office time deposits are eligible for tax deduction under section 80C.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "infrastructure-bonds",
+                                 "section":  "80C",
+                                 "name":  "Infrastructure Bonds",
+                                 "description":  "Investments in notified infrastructure bonds may qualify for section 80C deduction as per applicable notifications and limits.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "superannuation",
+                                 "section":  "80C",
+                                 "name":  "Superannuation",
+                                 "description":  "Employee contributions to an approved superannuation fund may be eligible for deduction under section 80C subject to limits.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             },
+                             {
+                                 "id":  "others-80c",
+                                 "section":  "80C",
+                                 "name":  "Other 80C Investments",
+                                 "description":  "Other notified investments eligible under section 80C can be declared here.",
+                                 "declared":  0,
+                                 "proof":  "none",
+                                 "status":  "not_declared",
+                                 "system":  false
+                             }
+                         ],
+    "otherDeductionsItems":  [
+                                 {
+                                     "id":  "nps-80ccd1b",
+                                     "section":  "124 (Formerly 80CCD(1B))",
+                                     "name":  "NPS Contribution",
+                                     "description":  "Additional employee contribution to NPS under section 80CCD(1B) is eligible for deduction.",
+                                     "maxLimit":  50000,
+                                     "maxLimitLabel":  "INR 50,000",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "not_declared",
+                                     "system":  false,
+                                     "allowedInNew":  false
+                                 },
+                                 {
+                                     "id":  "nps-80ccd2",
+                                     "section":  "124 (Formerly 80CCD(2))",
+                                     "name":  "NPS Employer Contribution",
+                                     "description":  "Employer contribution to NPS under section 80CCD(2) is eligible for deduction and is available in both tax regimes.",
+                                     "maxLimit":  null,
+                                     "maxLimitLabel":  "No Limit",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "auto_accepted",
+                                     "system":  true,
+                                     "allowedInNew":  true
+                                 },
+                                 {
+                                     "id":  "medical-80d",
+                                     "section":  "128 (Formerly 80D)",
+                                     "name":  "Medical Insurance / Preventive Health Checkup / Medical Expenditure",
+                                     "description":  "Premium paid for medical insurance and related health expenses may be claimed under section 80D.",
+                                     "maxLimit":  75000,
+                                     "maxLimitLabel":  "INR 25,000 / INR 75,000",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "not_declared",
+                                     "system":  false,
+                                     "allowedInNew":  false
+                                 },
+                                 {
+                                     "id":  "handicapped-80dd",
+                                     "section":  "127 (Formerly 80DD)",
+                                     "name":  "Handicapped Dependent",
+                                     "description":  "Expenses for maintenance of a dependent with disability may be claimed under section 80DD.",
+                                     "maxLimit":  125000,
+                                     "maxLimitLabel":  "INR 1,25,000",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "not_declared",
+                                     "system":  false,
+                                     "allowedInNew":  false
+                                 },
+                                 {
+                                     "id":  "education-80e",
+                                     "section":  "129 (Formerly 80E)",
+                                     "name":  "Interest Paid On Education Loan For Higher Education",
+                                     "description":  "Interest paid on education loan for higher education is eligible under section 80E with no upper limit.",
+                                     "maxLimit":  null,
+                                     "maxLimitLabel":  "No Limit",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "not_declared",
+                                     "system":  false,
+                                     "allowedInNew":  false
+                                 },
+                                 {
+                                     "id":  "loan-80ee",
+                                     "section":  "130 (Formerly 80EE)",
+                                     "name":  "Interest Paid On Housing Loan For First Time Buyers",
+                                     "description":  "Additional interest deduction on housing loan for first-time buyers under section 80EE.",
+                                     "maxLimit":  50000,
+                                     "maxLimitLabel":  "INR 50,000",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "not_declared",
+                                     "system":  false,
+                                     "allowedInNew":  false
+                                 },
+                                 {
+                                     "id":  "loan-80eea",
+                                     "section":  "131 (Formerly 80EEA)",
+                                     "name":  "Interest paid on loan taken for residential house property",
+                                     "description":  "Interest on loan for affordable residential house property may be claimed under section 80EEA.",
+                                     "maxLimit":  150000,
+                                     "maxLimitLabel":  "INR 1,50,000",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "not_declared",
+                                     "system":  false,
+                                     "allowedInNew":  false
+                                 },
+                                 {
+                                     "id":  "loan-80eeb",
+                                     "section":  "132 (Formerly 80EEB)",
+                                     "name":  "Interest paid on loan for purchase of electric vehicle",
+                                     "description":  "Interest on loan taken for purchase of electric vehicle may be claimed under section 80EEB.",
+                                     "maxLimit":  150000,
+                                     "maxLimitLabel":  "INR 1,50,000",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "not_declared",
+                                     "system":  false,
+                                     "allowedInNew":  false
+                                 },
+                                 {
+                                     "id":  "donation-80g",
+                                     "section":  "133 (Formerly 80G)",
+                                     "name":  "Donations to specified institutions / funds / Political Parties",
+                                     "description":  "Donations to specified institutions, funds or political parties may be claimed under section 80G.",
+                                     "maxLimit":  null,
+                                     "maxLimitLabel":  "No Limit",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "not_declared",
+                                     "system":  false,
+                                     "allowedInNew":  false
+                                 },
+                                 {
+                                     "id":  "donation-80gga",
+                                     "section":  "134 (Formerly 80GGA)",
+                                     "name":  "Donations for scientific research or rural development",
+                                     "description":  "Donations for scientific research or rural development may be claimed under section 80GGA.",
+                                     "maxLimit":  null,
+                                     "maxLimitLabel":  "No Limit",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "not_declared",
+                                     "system":  false,
+                                     "allowedInNew":  false
+                                 },
+                                 {
+                                     "id":  "donation-80ggc",
+                                     "section":  "137 (Formerly 80GGC)",
+                                     "name":  "Donations to Political Parties / Electoral Trust",
+                                     "description":  "Donations to political parties or electoral trusts may be claimed under section 80GGC.",
+                                     "maxLimit":  null,
+                                     "maxLimitLabel":  "No Limit",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "not_declared",
+                                     "system":  false,
+                                     "allowedInNew":  false
+                                 },
+                                 {
+                                     "id":  "royalty-80rrb",
+                                     "section":  "149 (Formerly 80RRB)",
+                                     "name":  "Royalty on patents",
+                                     "description":  "Income by way of royalty on patents may be claimed under section 80RRB.",
+                                     "maxLimit":  300000,
+                                     "maxLimitLabel":  "INR 3,00,000",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "not_declared",
+                                     "system":  false,
+                                     "allowedInNew":  false
+                                 },
+                                 {
+                                     "id":  "royalty-books-80qqb",
+                                     "section":  "150 (Formerly 80QQB)",
+                                     "name":  "Royalty income of authors",
+                                     "description":  "Royalty income of authors of certain books may be claimed under section 80QQB.",
+                                     "maxLimit":  300000,
+                                     "maxLimitLabel":  "INR 3,00,000",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "not_declared",
+                                     "system":  false,
+                                     "allowedInNew":  false
+                                 },
+                                 {
+                                     "id":  "savings-80tta",
+                                     "section":  "153 (Formerly 80TTA)",
+                                     "name":  "Interest earned on savings bank account (below 60 years)",
+                                     "description":  "Interest earned on savings bank account for individuals below 60 years may be claimed under section 80TTA.",
+                                     "maxLimit":  10000,
+                                     "maxLimitLabel":  "INR 10,000",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "not_declared",
+                                     "system":  false,
+                                     "allowedInNew":  false
+                                 },
+                                 {
+                                     "id":  "savings-80ttb",
+                                     "section":  "154 (Formerly 80TTB)",
+                                     "name":  "Interest income earned by senior citizens",
+                                     "description":  "Interest income earned by senior citizens may be claimed under section 80TTB.",
+                                     "maxLimit":  50000,
+                                     "maxLimitLabel":  "INR 50,000",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "not_declared",
+                                     "system":  false,
+                                     "allowedInNew":  false
+                                 },
+                                 {
+                                     "id":  "disability-80u",
+                                     "section":  "152 (Formerly 80U)",
+                                     "name":  "Persons With Disability",
+                                     "description":  "Deduction for persons with disability may be claimed under section 80U.",
+                                     "maxLimit":  125000,
+                                     "maxLimitLabel":  "INR 1,25,000",
+                                     "declared":  0,
+                                     "proof":  "none",
+                                     "status":  "not_declared",
+                                     "system":  false,
+                                     "allowedInNew":  false
+                                 }
+                             ],
+    "taxSavingAllowancesItems":  [
+
+                                 ],
+    "housePropertyMonths":  [
+                                {
+                                    "label":  "Apr 2026",
+                                    "value":  "2026-04"
+                                },
+                                {
+                                    "label":  "May 2026",
+                                    "value":  "2026-05"
+                                },
+                                {
+                                    "label":  "Jun 2026",
+                                    "value":  "2026-06"
+                                },
+                                {
+                                    "label":  "Jul 2026",
+                                    "value":  "2026-07"
+                                },
+                                {
+                                    "label":  "Aug 2026",
+                                    "value":  "2026-08"
+                                },
+                                {
+                                    "label":  "Sep 2026",
+                                    "value":  "2026-09"
+                                },
+                                {
+                                    "label":  "Oct 2026",
+                                    "value":  "2026-10"
+                                },
+                                {
+                                    "label":  "Nov 2026",
+                                    "value":  "2026-11"
+                                },
+                                {
+                                    "label":  "Dec 2026",
+                                    "value":  "2026-12"
+                                },
+                                {
+                                    "label":  "Jan 2027",
+                                    "value":  "2027-01"
+                                },
+                                {
+                                    "label":  "Feb 2027",
+                                    "value":  "2027-02"
+                                },
+                                {
+                                    "label":  "Mar 2027",
+                                    "value":  "2027-03"
+                                }
+                            ],
+    "housePropertyCities":  [
+                                {
+                                    "label":  "Hyderabad",
+                                    "value":  "hyderabad"
+                                },
+                                {
+                                    "label":  "Bengaluru",
+                                    "value":  "bengaluru"
+                                },
+                                {
+                                    "label":  "Chennai",
+                                    "value":  "chennai"
+                                },
+                                {
+                                    "label":  "Mumbai",
+                                    "value":  "mumbai"
+                                },
+                                {
+                                    "label":  "Pune",
+                                    "value":  "pune"
+                                },
+                                {
+                                    "label":  "Delhi",
+                                    "value":  "delhi"
+                                },
+                                {
+                                    "label":  "Other",
+                                    "value":  "other"
+                                }
+                            ]
+}

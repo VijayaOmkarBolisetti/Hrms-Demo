@@ -1,0 +1,343 @@
+{
+  "pulseStats": {
+    "periodLabel": "Last 7 days",
+    "me": {
+      "avgHrs": "8h 17m",
+      "onTimePct": 71
+    },
+    "team": {
+      "avgHrs": "8h 42m",
+      "onTimePct": 88
+    }
+  },
+  "periodOptions": [
+    {
+      "id": "30d",
+      "label": "30 Days"
+    },
+    {
+      "id": "jul",
+      "label": "Jul"
+    },
+    {
+      "id": "jun",
+      "label": "Jun"
+    },
+    {
+      "id": "may",
+      "label": "May"
+    },
+    {
+      "id": "apr",
+      "label": "Apr"
+    },
+    {
+      "id": "mar",
+      "label": "Mar"
+    }
+  ],
+  "calendarLegend": [
+    {
+      "label": "Present",
+      "colorClass": "bg-brand-500"
+    },
+    {
+      "label": "Late",
+      "colorClass": "bg-warning-500"
+    },
+    {
+      "label": "WFH",
+      "colorClass": "bg-cyan-500"
+    },
+    {
+      "label": "Weekly off",
+      "colorClass": "bg-surface-300"
+    },
+    {
+      "label": "Partial",
+      "colorClass": "bg-info-500"
+    }
+  ],
+  "requests": [
+    {
+      "id": "areq-rdt-1",
+      "employeeId": "emp-024",
+      "employeeName": "Karthik Iyer",
+      "type": "Regularization",
+      "date": "2026-07-09",
+      "status": "Approved",
+      "reason": "Missed punch after board call",
+      "organizationId": "org-platform"
+    },
+    {
+      "id": "areq-rdt-2",
+      "employeeId": "emp-025",
+      "employeeName": "Divya Nair",
+      "type": "WFH",
+      "date": "2026-07-20",
+      "status": "Pending",
+      "reason": "Offsite vendor workshop",
+      "organizationId": "org-platform"
+    }
+  ],
+  "dayLogs": [
+    {
+      "id": "day-rdt-1",
+      "employeeId": "emp-023",
+      "date": "2026-07-15",
+      "dayType": "working",
+      "shiftLabel": "9:00 AM – 6:00 PM",
+      "shiftStart": "09:00",
+      "shiftEnd": "18:00",
+      "effectiveHours": "8h 38m",
+      "breakTaken": "0h 5m",
+      "grossHours": "8h 38m",
+      "arrivalStatus": "late",
+      "lateBy": "0:22:18 late",
+      "effectivePct": 96,
+      "locationLabel": "Entrance · Plano HQ",
+      "segments": [
+        {
+          "startPct": 8,
+          "endPct": 48,
+          "kind": "work"
+        },
+        {
+          "startPct": 48,
+          "endPct": 52,
+          "kind": "break"
+        },
+        {
+          "startPct": 52,
+          "endPct": 92,
+          "kind": "work"
+        }
+      ],
+      "punches": [
+        {
+          "id": "p1",
+          "type": "in",
+          "time": "9:22:18 AM",
+          "location": "Entrance · FD"
+        },
+        {
+          "id": "p2",
+          "type": "out",
+          "time": "1:40:03 PM",
+          "location": "Entrance · FD"
+        },
+        {
+          "id": "p3",
+          "type": "in",
+          "time": "1:45:20 PM",
+          "location": "Entrance · FD"
+        },
+        {
+          "id": "p4",
+          "type": "out",
+          "time": "6:00:00 PM",
+          "location": "Entrance · FD",
+          "missing": true
+        }
+      ],
+      "incomplete": true,
+      "employeeName": "Sneha Reddy",
+      "organizationId": "org-platform",
+      "branchId": "branch-eficens-hyd"
+    },
+    {
+      "id": "day-rdt-2",
+      "employeeId": "emp-024",
+      "date": "2026-07-14",
+      "dayType": "working",
+      "shiftLabel": "9:00 AM – 6:00 PM",
+      "shiftStart": "09:00",
+      "shiftEnd": "18:00",
+      "effectiveHours": "8h 52m",
+      "breakTaken": "0h 18m",
+      "grossHours": "9h 10m",
+      "arrivalStatus": "on_time",
+      "effectivePct": 98,
+      "locationLabel": "Remote · VPN",
+      "segments": [
+        {
+          "startPct": 5,
+          "endPct": 42,
+          "kind": "work"
+        },
+        {
+          "startPct": 42,
+          "endPct": 50,
+          "kind": "break"
+        },
+        {
+          "startPct": 50,
+          "endPct": 94,
+          "kind": "work"
+        }
+      ],
+      "punches": [
+        {
+          "id": "p1",
+          "type": "in",
+          "time": "8:58:02 AM",
+          "location": "VPN · Home"
+        },
+        {
+          "id": "p2",
+          "type": "out",
+          "time": "6:08:11 PM",
+          "location": "VPN · Home"
+        }
+      ],
+      "employeeName": "Karthik Iyer",
+      "organizationId": "org-platform",
+      "branchId": "branch-eficens-hyd"
+    },
+    {
+      "id": "day-rdt-3",
+      "employeeId": "emp-025",
+      "date": "2026-07-13",
+      "dayType": "working",
+      "shiftLabel": "9:00 AM – 6:00 PM",
+      "shiftStart": "09:00",
+      "shiftEnd": "18:00",
+      "effectiveHours": "4h 23m",
+      "breakTaken": "0h 0m",
+      "grossHours": "4h 23m",
+      "arrivalStatus": "on_time",
+      "effectivePct": 49,
+      "locationLabel": "Entrance · Plano HQ",
+      "incomplete": true,
+      "note": "Partial day — left early for family",
+      "segments": [
+        {
+          "startPct": 5,
+          "endPct": 48,
+          "kind": "work"
+        }
+      ],
+      "punches": [
+        {
+          "id": "p1",
+          "type": "in",
+          "time": "8:55:40 AM",
+          "location": "Entrance · FD"
+        },
+        {
+          "id": "p2",
+          "type": "out",
+          "time": "1:18:02 PM",
+          "location": "Entrance · FD"
+        }
+      ],
+      "employeeName": "Divya Nair",
+      "organizationId": "org-platform",
+      "branchId": "branch-eficens-hyd"
+    }
+  ],
+  "records": [
+    {
+      "id": "att-rdt-1",
+      "employeeId": "emp-023",
+      "employeeName": "Sneha Reddy",
+      "department": "Human Resources",
+      "date": "2026-07-15",
+      "checkIn": "09:24 AM",
+      "checkOut": "06:41 PM",
+      "workHours": "09h 17m",
+      "status": "Present",
+      "shift": "Eficens Hyderabad · Flexi",
+      "location": "Eficens Hyderabad",
+      "organizationId": "org-platform",
+      "branchId": "branch-eficens-hyd"
+    },
+    {
+      "id": "att-rdt-2",
+      "employeeId": "emp-024",
+      "employeeName": "Karthik Iyer",
+      "department": "Research",
+      "date": "2026-07-15",
+      "checkIn": "09:18 AM",
+      "checkOut": "06:36 PM",
+      "workHours": "09h 18m",
+      "status": "Present",
+      "shift": "Eficens Hyderabad · General",
+      "location": "Eficens Hyderabad",
+      "organizationId": "org-platform",
+      "branchId": "branch-eficens-hyd"
+    },
+    {
+      "id": "att-rdt-3",
+      "employeeId": "emp-025",
+      "employeeName": "Divya Nair",
+      "department": "Research",
+      "date": "2026-07-15",
+      "checkIn": "09:42 AM",
+      "status": "Late",
+      "shift": "Eficens Hyderabad · General",
+      "location": "Eficens Hyderabad",
+      "remarks": "Traffic delay acknowledged",
+      "organizationId": "org-platform",
+      "branchId": "branch-eficens-hyd"
+    },
+    {
+      "id": "att-rdt-4",
+      "employeeId": "emp-023",
+      "employeeName": "Sneha Reddy",
+      "department": "Human Resources",
+      "date": "2026-07-15",
+      "checkIn": "10:03 AM",
+      "status": "Work From Home",
+      "shift": "Eficens Hyderabad · General",
+      "location": "Remote - Hyderabad",
+      "organizationId": "org-platform",
+      "branchId": "branch-eficens-hyd"
+    },
+    {
+      "id": "att-rdt-5",
+      "employeeId": "emp-024",
+      "employeeName": "Karthik Iyer",
+      "department": "Research",
+      "date": "2026-07-15",
+      "checkIn": "09:27 AM",
+      "checkOut": "06:32 PM",
+      "workHours": "09h 05m",
+      "status": "Present",
+      "shift": "Eficens Hyderabad · General",
+      "location": "Eficens Hyderabad",
+      "organizationId": "org-platform",
+      "branchId": "branch-eficens-hyd"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "attendance-event-001",
+      "title": "Checked in",
+      "description": "Sneha Reddy checked in from Eficens Hyderabad.",
+      "date": "2026-07-15T09:24:00+05:30",
+      "status": "success"
+    },
+    {
+      "id": "attendance-event-002",
+      "title": "Late arrival flagged",
+      "description": "Divya Nair checked in beyond Eficens Hyderabad grace period.",
+      "date": "2026-07-15T09:42:00+05:30",
+      "status": "warning"
+    },
+    {
+      "id": "attendance-event-003",
+      "title": "Remote work started",
+      "description": "Karthik Iyer started WFH for Eficens Hyderabad.",
+      "date": "2026-07-15T10:03:00+05:30",
+      "status": "info"
+    },
+    {
+      "id": "attendance-event-004",
+      "title": "Leave recorded",
+      "description": "Priya Menon is on approved leave (Eficens Hyderabad).",
+      "date": "2026-07-15T08:30:00+05:30",
+      "status": "neutral"
+    }
+  ]
+}

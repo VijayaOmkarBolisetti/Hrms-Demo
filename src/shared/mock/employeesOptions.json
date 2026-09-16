@@ -1,0 +1,114 @@
+{
+    "pageSizeOptions":  [
+                            {
+                                "label":  "8",
+                                "value":  "8"
+                            },
+                            {
+                                "label":  "10",
+                                "value":  "10"
+                            },
+                            {
+                                "label":  "15",
+                                "value":  "15"
+                            },
+                            {
+                                "label":  "20",
+                                "value":  "20"
+                            },
+                            {
+                                "label":  "50",
+                                "value":  "50"
+                            },
+                            {
+                                "label":  "145",
+                                "value":  "145"
+                            }
+                        ],
+    "defaultPageSize":  15,
+    "statusFilterOptions":  [
+                                {
+                                    "label":  "All Statuses",
+                                    "value":  ""
+                                },
+                                {
+                                    "label":  "Active",
+                                    "value":  "Active"
+                                },
+                                {
+                                    "label":  "On Leave",
+                                    "value":  "On Leave"
+                                },
+                                {
+                                    "label":  "Probation",
+                                    "value":  "Probation"
+                                },
+                                {
+                                    "label":  "Notice Period",
+                                    "value":  "Notice Period"
+                                }
+                            ],
+    "allBranchesOption":  {
+                              "label":  "All Branches",
+                              "value":  ""
+                          },
+    "allDepartmentsOption":  {
+                                 "label":  "All Departments",
+                                 "value":  ""
+                             },
+    "assignableRoles":  [
+                            {
+                                "label":  "Employee",
+                                "value":  "employee"
+                            },
+                            {
+                                "label":  "Branch Admin",
+                                "value":  "branch_admin"
+                            },
+                            {
+                                "label":  "Org Admin",
+                                "value":  "org_admin"
+                            },
+                            {
+                                "label":  "HR",
+                                "value":  "hr"
+                            }
+                        ],
+    "profileTabs":  [
+                        {
+                            "id":  "profile",
+                            "label":  "Profile"
+                        },
+                        {
+                            "id":  "job",
+                            "label":  "Job"
+                        },
+                        {
+                            "id":  "attendance",
+                            "label":  "Attendance"
+                        },
+                        {
+                            "id":  "allocation",
+                            "label":  "Allocation"
+                        },
+                        {
+                            "id":  "timesheet",
+                            "label":  "Timesheet"
+                        },
+                        {
+                            "id":  "finance",
+                            "label":  "Finance"
+                        }
+                    ],
+    "searchPlaceholder":  "Search by Name, Email, Employee Number",
+    "exportHeaders":  [
+                          "Employee ID",
+                          "Name",
+                          "Email",
+                          "Designation",
+                          "Department",
+                          "Branch",
+                          "Status"
+                      ],
+    "exportFilename":  "employees.csv"
+}

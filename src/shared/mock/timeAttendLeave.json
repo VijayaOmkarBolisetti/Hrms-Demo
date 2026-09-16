@@ -1,0 +1,114 @@
+{
+    "leaveTypes":  [
+                       {
+                           "id":  "lt-sick",
+                           "name":  "Sick Leave",
+                           "type":  "Regular",
+                           "isPaid":  true,
+                           "code":  "SL",
+                           "group":  "general"
+                       },
+                       {
+                           "id":  "lt-paid",
+                           "name":  "Paid Leave",
+                           "type":  "Regular",
+                           "isPaid":  true,
+                           "code":  "PL",
+                           "group":  "general"
+                       },
+                       {
+                           "id":  "lt-casual",
+                           "name":  "Casual Leave",
+                           "type":  "Regular",
+                           "isPaid":  true,
+                           "code":  "CL",
+                           "group":  "general"
+                       },
+                       {
+                           "id":  "lt-comp",
+                           "name":  "Comp Offs",
+                           "type":  "Compensatory offs",
+                           "isPaid":  true,
+                           "code":  "CO",
+                           "group":  "general"
+                       },
+                       {
+                           "id":  "lt-unpaid",
+                           "name":  "Unpaid Leave",
+                           "type":  "Unpaid",
+                           "isPaid":  false,
+                           "code":  "UL",
+                           "group":  "general"
+                       },
+                       {
+                           "id":  "lt-floater",
+                           "name":  "Floater Leave",
+                           "type":  "Incident based",
+                           "isPaid":  true,
+                           "code":  "FL",
+                           "group":  "statutory"
+                       },
+                       {
+                           "id":  "lt-special",
+                           "name":  "Special Leave",
+                           "type":  "Incident based",
+                           "isPaid":  true,
+                           "code":  "SPL",
+                           "group":  "statutory"
+                       },
+                       {
+                           "id":  "lt-maternity",
+                           "name":  "Maternity Leave",
+                           "type":  "Incident based",
+                           "isPaid":  true,
+                           "code":  "ML",
+                           "group":  "statutory"
+                       },
+                       {
+                           "id":  "lt-paternity",
+                           "name":  "Paternity Leave",
+                           "type":  "Incident based",
+                           "isPaid":  true,
+                           "code":  "PTL",
+                           "group":  "statutory"
+                       }
+                   ],
+    "leavePlans":  [
+
+                   ],
+    "leaveBalances":  [
+                          {
+                              "name":  "Meera Kapoor",
+                              "designation":  "HR Manager",
+                              "employeeNumber":  "EFI-1001",
+                              "department":  "HR",
+                              "location":  "Hyderabad",
+                              "sick":  "6/6 days",
+                              "paid":  "10/12 days",
+                              "unpaid":  "Unlimited",
+                              "floater":  "2/2 days"
+                          },
+                          {
+                              "name":  "Karthik Iyer",
+                              "designation":  "Engineering Manager",
+                              "employeeNumber":  "EFI-1002",
+                              "department":  "Engineering",
+                              "location":  "Hyderabad",
+                              "sick":  "4/6 days",
+                              "paid":  "8/12 days",
+                              "unpaid":  "Unlimited",
+                              "floater":  "1/2 days"
+                          },
+                          {
+                              "name":  "Lakshmi Patel",
+                              "designation":  "Chief People Officer",
+                              "employeeNumber":  "EFI-1007",
+                              "department":  "Executive",
+                              "location":  "Hyderabad",
+                              "sick":  "8/8 days",
+                              "paid":  "15/18 days",
+                              "unpaid":  "Unlimited",
+                              "floater":  "2/2 days"
+                          }
+                      ]
+}

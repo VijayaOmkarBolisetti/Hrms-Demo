@@ -1,0 +1,242 @@
+{
+  "detailCopy": {
+    "backLabel": "Back to Projects",
+    "noDescription": "No description available",
+    "noBudget": "N/A",
+    "noManager": "No Manager Assigned",
+    "billableBadge": "Billable",
+    "nonBillableBadge": "Nonbillable",
+    "resellerBadge": "Reseller",
+    "activeMembersLabel": "Active Team Members",
+    "tabs": [
+      {
+        "id": "kanban",
+        "label": "Kanban Board"
+      },
+      {
+        "id": "team",
+        "label": "Team"
+      },
+      {
+        "id": "cost",
+        "label": "Project Cost"
+      },
+      {
+        "id": "documents",
+        "label": "Documents"
+      }
+    ]
+  },
+  "kanbanCopy": {
+    "title": "Project Tasks",
+    "createButton": "Create Task",
+    "emptyColumn": "No tasks"
+  },
+  "addTeamModal": {
+    "title": "Add Team Member",
+    "description": "Assign an employee to this project with an allocation percentage.",
+    "employeeLabel": "Select Employee",
+    "employeePlaceholder": "Select an employee...",
+    "onBoardLabel": "On-Board Date",
+    "onBoardHelperPrefix": "Project started on:",
+    "allocationLabel": "Allocation Percentage",
+    "cancelButton": "Cancel",
+    "submitButton": "Add to Team",
+    "defaultAllocation": 100
+  },
+  "createTaskModal": {
+    "title": "Create New Task",
+    "description": "Add a new task and assign it to your team.",
+    "titleLabel": "Task Title",
+    "titlePlaceholder": "Enter task title",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Describe the task details...",
+    "projectLabel": "Project",
+    "priorityLabel": "Priority",
+    "startDateLabel": "Start Date",
+    "dueDateLabel": "Due Date",
+    "dueDatePlaceholder": "Select date",
+    "assigneeLabel": "Assignee",
+    "assigneePlaceholder": "Select team member",
+    "attachLabel": "Attach Media (Optional)",
+    "attachButton": "Upload Image/Video",
+    "cancelButton": "Cancel",
+    "submitButton": "Create Task",
+    "priorityOptions": [
+      {
+        "label": "Low",
+        "value": "low"
+      },
+      {
+        "label": "Medium",
+        "value": "medium"
+      },
+      {
+        "label": "High",
+        "value": "high"
+      },
+      {
+        "label": "Critical",
+        "value": "critical"
+      }
+    ],
+    "defaultPriority": "medium",
+    "defaultColumnId": "todo"
+  },
+  "teamCopy": {
+    "title": "Project Team",
+    "subtitle": "Manage team members and their allocations.",
+    "downloadButton": "Download Excel",
+    "addButton": "Add Team Member",
+    "filterOptions": [
+      {
+        "label": "Overall",
+        "value": "overall"
+      },
+      {
+        "label": "Active",
+        "value": "active"
+      },
+      {
+        "label": "Exited",
+        "value": "exited"
+      }
+    ],
+    "summaryTemplate": "All Team Members - Showing {total} team members ({active} Active, {exited} Exited)",
+    "columns": {
+      "name": "Employee Name",
+      "employeeId": "Employee ID",
+      "onBoardDate": "On-Board Date",
+      "exitDate": "Exit Date",
+      "status": "Status",
+      "allocation": "Current Allocation",
+      "ctc": "CTC",
+      "ctp": "CTP"
+    },
+    "totalLabel": "Total",
+    "rowsPerPageLabel": "rows per page",
+    "rowsPerPageOptions": [
+      {
+        "label": "10",
+        "value": "10"
+      },
+      {
+        "label": "25",
+        "value": "25"
+      },
+      {
+        "label": "50",
+        "value": "50"
+      }
+    ]
+  },
+  "costCopy": {
+    "periodOptions": [
+      {
+        "label": "Current Month",
+        "value": "current_month"
+      },
+      {
+        "label": "Last Month",
+        "value": "last_month"
+      },
+      {
+        "label": "Last 3 Months",
+        "value": "last_3_months"
+      },
+      {
+        "label": "Year to Date",
+        "value": "ytd"
+      }
+    ],
+    "downloadButton": "Download",
+    "salariesTitle": "Project Salaries",
+    "salariesEmployeesLabel": "Total Employees",
+    "salariesTotalLabel": "Total Salary",
+    "salariesEmpty": "No salary rows for this period.",
+    "salaryColumns": {
+      "name": "Employee Name",
+      "email": "Email",
+      "ctc": "CTC"
+    },
+    "expendituresTitle": "Project Expenditures",
+    "expendituresTotalLabel": "Total Expenditure",
+    "expendituresEmpty": "No expenditures recorded for this period.",
+    "allocationsTitle": "Project Allocations",
+    "allocationsHoursLabel": "Total Hours",
+    "allocationColumns": {
+      "name": "Employee Name",
+      "email": "Email",
+      "allocation": "Allocation %",
+      "expectedHours": "Expected Hours",
+      "actualHours": "Actual Hours",
+      "completion": "Completion %"
+    },
+    "adminCostLabel": "Admin Cost %",
+    "seatingCostLabel": "Seating Cost",
+    "gstLabel": "Include 18% GST",
+    "summary": {
+      "totalCtc": "Total CTC",
+      "totalExpenses": "Total Expenses",
+      "adminCost": "Admin Cost",
+      "gst": "GST (18%)"
+    },
+    "grandTotalLabel": "Total Project Cost:"
+  },
+  "documentsCopy": {
+    "title": "Project Documents",
+    "addButton": "Add Document",
+    "emptyMessage": "No documents uploaded yet",
+    "uploadModalTitle": "Upload New Document",
+    "uploadButton": "Upload Document",
+    "typeLabel": "Document Type",
+    "typePlaceholder": "Enter document type (e.g., Invoice, Contract)",
+    "fileLabel": "Document File (PDF or JPG only)",
+    "fileHelper": "Only PDF and JPG files are supported.",
+    "noFileChosen": "No file chosen",
+    "chooseFile": "Choose File"
+  },
+  "kanbanColumns": [
+    {
+      "id": "todo",
+      "label": "To Do",
+      "tone": "neutral"
+    },
+    {
+      "id": "in_progress",
+      "label": "In Progress",
+      "tone": "info"
+    },
+    {
+      "id": "testing",
+      "label": "Testing",
+      "tone": "brand"
+    },
+    {
+      "id": "done",
+      "label": "Done",
+      "tone": "success"
+    },
+    {
+      "id": "reopened",
+      "label": "Reopened",
+      "tone": "dark"
+    }
+  ],
+  "byProjectId": {},
+  "defaultDetail": {
+    "team": [],
+    "cost": {
+      "totalSalary": 0,
+      "totalExpenditure": 0,
+      "totalExpectedHours": 0,
+      "totalActualHours": 0,
+      "adminCostPct": 0,
+      "seatingCost": 0,
+      "includeGst": false,
+      "gstRate": 18
+    },
+    "tasks": [],
+    "documents": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+    "weeklyOffs":  [
+                       {
+                           "id":  "wo-sat-sun",
+                           "name":  "Saturday \u0026 Sunday",
+                           "employeeCount":  38
+                       },
+                       {
+                           "id":  "wo-sun",
+                           "name":  "Sunday only",
+                           "employeeCount":  7
+                       },
+                       {
+                           "id":  "wo-fri-sat",
+                           "name":  "Friday \u0026 Saturday",
+                           "employeeCount":  3
+                       }
+                   ]
+}

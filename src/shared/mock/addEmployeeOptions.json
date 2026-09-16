@@ -1,0 +1,519 @@
+{
+    "steps":  [
+                  {
+                      "id":  "basic",
+                      "label":  "Basic Details"
+                  },
+                  {
+                      "id":  "job",
+                      "label":  "Job Details"
+                  },
+                  {
+                      "id":  "work",
+                      "label":  "Work Details"
+                  },
+                  {
+                      "id":  "compensation",
+                      "label":  "Compensation"
+                  }
+              ],
+    "defaults":  {
+                     "country":  "India",
+                     "gender":  "Female",
+                     "nationality":  "Indian",
+                     "countryCode":  "+91",
+                     "series":  "full_time",
+                     "timeType":  "Full-time",
+                     "workerType":  "Permanent",
+                     "probation":  "6",
+                     "notice":  "2",
+                     "leavePlan":  "plan-efi-standard",
+                     "holidayList":  "holidays-org",
+                     "weeklyOff":  "sat-sun",
+                     "timeTrackingPolicy":  "office",
+                     "penalizationPolicy":  "tracking",
+                     "overtimePolicy":  "standard",
+                     "payGroup":  "default",
+                     "annualSalary":  "",
+                     "salaryFreq":  "annum",
+                     "bonusIncluded":  false,
+                     "bonusAmount":  "",
+                     "pfEligible":  true,
+                     "esiEligible":  false,
+                     "pfCalculationMode":  "formula",
+                     "pfFixedAmount":  1800,
+                     "structureType":  "general-pf-insurance",
+                     "taxRegime":  "new",
+                     "employeeSequence":  1013
+                 },
+    "numberSeriesTemplates":  [
+                                  {
+                                      "label":  "Full Time",
+                                      "value":  "full_time",
+                                      "prefixPattern":  "{code}",
+                                      "startNumber":  1001
+                                  },
+                                  {
+                                      "label":  "Consultant",
+                                      "value":  "consultant",
+                                      "prefixPattern":  "{code}-C",
+                                      "startNumber":  2001
+                                  },
+                                  {
+                                      "label":  "Intern",
+                                      "value":  "intern",
+                                      "prefixPattern":  "{code}-I",
+                                      "startNumber":  3001
+                                  },
+                                  {
+                                      "label":  "Manually",
+                                      "value":  "manual",
+                                      "prefixPattern":  "",
+                                      "startNumber":  0
+                                  }
+                              ],
+    "genderOptions":  [
+                          {
+                              "label":  "Female",
+                              "value":  "Female"
+                          },
+                          {
+                              "label":  "Male",
+                              "value":  "Male"
+                          },
+                          {
+                              "label":  "Other",
+                              "value":  "Other"
+                          },
+                          {
+                              "label":  "Prefer not to say",
+                              "value":  "Prefer not to say"
+                          }
+                      ],
+    "timeTypeOptions":  [
+                            {
+                                "label":  "Full Time",
+                                "value":  "Full-time"
+                            },
+                            {
+                                "label":  "Part Time",
+                                "value":  "Part-time"
+                            },
+                            {
+                                "label":  "Contract",
+                                "value":  "Contract"
+                            },
+                            {
+                                "label":  "Intern",
+                                "value":  "Intern"
+                            }
+                        ],
+    "workerTypeOptions":  [
+                              {
+                                  "label":  "Permanent",
+                                  "value":  "Permanent"
+                              },
+                              {
+                                  "label":  "Contract",
+                                  "value":  "Contract"
+                              },
+                              {
+                                  "label":  "Consultant",
+                                  "value":  "Consultant"
+                              },
+                              {
+                                  "label":  "Intern",
+                                  "value":  "Intern"
+                              }
+                          ],
+    "businessUnitOptions":  [
+                                {
+                                    "label":  "Corporate",
+                                    "value":  "corporate"
+                                },
+                                {
+                                    "label":  "Delivery",
+                                    "value":  "delivery"
+                                },
+                                {
+                                    "label":  "Engineering",
+                                    "value":  "engineering"
+                                },
+                                {
+                                    "label":  "Sales",
+                                    "value":  "sales"
+                                },
+                                {
+                                    "label":  "Support",
+                                    "value":  "support"
+                                },
+                                {
+                                    "label":  "Finance",
+                                    "value":  "finance"
+                                },
+                                {
+                                    "label":  "HR",
+                                    "value":  "hr"
+                                }
+                            ],
+    "probationOptions":  [
+                             {
+                                 "label":  "1 Month",
+                                 "value":  "1"
+                             },
+                             {
+                                 "label":  "2 Months",
+                                 "value":  "2"
+                             },
+                             {
+                                 "label":  "3 Months",
+                                 "value":  "3"
+                             },
+                             {
+                                 "label":  "4 Months",
+                                 "value":  "4"
+                             },
+                             {
+                                 "label":  "5 Months",
+                                 "value":  "5"
+                             },
+                             {
+                                 "label":  "6 Months",
+                                 "value":  "6"
+                             },
+                             {
+                                 "label":  "7 Months",
+                                 "value":  "7"
+                             },
+                             {
+                                 "label":  "8 Months",
+                                 "value":  "8"
+                             },
+                             {
+                                 "label":  "9 Months",
+                                 "value":  "9"
+                             },
+                             {
+                                 "label":  "10 Months",
+                                 "value":  "10"
+                             },
+                             {
+                                 "label":  "11 Months",
+                                 "value":  "11"
+                             },
+                             {
+                                 "label":  "12 Months",
+                                 "value":  "12"
+                             }
+                         ],
+    "noticeOptions":  [
+                          {
+                              "label":  "1 Month",
+                              "value":  "1"
+                          },
+                          {
+                              "label":  "2 Months",
+                              "value":  "2"
+                          },
+                          {
+                              "label":  "3 Months",
+                              "value":  "3"
+                          },
+                          {
+                              "label":  "4 Months",
+                              "value":  "4"
+                          },
+                          {
+                              "label":  "5 Months",
+                              "value":  "5"
+                          },
+                          {
+                              "label":  "6 Months",
+                              "value":  "6"
+                          },
+                          {
+                              "label":  "7 Months",
+                              "value":  "7"
+                          },
+                          {
+                              "label":  "8 Months",
+                              "value":  "8"
+                          },
+                          {
+                              "label":  "9 Months",
+                              "value":  "9"
+                          },
+                          {
+                              "label":  "10 Months",
+                              "value":  "10"
+                          },
+                          {
+                              "label":  "11 Months",
+                              "value":  "11"
+                          },
+                          {
+                              "label":  "12 Months",
+                              "value":  "12"
+                          }
+                      ],
+    "leavePlanOptions":  [
+                             {
+                                 "label":  "Standard Leave Plan",
+                                 "value":  "plan-efi-standard"
+                             },
+                             {
+                                 "label":  "Executive Leave Plan",
+                                 "value":  "plan-efi-executive"
+                             },
+                             {
+                                 "label":  "Intern Leave Plan",
+                                 "value":  "plan-efi-intern"
+                             }
+                         ],
+    "holidayListOptions":  [
+                               {
+                                   "label":  "India Holidays",
+                                   "value":  "india"
+                               },
+                               {
+                                   "label":  "USA Holidays",
+                                   "value":  "usa"
+                               }
+                           ],
+    "weeklyOffOptions":  [
+                             {
+                                 "label":  "Saturday \u0026 Sunday",
+                                 "value":  "sat-sun"
+                             },
+                             {
+                                 "label":  "Sunday only",
+                                 "value":  "sun"
+                             },
+                             {
+                                 "label":  "Friday \u0026 Saturday",
+                                 "value":  "fri-sat"
+                             }
+                         ],
+    "timeTrackingPolicyOptions":  [
+                                      {
+                                          "label":  "Capture scheme for Office",
+                                          "value":  "office"
+                                      },
+                                      {
+                                          "label":  "Flexible / Remote",
+                                          "value":  "flex"
+                                      }
+                                  ],
+    "penalizationPolicyOptions":  [
+                                      {
+                                          "label":  "Tracking Policy",
+                                          "value":  "tracking"
+                                      },
+                                      {
+                                          "label":  "No penalization",
+                                          "value":  "none"
+                                      }
+                                  ],
+    "overtimePolicyOptions":  [
+                                  {
+                                      "label":  "Standard Overtime",
+                                      "value":  "standard"
+                                  },
+                                  {
+                                      "label":  "No overtime",
+                                      "value":  "none"
+                                  }
+                              ],
+    "payGroupOptions":  [
+                            {
+                                "label":  "Default pay group",
+                                "value":  "default"
+                            },
+                            {
+                                "label":  "Executive pay group",
+                                "value":  "executive"
+                            }
+                        ],
+    "salaryFreqOptions":  [
+                              {
+                                  "label":  "Per annum",
+                                  "value":  "annum"
+                              },
+                              {
+                                  "label":  "Per month",
+                                  "value":  "month"
+                              }
+                          ],
+    "structureOptions":  [
+                             {
+                                 "label":  "General Employees (PF + Insurance)",
+                                 "value":  "general-pf-insurance"
+                             },
+                             {
+                                 "label":  "General Employees without PF with Insurance",
+                                 "value":  "general-no-pf-insurance"
+                             },
+                             {
+                                 "label":  "General Employees with PF without Insurance",
+                                 "value":  "general-pf-no-insurance"
+                             },
+                             {
+                                 "label":  "Consultants",
+                                 "value":  "consultants"
+                             },
+                             {
+                                 "label":  "Interns",
+                                 "value":  "interns"
+                             }
+                         ],
+    "compensationCopy":  {
+                             "salaryStructureLabel":  "Basic Salary Structure",
+                             "earningsHeading":  "Earnings",
+                             "deductionsHeading":  "Deductions",
+                             "totalLabel":  "Total Earnings",
+                             "netPayLabel":  "Net Pay",
+                             "regularSalary":  "Regular salary",
+                             "bonus":  "Bonus",
+                             "totalSummary":  "Total",
+                             "esiEligibleLabel":  "ESI eligible",
+                             "esiWarningTitle":  "ESI not applicable",
+                             "esiWarningBody":  "Monthly salary is ₹{monthly}, which is above ₹{limit}. Only employees earning ₹{limit} or less per month are ESI eligible.",
+                             "esiEligibleHint":  "Monthly salary is ₹{monthly} (within ₹{limit}). ESI is applied automatically for this wage band.",
+                             "esiDisabledWhenPf":  "ESI is not available while Provident fund (PF) is selected. Uncheck PF to enable ESI.",
+                             "pfDisabledWhenEsi":  "Provident fund (PF) is not available while ESI is selected. Uncheck ESI to enable PF.",
+                             "pfDisabledForEsiSalary":  "PF is not available when monthly salary is ₹{limit} or less. ESI is applied automatically.",
+                             "pfEligibleLabel":  "Provident fund (PF) eligible",
+                             "pfCalculationMethod":  "PF calculation method",
+                             "statutoryFormula":  "Statutory formula",
+                             "fixedAmount":  "Fixed amount",
+                             "fixedAmountHint":  "Use a fixed PF contribution amount (default INR 1,800 per month)",
+                             "pfAmountLabel":  "PF amount (INR / month)",
+                             "pfFormulaLines":  [
+                                                    "Employee PF = (Basic + DA) × 12%",
+                                                    "Employer EPF = (Basic + DA) × 3.67%",
+                                                    "Employer EPS = min((Basic + DA), 15,000) × 8.33%",
+                                                    "Total Employer Contribution = Employer EPF + Employer EPS"
+                                                ],
+                             "defaultPfFixedAmount":  1800,
+                             "bonusIncludedLabel":  "Bonus amount is included in the annual salary of {amount}",
+                             "bonusAmountLabel":  "Bonus amount",
+                             "bonusAmountPlaceholder":  "Enter bonus amount",
+                             "bonusAmountHint":  "Enter the annual bonus amount to include in the salary preview.",
+                             "statutoryNotApplicableTitle":  "PF and ESI not applicable",
+                             "statutoryNotApplicableBody":  "Provident fund (PF) and ESI are not applicable for {structure} salary structures.",
+                             "esiMonthlyWageLimit":  21000
+                         },
+    "taxRegimeOptions":  [
+                             {
+                                 "label":  "New Regime (Section 115BAC)",
+                                 "value":  "new"
+                             },
+                             {
+                                 "label":  "Old Regime",
+                                 "value":  "old"
+                             }
+                         ],
+    "managerNoneOption":  {
+                              "label":  "None",
+                              "value":  ""
+                          },
+    "onboardingSettings":  {
+                               "inviteLogin":  {
+                                                   "label":  "Invite employee to login",
+                                                   "info":  "Sends a login invite email so the employee can access the HRMS portal."
+                                               },
+                               "enableOnboarding":  {
+                                                        "label":  "Enable onboarding flow",
+                                                        "info":  "Starts the document collection and onboarding checklist for this employee.",
+                                                        "customiseLabel":  "Customise"
+                                                    }
+                           },
+    "customiseDrawer":  {
+                            "title":  "Customise onboarding documents",
+                            "description":  "Select the documents this employee must submit during onboarding.",
+                            "selectAll":  "Select all",
+                            "resetRequired":  "Reset required",
+                            "requiredBadge":  "Required",
+                            "selectedCount":  "{count} of {total} selected",
+                            "documentsSelected":  "({count} documents selected)",
+                            "cancel":  "Cancel",
+                            "submit":  "Submit"
+                        },
+    "onboardingDocuments":  [
+                                {
+                                    "id":  "doc-aadhaar",
+                                    "label":  "Aadhaar Card",
+                                    "description":  "Government identity proof",
+                                    "required":  true
+                                },
+                                {
+                                    "id":  "doc-pan",
+                                    "label":  "PAN Card",
+                                    "description":  "Tax identity document",
+                                    "required":  true
+                                },
+                                {
+                                    "id":  "doc-passport",
+                                    "label":  "Passport",
+                                    "description":  "Travel / nationality proof",
+                                    "required":  false
+                                },
+                                {
+                                    "id":  "doc-bank",
+                                    "label":  "Cancelled Cheque / Bank Proof",
+                                    "description":  "For payroll account setup",
+                                    "required":  true
+                                },
+                                {
+                                    "id":  "doc-education",
+                                    "label":  "Education Certificates",
+                                    "description":  "Degree / marksheets",
+                                    "required":  false
+                                },
+                                {
+                                    "id":  "doc-experience",
+                                    "label":  "Experience Letters",
+                                    "description":  "Previous employer letters",
+                                    "required":  false
+                                },
+                                {
+                                    "id":  "doc-photo",
+                                    "label":  "Passport Size Photo",
+                                    "description":  "Profile photo for ID card",
+                                    "required":  true
+                                },
+                                {
+                                    "id":  "doc-address",
+                                    "label":  "Address Proof",
+                                    "description":  "Utility bill / rental agreement",
+                                    "required":  false
+                                }
+                            ],
+    "salaryBreakup":  {
+                          "currencyLabel":  "INR",
+                          "pfRate":  0.12,
+                          "pfCap":  1800,
+                          "components":  [
+                                             {
+                                                 "key":  "basic",
+                                                 "label":  "Basic",
+                                                 "monthlyRatio":  0.4
+                                             },
+                                             {
+                                                 "key":  "hra",
+                                                 "label":  "HRA",
+                                                 "monthlyRatio":  0.2
+                                             },
+                                             {
+                                                 "key":  "medical",
+                                                 "label":  "Medical Allowance",
+                                                 "monthlyRatio":  0.05
+                                             },
+                                             {
+                                                 "key":  "special",
+                                                 "label":  "Special Allowance",
+                                                 "monthlyRatio":  "remainder"
+                                             }
+                                         ]
+                      }
+}

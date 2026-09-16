@@ -1,0 +1,58 @@
+[
+    {
+        "id":  "team-platform",
+        "name":  "Platform Engineering",
+        "department":  "Engineering",
+        "lead":  "Karthik Iyer",
+        "members":  22
+    },
+    {
+        "id":  "team-cloud",
+        "name":  "Cloud Operations",
+        "department":  "Engineering",
+        "lead":  "Arjun Rao",
+        "members":  11
+    },
+    {
+        "id":  "team-design",
+        "name":  "Design Studio",
+        "department":  "Engineering",
+        "lead":  "Sneha Reddy",
+        "members":  8
+    },
+    {
+        "id":  "team-people-ops",
+        "name":  "People Operations",
+        "department":  "Human Resources",
+        "lead":  "Priya Menon",
+        "members":  7
+    },
+    {
+        "id":  "team-ta",
+        "name":  "Talent Acquisition",
+        "department":  "Human Resources",
+        "lead":  "Priya Menon",
+        "members":  5
+    },
+    {
+        "id":  "team-corp-fin",
+        "name":  "Corporate Finance",
+        "department":  "Finance",
+        "lead":  "Aditya Shah",
+        "members":  12
+    },
+    {
+        "id":  "team-enterprise-sales",
+        "name":  "Enterprise Sales",
+        "department":  "Sales",
+        "lead":  "Divya Nair",
+        "members":  25
+    },
+    {
+        "id":  "team-core-products",
+        "name":  "Core Products",
+        "department":  "Product",
+        "lead":  "Ishaan Verma",
+        "members":  14
+    }
+]

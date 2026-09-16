@@ -1,0 +1,75 @@
+{
+    "pageTitle":  "Time Attend",
+    "pageSubtitle":  "Attendance, shifts, leave plans, and approvals for your organization",
+    "tabs":  {
+                 "dashboard":  "Dashboard",
+                 "approvals":  "Approvals",
+                 "shifts":  "Shifts / Weekly Offs \u0026 Holidays",
+                 "tracking":  "Attendance Tracking",
+                 "overtime":  "Overtime",
+                 "leave":  "Leave",
+                 "reports":  "Reports",
+                 "settings":  "Settings"
+             },
+    "dashboardSubs":  {
+                          "attendanceSummary":  "Attendance Summary",
+                          "attendanceAnalytics":  "Attendance Analytics",
+                          "leaveSummary":  "Leave Summary",
+                          "leaveAnalytics":  "Leave Analytics"
+                      },
+    "approvalSubs":  {
+                         "leave":  "Leave",
+                         "encashment":  "Leave Encashment",
+                         "compOffs":  "Comp Offs",
+                         "regularizations":  "Regularizations",
+                         "wfh":  "WFH / OD",
+                         "remote":  "Remote Clock-in",
+                         "partial":  "Partial Day",
+                         "overtime":  "Overtime",
+                         "shiftWeekly":  "Shift \u0026 Weekly off"
+                     },
+    "shiftSubs":  {
+                      "shiftWeekly":  "Shift \u0026 Weekly Offs",
+                      "allowance":  "Shift Allowance",
+                      "assignments":  "Assignments",
+                      "holidays":  "Holidays"
+                  },
+    "shiftInner":  {
+                       "shifts":  "Shifts",
+                       "weeklyOffs":  "Weekly Offs",
+                       "rules":  "Shift \u0026 Weekly Off Rules"
+                   },
+    "leaveSubs":  {
+                      "plans":  "Leave Plans",
+                      "types":  "Leave Types",
+                      "balances":  "Leave Balances",
+                      "adjustments":  "Initial Adjustments"
+                  },
+    "addShift":  "Add shift",
+    "addLeavePlan":  "Add leave plan",
+    "addLeaveType":  "Add leave type",
+    "defaultBadge":  "Default",
+    "employeesLabel":  "employees",
+    "approve":  "Approve",
+    "reject":  "Reject",
+    "search":  "Search",
+    "emptyApprovals":  "No pending requests to show.",
+    "shiftsHint":  "Specify shift timings here. These can be assigned to individual employees during onboarding.",
+    "leavePlansHint":  "Configure leave policies/plans for groups of employees. Assign a plan when onboarding.",
+    "onboardingShiftsTitle":  "Shifts (onboarding)",
+    "onboardingShiftsDesc":  "Manage shifts available when adding employees.",
+    "onboardingLeaveTitle":  "Leave plans (onboarding)",
+    "onboardingLeaveDesc":  "Manage leave plans available when adding employees.",
+    "arrivalChartTitle":  "Employees arrival stats",
+    "arrivalChartHint":  "Early / on-time, late, leave, and weekly-off breakdown for the selected range.",
+    "wfhChartTitle":  "Work from home / OD stats",
+    "wfhChartHint":  "WFH, on-duty, and holiday counts across the selected range.",
+    "hoursLeaderboardTitle":  "Avg. work hours leaderboard",
+    "mostLeaveTakenTitle":  "Most leave taken",
+    "leaveDailyTitle":  "Employees leave stats",
+    "leaveByTypeTitle":  "Leave by type",
+    "todayAttendanceTitle":  "Today\u0027s attendance stats",
+    "pastAttendanceTitle":  "Attendance for past dates",
+    "todayLeaveTitle":  "Today\u0027s leave stats",
+    "pastLeaveTitle":  "Leave for past dates"
+}

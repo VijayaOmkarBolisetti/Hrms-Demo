@@ -1,0 +1,2556 @@
+{
+  "uiCopy": {
+    "pageTitle": "Organizations",
+    "pageSubtitle": "Manage structure, onboarding, exits, and documents",
+    "mainTabs": {
+      "dashboard": "Dashboard",
+      "orgStructure": "Org Structure",
+      "onboarding": "Onboarding",
+      "exits": "Exits",
+      "documents": "Documents",
+      "companySetup": "Company Setup",
+      "settings": "Settings"
+    },
+    "onboardingSubTabs": {
+      "preOnboarding": "Pre-onboarding",
+      "onboardingTasks": "Onboarding tasks",
+      "taskTemplates": "Task templates",
+      "settings": "Settings"
+    },
+    "onboardingTaskStatuses": {
+      "notInitiated": "Not Initiated",
+      "inProgress": "In Progress",
+      "completed": "Completed",
+      "skipped": "Skipped"
+    },
+    "exitSubTabs": {
+      "noticePeriod": "Notice Period",
+      "exitProcess": "Exit Process",
+      "exitCompleted": "Exit Completed",
+      "exitSkipped": "Exit Skipped",
+      "taskTemplate": "Task Template"
+    },
+    "documentSubTabs": {
+      "templates": "Document Templates",
+      "employeeDocs": "Employee Documents",
+      "orgDocs": "Organization Documents"
+    },
+    "buttons": {
+      "addEmployee": "Add New Employee",
+      "addTask": "Add Task",
+      "addField": "Add Field",
+      "expandAll": "Expand All",
+      "collapseAll": "Collapse All",
+      "initiate": "Initiate",
+      "complete": "Complete",
+      "skip": "Skip",
+      "viewDetails": "View Details",
+      "save": "Save",
+      "saveTemplate": "Save Template",
+      "continue": "Continue",
+      "back": "Back",
+      "cancel": "Cancel",
+      "applyFilters": "Apply",
+      "resetFilters": "Reset",
+      "searchPlaceholder": "Search by name or ID…",
+      "generate": "Generate"
+    },
+    "dashboard": {
+      "pendingTitle": "Pending Actions",
+      "loginTrendTitle": "Employee Login Summary",
+      "loginRangeLabel": "Last 14 days",
+      "bulkActionsTitle": "Bulk actions",
+      "countsTitle": "Employees",
+      "viewAll": "View all",
+      "sections": {
+        "exits": "Exits",
+        "onboarding": "Onboarding",
+        "probation": "Probation",
+        "notice": "Notice Period",
+        "birthdays": "Birthdays",
+        "anniversaries": "Work anniversaries"
+      }
+    },
+    "orgStructure": {
+      "title": "Organization Structure",
+      "description": "View the organizational hierarchy and reporting structure.",
+      "projectFilterLabel": "Filter by project",
+      "allProjects": "All projects"
+    },
+    "preOnboarding": {
+      "title": "Pre-onboarding",
+      "description": "Candidates preparing to join",
+      "loading": "Loading pre-onboarding…",
+      "tableColumns": {
+        "candidate": "Candidate",
+        "department": "Department",
+        "role": "Role",
+        "joining": "Joining",
+        "status": "Status",
+        "progress": "Progress"
+      }
+    },
+    "onboardingTasks": {
+      "title": "Onboarding tasks",
+      "description": "Track task progress by employee",
+      "drawerTitle": "Onboarding checklist",
+      "checklistTitle": "Assigned tasks & documents",
+      "assignTitle": "Assign tasks",
+      "assignDescription": "Select task templates and documents to assign to this employee.",
+      "assignPack": "Assign default pack",
+      "addTasks": "Add tasks",
+      "initiatePack": "Initiate onboarding",
+      "noTasks": "No tasks assigned yet. Assign from templates to get started.",
+      "uploadLabel": "Upload",
+      "uploadedLabel": "Uploaded",
+      "pendingLabel": "Pending",
+      "progressLabel": "Overall progress",
+      "loading": "Loading onboarding tasks…",
+      "ownerLabel": "Owner",
+      "tasksCountSuffix": "tasks",
+      "actionsAriaLabel": "Actions",
+      "assignSections": {
+        "templates": "Task templates",
+        "documents": "Documents"
+      },
+      "itemStatuses": {
+        "completed": "Completed",
+        "skipped": "Skipped"
+      },
+      "tableColumns": {
+        "employee": "Employee",
+        "department": "Department",
+        "location": "Location",
+        "joining": "Joining",
+        "tasks": "Tasks",
+        "owner": "Owner",
+        "status": "Status"
+      },
+      "filterLabels": {
+        "department": "Department",
+        "location": "Location",
+        "joiningMonth": "Joining month"
+      }
+    },
+    "taskTemplates": {
+      "title": "Task templates",
+      "description": "Reusable onboarding checklist items",
+      "modalTitle": "Add task template",
+      "loading": "Loading templates…",
+      "tableColumns": {
+        "task": "Task",
+        "owner": "Owner",
+        "when": "When",
+        "due": "Due"
+      },
+      "fields": {
+        "name": "Task name",
+        "owner": "Owner",
+        "when": "When",
+        "dueDate": "Due (days)"
+      }
+    },
+    "onboardingSettings": {
+      "title": "Onboarding settings",
+      "description": "Configure automation and reminders",
+      "onboardingTabHint": "Process options for how onboarding runs in this organization.",
+      "loading": "Loading settings…",
+      "subTabs": {
+        "onboarding": "Onboarding",
+        "documents": "Documents",
+        "legalEntity": "Legal entity",
+        "jobTitles": "Job titles",
+        "departments": "Departments",
+        "numberSeries": "Number series"
+      },
+      "documents": {
+        "title": "Required onboarding documents",
+        "description": "Choose which documents employees must submit during onboarding. Org admins set organization defaults; branch admins can override for their branch.",
+        "scopeLabel": "Apply settings to",
+        "orgScopeLabel": "Organization-wide",
+        "branchScopeHint": "Configuring required documents for branch: {branch}",
+        "branchFallback": "your branch",
+        "noAccess": "Only org or branch admins can manage onboarding documents.",
+        "selectAll": "Select all",
+        "resetRequired": "Reset to catalog defaults",
+        "requiredBadge": "Required",
+        "selectedCount": "{count} of {total} selected",
+        "savedMessage": "Document requirements saved.",
+        "addDocument": "Add document",
+        "modalTitle": "Add onboarding document",
+        "customBadge": "Custom",
+        "addedMessage": "Document added and selected.",
+        "fields": {
+          "name": "Document name",
+          "description": "Description"
+        }
+      }
+    },
+    "exits": {
+      "title": "Employee exits",
+      "description": "Notice period and exit workflows",
+      "drawerTitle": "Exit details",
+      "checklistTitle": "Exit checklist",
+      "taskTemplateTitle": "Task Template Management",
+      "taskTemplateDescription": "Configure the fields and tasks that appear in the exit process details view.",
+      "exitTaskTemplateHeading": "Exit Task Template",
+      "exitTaskTemplateHint": "These fields appear when viewing an employee exit.",
+      "addFieldTitle": "Add New Field",
+      "detailFields": {
+        "department": "Department",
+        "manager": "Manager",
+        "reason": "Reason",
+        "noticeStart": "Notice start",
+        "lastWorkingDay": "Last working day",
+        "status": "Status"
+      }
+    },
+    "documents": {
+      "templatesTitle": "Document templates",
+      "templatesDescription": "Generate agreements, employee letters or compliance forms and send for signature/upload/acknowledgement.",
+      "createTemplate": "Create template",
+      "createGeneration": "Document generation template",
+      "createUploadRequest": "Upload request template",
+      "employeeDocsTitle": "Employee documents",
+      "employeeDocsDescription": "Per-employee document vault (coming soon)",
+      "orgDocsTitle": "Organization documents",
+      "orgDocsDescription": "Company-wide policies and filings (coming soon)",
+      "emptyEmployee": "Upload employee documents from the employee profile.",
+      "emptyOrg": "Organization policies will appear here once uploaded.",
+      "actionTypeFilterOptions": [
+        {
+          "label": "All",
+          "value": ""
+        },
+        {
+          "label": "Document Generation",
+          "value": "Document Generation"
+        },
+        {
+          "label": "Upload Request",
+          "value": "Upload Request"
+        }
+      ],
+      "templateStatusFilterOptions": [
+        {
+          "label": "All",
+          "value": ""
+        },
+        {
+          "label": "Generated",
+          "value": "generated"
+        },
+        {
+          "label": "Not Generated",
+          "value": "unused"
+        }
+      ],
+      "createNewEmployeeOption": {
+        "label": "Create new employee (manual entry)",
+        "value": "new"
+      }
+    },
+    "exitTaskFieldTypes": [
+      {
+        "label": "Text",
+        "value": "text"
+      },
+      {
+        "label": "Date",
+        "value": "date"
+      },
+      {
+        "label": "Boolean",
+        "value": "boolean"
+      },
+      {
+        "label": "KT",
+        "value": "kt"
+      },
+      {
+        "label": "Number",
+        "value": "number"
+      }
+    ],
+    "settings": {
+      "title": "Organization settings",
+      "description": "Quick links to configure this workspace",
+      "orgDetailsTitle": "Organization details",
+      "orgDetailsDescription": "Legal name, payroll cycle, and workspace metadata",
+      "detailFields": {
+        "name": "Name",
+        "legalName": "Legal name",
+        "code": "Code",
+        "country": "Country",
+        "industry": "Industry",
+        "headquarters": "Headquarters",
+        "workWeek": "Work week",
+        "payroll": "Payroll",
+        "timezone": "Timezone"
+      }
+    }
+  },
+  "onboardingConfig": {
+    "statusOrder": [
+      "Not Initiated",
+      "In Progress",
+      "Completed",
+      "Skipped"
+    ],
+    "documentTaskDefaults": {
+      "owner": "HR",
+      "when": "Before joining",
+      "dueDate": "D-7"
+    },
+    "uploadAccept": ".pdf,.jpg,.jpeg,.png,.doc,.docx",
+    "defaultOwnerFallback": "HR"
+  },
+  "byOrganization": {
+    "org-platform": {
+      "dashboard": {
+        "employeeCounts": [
+          {
+            "id": "total",
+            "label": "Total employees",
+            "value": 3,
+            "icon": "users"
+          },
+          {
+            "id": "fulltime",
+            "label": "FullTime",
+            "value": 3,
+            "icon": "check"
+          },
+          {
+            "id": "intern",
+            "label": "Intern",
+            "value": 0,
+            "icon": "clock"
+          },
+          {
+            "id": "consultants",
+            "label": "Consultants",
+            "value": 0,
+            "icon": "briefcase"
+          }
+        ],
+        "bulkActionGroups": [
+          {
+            "id": "finance",
+            "title": "Employee Financial Bulk Upload (Excel)",
+            "links": [
+              {
+                "id": "fin-ctc",
+                "label": "Employee Bulk CTC, Bonus, Monthly Payroll Upload",
+                "href": "#"
+              },
+              {
+                "id": "fin-details",
+                "label": "Employee Bulk Financial Details Upload",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "id": "projects",
+            "title": "Project Allocation",
+            "links": [
+              {
+                "id": "proj-alloc",
+                "label": "Update Project Allocation",
+                "href": "/projects"
+              }
+            ]
+          },
+          {
+            "id": "expense",
+            "title": "Expense Bulk Upload",
+            "links": [
+              {
+                "id": "exp-bulk",
+                "label": "Expense Bulk Upload",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "id": "updates",
+            "title": "Employee Updates",
+            "links": [
+              {
+                "id": "emp-update",
+                "label": "Update Employees",
+                "href": "/employees"
+              }
+            ]
+          },
+          {
+            "id": "exit",
+            "title": "Exit Employees",
+            "links": [
+              {
+                "id": "exit-bulk",
+                "label": "Exit Bulk Employees",
+                "href": "#exits"
+              }
+            ]
+          },
+          {
+            "id": "letters",
+            "title": "HR Letters",
+            "links": [
+              {
+                "id": "hr-letters",
+                "label": "HR Letters",
+                "href": "#documents"
+              }
+            ]
+          },
+          {
+            "id": "holidays",
+            "title": "Holidays",
+            "links": [
+              {
+                "id": "add-holidays",
+                "label": "Add Holidays",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "id": "bench",
+            "title": "Bench Employees",
+            "links": [
+              {
+                "id": "bench-view",
+                "label": "View Bench Employees",
+                "href": "/employees"
+              }
+            ]
+          }
+        ],
+        "pendingMetrics": [
+          {
+            "id": "documents",
+            "label": "Documents",
+            "value": "3",
+            "tone": "orange"
+          },
+          {
+            "id": "expenses",
+            "label": "Expenses",
+            "value": "$ 0",
+            "tone": "green"
+          },
+          {
+            "id": "probations",
+            "label": "Probations",
+            "value": "0",
+            "tone": "pink"
+          },
+          {
+            "id": "onboarding",
+            "label": "Onboarding Tasks",
+            "value": "2",
+            "tone": "amber"
+          },
+          {
+            "id": "notice",
+            "label": "Notice period",
+            "value": "0",
+            "tone": "blue"
+          },
+          {
+            "id": "exit",
+            "label": "Exit",
+            "value": "0",
+            "tone": "purple"
+          }
+        ],
+        "loginChartData": [
+          {
+            "date": "Jul 11",
+            "value": 1
+          },
+          {
+            "date": "Jul 12",
+            "value": 2
+          },
+          {
+            "date": "Jul 13",
+            "value": 1
+          },
+          {
+            "date": "Jul 14",
+            "value": 2
+          },
+          {
+            "date": "Jul 15",
+            "value": 2
+          },
+          {
+            "date": "Jul 16",
+            "value": 1
+          },
+          {
+            "date": "Jul 17",
+            "value": 2
+          }
+        ],
+        "sectionTotals": {
+          "exits": 0,
+          "onboarding": 1,
+          "probation": 1,
+          "notice": 0,
+          "birthdays": 1,
+          "anniversaries": 1
+        },
+        "exits": [
+          {
+            "id": "org-platform-ex-1",
+            "employeeId": "emp-025",
+            "name": "Divya Nair",
+            "position": "Senior Analyst",
+            "location": "Office Address",
+            "lastDay": "2026-08-31",
+            "status": "Notice Period"
+          }
+        ],
+        "onboarding": [
+          {
+            "id": "org-platform-ob-1",
+            "employeeId": "emp-024",
+            "name": "Karthik Iyer",
+            "position": "Research Analyst",
+            "location": "Office Address",
+            "joiningDate": "2026-08-18",
+            "status": "In Progress"
+          }
+        ],
+        "probation": [
+          {
+            "id": "org-platform-pr-1",
+            "employeeId": "emp-024",
+            "name": "Karthik Iyer",
+            "position": "Research Analyst",
+            "location": "Office Address",
+            "endsOn": "2026-10-12",
+            "progress": 55
+          }
+        ],
+        "notice": [
+          {
+            "id": "org-platform-nt-1",
+            "employeeId": "emp-025",
+            "name": "Divya Nair",
+            "position": "Senior Analyst",
+            "location": "Office Address",
+            "lastDay": "2026-08-31",
+            "daysLeft": 26
+          }
+        ],
+        "birthdays": [
+          {
+            "id": "org-platform-bd-1",
+            "employeeId": "emp-023",
+            "name": "Sneha Reddy",
+            "position": "Org Administrator",
+            "location": "Office Address",
+            "date": "2026-08-12"
+          }
+        ],
+        "anniversaries": [
+          {
+            "id": "org-platform-an-1",
+            "employeeId": "emp-023",
+            "name": "Sneha Reddy",
+            "position": "Org Administrator",
+            "location": "Office Address",
+            "years": 2,
+            "date": "2026-08-05"
+          }
+        ]
+      },
+      "projects": [
+        {
+          "id": "all",
+          "label": "All projects"
+        },
+        {
+          "id": "proj-rdt-insights",
+          "label": "Market Insights"
+        },
+        {
+          "id": "proj-rdt-clinical",
+          "label": "Clinical Analytics"
+        }
+      ],
+      "orgTree": [
+        {
+          "id": "emp-023",
+          "name": "Sneha Reddy",
+          "designation": "Org Administrator",
+          "department": "Human Resources",
+          "children": [
+            {
+              "id": "emp-024",
+              "name": "Karthik Iyer",
+              "designation": "Research Analyst",
+              "department": "Research",
+              "children": []
+            },
+            {
+              "id": "emp-025",
+              "name": "Divya Nair",
+              "designation": "Senior Analyst",
+              "department": "Research",
+              "children": []
+            }
+          ]
+        }
+      ],
+      "preOnboarding": {
+        "statusCounts": [
+          {
+            "id": "not-started",
+            "label": "Not Started",
+            "value": 1
+          },
+          {
+            "id": "in-progress",
+            "label": "In Progress",
+            "value": 1
+          },
+          {
+            "id": "completed",
+            "label": "Completed",
+            "value": 0
+          }
+        ],
+        "employees": [
+          {
+            "id": "eficens-pre-1",
+            "name": "Divya Nair",
+            "email": "new.hire@example.com",
+            "department": "Research",
+            "designation": "Associate",
+            "joiningDate": "2026-09-01",
+            "status": "In Progress",
+            "progress": 40
+          }
+        ]
+      },
+      "onboardingTasks": {
+        "filterOptions": {
+          "departments": [
+            {
+              "label": "All departments",
+              "value": ""
+            },
+            {
+              "label": "Product",
+              "value": "Product"
+            },
+            {
+              "label": "Finance",
+              "value": "Finance"
+            },
+            {
+              "label": "Sales",
+              "value": "Sales"
+            },
+            {
+              "label": "Human Resources",
+              "value": "Human Resources"
+            }
+          ],
+          "locations": [
+            {
+              "label": "All locations",
+              "value": ""
+            },
+            {
+              "label": "Hyderabad",
+              "value": "Hyderabad"
+            },
+            {
+              "label": "Bangalore",
+              "value": "Bangalore"
+            }
+          ],
+          "joiningMonths": [
+            {
+              "label": "All months",
+              "value": ""
+            },
+            {
+              "label": "July 2026",
+              "value": "2026-07"
+            },
+            {
+              "label": "August 2026",
+              "value": "2026-08"
+            }
+          ]
+        },
+        "stats": [
+          {
+            "id": "notInitiated",
+            "label": "Not Initiated",
+            "value": 1
+          },
+          {
+            "id": "inProgress",
+            "label": "In Progress",
+            "value": 1
+          },
+          {
+            "id": "completed",
+            "label": "Completed",
+            "value": 0
+          },
+          {
+            "id": "skipped",
+            "label": "Skipped",
+            "value": 0
+          }
+        ],
+        "employees": [
+          {
+            "id": "eficens-ot-1",
+            "name": "Karthik Iyer",
+            "employeeId": "EFC-1001",
+            "department": "Research",
+            "location": "Hyderabad",
+            "joiningDate": "2026-08-18",
+            "status": "In Progress",
+            "tasksDone": 2,
+            "tasksTotal": 5,
+            "owner": "Sneha Reddy"
+          }
+        ]
+      },
+      "taskTemplates": {
+        "ownerOptions": [
+          {
+            "label": "HR",
+            "value": "HR"
+          },
+          {
+            "label": "IT",
+            "value": "IT"
+          },
+          {
+            "label": "Manager",
+            "value": "Manager"
+          }
+        ],
+        "defaults": {
+          "when": "Before joining",
+          "dueDate": "D+0"
+        },
+        "items": [
+          {
+            "id": "tt-infy-1",
+            "name": "Collect KYC pack",
+            "owner": "HR",
+            "when": "Before joining",
+            "dueDate": "D-7"
+          },
+          {
+            "id": "tt-infy-2",
+            "name": "Provision laptop & VPN",
+            "owner": "IT",
+            "when": "On joining day",
+            "dueDate": "D+0"
+          },
+          {
+            "id": "tt-infy-3",
+            "name": "Assign buddy",
+            "owner": "Manager",
+            "when": "On joining day",
+            "dueDate": "D+1"
+          }
+        ]
+      },
+      "onboardingSettings": [
+        {
+          "id": "auto-initiate",
+          "label": "Auto-initiate onboarding",
+          "description": "Start task pack when pre-onboarding is completed",
+          "enabled": true
+        },
+        {
+          "id": "reminders",
+          "label": "Email reminders",
+          "description": "Send reminder emails for overdue tasks",
+          "enabled": true
+        },
+        {
+          "id": "manager-digest",
+          "label": "Manager weekly digest",
+          "description": "Summarize open onboarding items for managers",
+          "enabled": false
+        },
+        {
+          "id": "skip-approval",
+          "label": "Require skip approval",
+          "description": "HR must approve before skipping a task pack",
+          "enabled": true
+        },
+        {
+          "id": "portal-access",
+          "label": "Pre-join portal access",
+          "description": "Allow candidates to upload docs before day one",
+          "enabled": true
+        }
+      ],
+      "exits": {
+        "noticePeriod": [
+          {
+            "id": "eficens-exit-1",
+            "employeeRef": "emp-025",
+            "lastWorkingDay": "2026-08-31",
+            "noticeStart": "2026-07-15",
+            "reason": "Personal",
+            "status": "Notice Period",
+            "checklist": [
+              {
+                "id": "c1",
+                "label": "Resignation accepted",
+                "done": true
+              },
+              {
+                "id": "c2",
+                "label": "Knowledge transfer planned",
+                "done": true
+              },
+              {
+                "id": "c3",
+                "label": "Asset return scheduled",
+                "done": false
+              },
+              {
+                "id": "c4",
+                "label": "Exit interview booked",
+                "done": false
+              }
+            ]
+          }
+        ],
+        "exitProcess": [
+          {
+            "id": "eficens-exit-proc-1",
+            "employeeRef": "emp-024",
+            "lastWorkingDay": "2026-07-20",
+            "noticeStart": "2026-06-20",
+            "reason": "Better opportunity",
+            "status": "Exit Process",
+            "checklist": [
+              {
+                "id": "c1",
+                "label": "Resignation accepted",
+                "done": true
+              },
+              {
+                "id": "c2",
+                "label": "Knowledge transfer planned",
+                "done": true
+              },
+              {
+                "id": "c3",
+                "label": "Asset return scheduled",
+                "done": false
+              },
+              {
+                "id": "c4",
+                "label": "Exit interview booked",
+                "done": false
+              }
+            ]
+          }
+        ],
+        "exitCompleted": [
+          {
+            "id": "eficens-exit-done-1",
+            "employeeRef": "emp-024",
+            "lastWorkingDay": "2026-05-30",
+            "noticeStart": "2026-04-30",
+            "reason": "Relocation",
+            "status": "Completed",
+            "checklist": [
+              {
+                "id": "c1",
+                "label": "Resignation accepted",
+                "done": true
+              },
+              {
+                "id": "c2",
+                "label": "Knowledge transfer planned",
+                "done": true
+              },
+              {
+                "id": "c3",
+                "label": "Asset return scheduled",
+                "done": true
+              },
+              {
+                "id": "c4",
+                "label": "Exit interview booked",
+                "done": true
+              }
+            ]
+          }
+        ],
+        "exitSkipped": [
+          {
+            "id": "eficens-exit-skip-1",
+            "employeeRef": "emp-025",
+            "lastWorkingDay": "2026-03-15",
+            "noticeStart": "2026-03-01",
+            "reason": "Absconding",
+            "status": "Skipped",
+            "checklist": [
+              {
+                "id": "c1",
+                "label": "Resignation accepted",
+                "done": false
+              },
+              {
+                "id": "c2",
+                "label": "Knowledge transfer planned",
+                "done": false
+              },
+              {
+                "id": "c3",
+                "label": "Asset return scheduled",
+                "done": false
+              },
+              {
+                "id": "c4",
+                "label": "Exit interview booked",
+                "done": false
+              }
+            ]
+          }
+        ],
+        "taskTemplateFields": [
+          {
+            "id": "etf-1",
+            "label": "Resignation Intimated Date",
+            "fieldId": "resignationIntimatedDate",
+            "type": "date",
+            "required": true
+          },
+          {
+            "id": "etf-2",
+            "label": "Expected Notice Period Date",
+            "fieldId": "expectedNoticePeriodDate",
+            "type": "date",
+            "required": true
+          },
+          {
+            "id": "etf-3",
+            "label": "Informed to Manager/HR",
+            "fieldId": "informedToManagerHr",
+            "type": "boolean",
+            "required": true
+          },
+          {
+            "id": "etf-4",
+            "label": "Knowledge Transfer (KT)",
+            "fieldId": "knowledgeTransfer",
+            "type": "kt",
+            "required": false
+          }
+        ]
+      },
+      "documents": {
+        "templates": [
+          {
+            "id": "doc-seed-t1",
+            "name": "Offer letter",
+            "category": "Hiring",
+            "format": "DOCX",
+            "updatedAt": "2026-06-10",
+            "owner": "HR"
+          },
+          {
+            "id": "doc-seed-t2",
+            "name": "Appointment letter",
+            "category": "Hiring",
+            "format": "PDF",
+            "updatedAt": "2026-05-20",
+            "owner": "HR"
+          },
+          {
+            "id": "doc-seed-t3",
+            "name": "Experience letter",
+            "category": "Exit",
+            "format": "DOCX",
+            "updatedAt": "2026-04-05",
+            "owner": "HR"
+          },
+          {
+            "id": "doc-seed-t4",
+            "name": "NDA template",
+            "category": "Compliance",
+            "format": "PDF",
+            "updatedAt": "2026-03-15",
+            "owner": "Legal"
+          }
+        ],
+        "employeeDocsPlaceholder": {
+          "count": 12,
+          "hint": "Documents linked to employee profiles"
+        },
+        "orgDocsPlaceholder": {
+          "count": 4,
+          "hint": "Policies and statutory filings"
+        }
+      },
+      "settingsCards": [
+        {
+          "id": "sc-details",
+          "title": "Organization details",
+          "description": "Legal name, industry, payroll cycle, and timezone",
+          "href": "#org-details",
+          "action": "view-details"
+        },
+        {
+          "id": "sc-branches",
+          "title": "Branches & shifts",
+          "description": "Manage locations and working hours",
+          "href": "/settings",
+          "action": "link"
+        },
+        {
+          "id": "sc-departments",
+          "title": "Departments",
+          "description": "Org units and reporting groups",
+          "href": "/settings",
+          "action": "link"
+        },
+        {
+          "id": "sc-numbering",
+          "title": "Employee ID series",
+          "description": "Configure number series for new hires",
+          "href": "/settings",
+          "action": "link"
+        },
+        {
+          "id": "sc-branding",
+          "title": "Branding",
+          "description": "Logo and theme for employee portals",
+          "href": "/settings",
+          "action": "link"
+        },
+        {
+          "id": "sc-integrations",
+          "title": "Integrations",
+          "description": "SSO, payroll, and calendar sync",
+          "href": "/settings",
+          "action": "link"
+        }
+      ]
+    },
+    "org-stelz": {
+      "dashboard": {
+        "employeeCounts": [
+          {
+            "id": "total",
+            "label": "Total employees",
+            "value": 3,
+            "icon": "users"
+          },
+          {
+            "id": "fulltime",
+            "label": "FullTime",
+            "value": 3,
+            "icon": "check"
+          },
+          {
+            "id": "intern",
+            "label": "Intern",
+            "value": 0,
+            "icon": "clock"
+          },
+          {
+            "id": "consultants",
+            "label": "Consultants",
+            "value": 0,
+            "icon": "briefcase"
+          }
+        ],
+        "bulkActionGroups": [
+          {
+            "id": "finance",
+            "title": "Employee Financial Bulk Upload (Excel)",
+            "links": [
+              {
+                "id": "fin-ctc",
+                "label": "Employee Bulk CTC, Bonus, Monthly Payroll Upload",
+                "href": "#"
+              },
+              {
+                "id": "fin-details",
+                "label": "Employee Bulk Financial Details Upload",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "id": "projects",
+            "title": "Project Allocation",
+            "links": [
+              {
+                "id": "proj-alloc",
+                "label": "Update Project Allocation",
+                "href": "/projects"
+              }
+            ]
+          },
+          {
+            "id": "expense",
+            "title": "Expense Bulk Upload",
+            "links": [
+              {
+                "id": "exp-bulk",
+                "label": "Expense Bulk Upload",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "id": "updates",
+            "title": "Employee Updates",
+            "links": [
+              {
+                "id": "emp-update",
+                "label": "Update Employees",
+                "href": "/employees"
+              }
+            ]
+          },
+          {
+            "id": "exit",
+            "title": "Exit Employees",
+            "links": [
+              {
+                "id": "exit-bulk",
+                "label": "Exit Bulk Employees",
+                "href": "#exits"
+              }
+            ]
+          },
+          {
+            "id": "letters",
+            "title": "HR Letters",
+            "links": [
+              {
+                "id": "hr-letters",
+                "label": "HR Letters",
+                "href": "#documents"
+              }
+            ]
+          },
+          {
+            "id": "holidays",
+            "title": "Holidays",
+            "links": [
+              {
+                "id": "add-holidays",
+                "label": "Add Holidays",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "id": "bench",
+            "title": "Bench Employees",
+            "links": [
+              {
+                "id": "bench-view",
+                "label": "View Bench Employees",
+                "href": "/employees"
+              }
+            ]
+          }
+        ],
+        "pendingMetrics": [
+          {
+            "id": "documents",
+            "label": "Documents",
+            "value": "4",
+            "tone": "orange"
+          },
+          {
+            "id": "expenses",
+            "label": "Expenses",
+            "value": "$ 0",
+            "tone": "green"
+          },
+          {
+            "id": "probations",
+            "label": "Probations",
+            "value": "1",
+            "tone": "pink"
+          },
+          {
+            "id": "onboarding",
+            "label": "Onboarding Tasks",
+            "value": "1",
+            "tone": "amber"
+          },
+          {
+            "id": "notice",
+            "label": "Notice period",
+            "value": "0",
+            "tone": "blue"
+          },
+          {
+            "id": "exit",
+            "label": "Exit",
+            "value": "0",
+            "tone": "purple"
+          }
+        ],
+        "loginChartData": [
+          {
+            "date": "Jul 11",
+            "value": 2
+          },
+          {
+            "date": "Jul 12",
+            "value": 3
+          },
+          {
+            "date": "Jul 13",
+            "value": 2
+          },
+          {
+            "date": "Jul 14",
+            "value": 3
+          },
+          {
+            "date": "Jul 15",
+            "value": 2
+          },
+          {
+            "date": "Jul 16",
+            "value": 3
+          },
+          {
+            "date": "Jul 17",
+            "value": 3
+          }
+        ],
+        "sectionTotals": {
+          "exits": 0,
+          "onboarding": 1,
+          "probation": 1,
+          "notice": 0,
+          "birthdays": 1,
+          "anniversaries": 1
+        },
+        "exits": [
+          {
+            "id": "org-stelz-ex-1",
+            "employeeId": "emp-028",
+            "name": "Lakshmi Patel",
+            "position": "Parking Coordinator",
+            "location": "Office Address",
+            "lastDay": "2026-08-31",
+            "status": "Notice Period"
+          }
+        ],
+        "onboarding": [
+          {
+            "id": "org-stelz-ob-1",
+            "employeeId": "emp-027",
+            "name": "Arjun Rao",
+            "position": "Site Operations Lead",
+            "location": "Office Address",
+            "joiningDate": "2026-08-18",
+            "status": "In Progress"
+          }
+        ],
+        "probation": [
+          {
+            "id": "org-stelz-pr-1",
+            "employeeId": "emp-027",
+            "name": "Arjun Rao",
+            "position": "Site Operations Lead",
+            "location": "Office Address",
+            "endsOn": "2026-10-12",
+            "progress": 55
+          }
+        ],
+        "notice": [
+          {
+            "id": "org-stelz-nt-1",
+            "employeeId": "emp-028",
+            "name": "Lakshmi Patel",
+            "position": "Parking Coordinator",
+            "location": "Office Address",
+            "lastDay": "2026-08-31",
+            "daysLeft": 26
+          }
+        ],
+        "birthdays": [
+          {
+            "id": "org-stelz-bd-1",
+            "employeeId": "emp-026",
+            "name": "Priya Menon",
+            "position": "Org Administrator",
+            "location": "Office Address",
+            "date": "2026-08-12"
+          }
+        ],
+        "anniversaries": [
+          {
+            "id": "org-stelz-an-1",
+            "employeeId": "emp-026",
+            "name": "Priya Menon",
+            "position": "Org Administrator",
+            "location": "Office Address",
+            "years": 2,
+            "date": "2026-08-05"
+          }
+        ]
+      },
+      "projects": [
+        {
+          "id": "all",
+          "label": "All projects"
+        },
+        {
+          "id": "proj-stz-smart",
+          "label": "Smart Parking"
+        },
+        {
+          "id": "proj-stz-elevate",
+          "label": "Elevate to Park"
+        }
+      ],
+      "orgTree": [
+        {
+          "id": "emp-026",
+          "name": "Priya Menon",
+          "designation": "Org Administrator",
+          "department": "Human Resources",
+          "children": [
+            {
+              "id": "emp-027",
+              "name": "Arjun Rao",
+              "designation": "Site Operations Lead",
+              "department": "Operations",
+              "children": [
+                {
+                  "id": "emp-028",
+                  "name": "Lakshmi Patel",
+                  "designation": "Parking Coordinator",
+                  "department": "Operations",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "preOnboarding": {
+        "statusCounts": [
+          {
+            "id": "not-started",
+            "label": "Not Started",
+            "value": 1
+          },
+          {
+            "id": "in-progress",
+            "label": "In Progress",
+            "value": 1
+          },
+          {
+            "id": "completed",
+            "label": "Completed",
+            "value": 0
+          }
+        ],
+        "employees": [
+          {
+            "id": "stelz-pre-1",
+            "name": "Lakshmi Patel",
+            "email": "new.hire@example.com",
+            "department": "Operations",
+            "designation": "Associate",
+            "joiningDate": "2026-09-01",
+            "status": "In Progress",
+            "progress": 40
+          }
+        ]
+      },
+      "onboardingTasks": {
+        "filterOptions": {
+          "departments": [
+            {
+              "label": "All departments",
+              "value": ""
+            },
+            {
+              "label": "Product",
+              "value": "Product"
+            },
+            {
+              "label": "Finance",
+              "value": "Finance"
+            },
+            {
+              "label": "Sales",
+              "value": "Sales"
+            },
+            {
+              "label": "Human Resources",
+              "value": "Human Resources"
+            }
+          ],
+          "locations": [
+            {
+              "label": "All locations",
+              "value": ""
+            },
+            {
+              "label": "Hyderabad",
+              "value": "Hyderabad"
+            },
+            {
+              "label": "Bangalore",
+              "value": "Bangalore"
+            }
+          ],
+          "joiningMonths": [
+            {
+              "label": "All months",
+              "value": ""
+            },
+            {
+              "label": "July 2026",
+              "value": "2026-07"
+            },
+            {
+              "label": "August 2026",
+              "value": "2026-08"
+            }
+          ]
+        },
+        "stats": [
+          {
+            "id": "notInitiated",
+            "label": "Not Initiated",
+            "value": 1
+          },
+          {
+            "id": "inProgress",
+            "label": "In Progress",
+            "value": 1
+          },
+          {
+            "id": "completed",
+            "label": "Completed",
+            "value": 0
+          },
+          {
+            "id": "skipped",
+            "label": "Skipped",
+            "value": 0
+          }
+        ],
+        "employees": [
+          {
+            "id": "stelz-ot-1",
+            "name": "Arjun Rao",
+            "employeeId": "STZ-1001",
+            "department": "Operations",
+            "location": "Bengaluru",
+            "joiningDate": "2026-08-18",
+            "status": "In Progress",
+            "tasksDone": 2,
+            "tasksTotal": 5,
+            "owner": "Priya Menon"
+          }
+        ]
+      },
+      "taskTemplates": {
+        "ownerOptions": [
+          {
+            "label": "HR",
+            "value": "HR"
+          },
+          {
+            "label": "IT",
+            "value": "IT"
+          },
+          {
+            "label": "Manager",
+            "value": "Manager"
+          }
+        ],
+        "defaults": {
+          "when": "Before joining",
+          "dueDate": "D+0"
+        },
+        "items": [
+          {
+            "id": "tt-infy-1",
+            "name": "Collect KYC pack",
+            "owner": "HR",
+            "when": "Before joining",
+            "dueDate": "D-7"
+          },
+          {
+            "id": "tt-infy-2",
+            "name": "Provision laptop & VPN",
+            "owner": "IT",
+            "when": "On joining day",
+            "dueDate": "D+0"
+          },
+          {
+            "id": "tt-infy-3",
+            "name": "Assign buddy",
+            "owner": "Manager",
+            "when": "On joining day",
+            "dueDate": "D+1"
+          }
+        ]
+      },
+      "onboardingSettings": [
+        {
+          "id": "auto-initiate",
+          "label": "Auto-initiate onboarding",
+          "description": "Start task pack when pre-onboarding is completed",
+          "enabled": true
+        },
+        {
+          "id": "reminders",
+          "label": "Email reminders",
+          "description": "Send reminder emails for overdue tasks",
+          "enabled": true
+        },
+        {
+          "id": "manager-digest",
+          "label": "Manager weekly digest",
+          "description": "Summarize open onboarding items for managers",
+          "enabled": false
+        },
+        {
+          "id": "skip-approval",
+          "label": "Require skip approval",
+          "description": "HR must approve before skipping a task pack",
+          "enabled": true
+        },
+        {
+          "id": "portal-access",
+          "label": "Pre-join portal access",
+          "description": "Allow candidates to upload docs before day one",
+          "enabled": true
+        }
+      ],
+      "exits": {
+        "noticePeriod": [
+          {
+            "id": "stelz-exit-1",
+            "employeeRef": "emp-028",
+            "lastWorkingDay": "2026-08-31",
+            "noticeStart": "2026-07-15",
+            "reason": "Personal",
+            "status": "Notice Period",
+            "checklist": [
+              {
+                "id": "c1",
+                "label": "Resignation accepted",
+                "done": true
+              },
+              {
+                "id": "c2",
+                "label": "Knowledge transfer planned",
+                "done": true
+              },
+              {
+                "id": "c3",
+                "label": "Asset return scheduled",
+                "done": false
+              },
+              {
+                "id": "c4",
+                "label": "Exit interview booked",
+                "done": false
+              }
+            ]
+          }
+        ],
+        "exitProcess": [
+          {
+            "id": "stelz-exit-proc-1",
+            "employeeRef": "emp-027",
+            "lastWorkingDay": "2026-07-20",
+            "noticeStart": "2026-06-20",
+            "reason": "Better opportunity",
+            "status": "Exit Process",
+            "checklist": [
+              {
+                "id": "c1",
+                "label": "Resignation accepted",
+                "done": true
+              },
+              {
+                "id": "c2",
+                "label": "Knowledge transfer planned",
+                "done": true
+              },
+              {
+                "id": "c3",
+                "label": "Asset return scheduled",
+                "done": false
+              },
+              {
+                "id": "c4",
+                "label": "Exit interview booked",
+                "done": false
+              }
+            ]
+          }
+        ],
+        "exitCompleted": [
+          {
+            "id": "stelz-exit-done-1",
+            "employeeRef": "emp-027",
+            "lastWorkingDay": "2026-05-30",
+            "noticeStart": "2026-04-30",
+            "reason": "Relocation",
+            "status": "Completed",
+            "checklist": [
+              {
+                "id": "c1",
+                "label": "Resignation accepted",
+                "done": true
+              },
+              {
+                "id": "c2",
+                "label": "Knowledge transfer planned",
+                "done": true
+              },
+              {
+                "id": "c3",
+                "label": "Asset return scheduled",
+                "done": true
+              },
+              {
+                "id": "c4",
+                "label": "Exit interview booked",
+                "done": true
+              }
+            ]
+          }
+        ],
+        "exitSkipped": [
+          {
+            "id": "stelz-exit-skip-1",
+            "employeeRef": "emp-028",
+            "lastWorkingDay": "2026-03-15",
+            "noticeStart": "2026-03-01",
+            "reason": "Absconding",
+            "status": "Skipped",
+            "checklist": [
+              {
+                "id": "c1",
+                "label": "Resignation accepted",
+                "done": false
+              },
+              {
+                "id": "c2",
+                "label": "Knowledge transfer planned",
+                "done": false
+              },
+              {
+                "id": "c3",
+                "label": "Asset return scheduled",
+                "done": false
+              },
+              {
+                "id": "c4",
+                "label": "Exit interview booked",
+                "done": false
+              }
+            ]
+          }
+        ],
+        "taskTemplateFields": [
+          {
+            "id": "etf-1",
+            "label": "Resignation Intimated Date",
+            "fieldId": "resignationIntimatedDate",
+            "type": "date",
+            "required": true
+          },
+          {
+            "id": "etf-2",
+            "label": "Expected Notice Period Date",
+            "fieldId": "expectedNoticePeriodDate",
+            "type": "date",
+            "required": true
+          },
+          {
+            "id": "etf-3",
+            "label": "Informed to Manager/HR",
+            "fieldId": "informedToManagerHr",
+            "type": "boolean",
+            "required": true
+          },
+          {
+            "id": "etf-4",
+            "label": "Knowledge Transfer (KT)",
+            "fieldId": "knowledgeTransfer",
+            "type": "kt",
+            "required": false
+          }
+        ]
+      },
+      "documents": {
+        "templates": [
+          {
+            "id": "doc-seed-t1",
+            "name": "Offer letter",
+            "category": "Hiring",
+            "format": "DOCX",
+            "updatedAt": "2026-06-10",
+            "owner": "HR"
+          },
+          {
+            "id": "doc-seed-t2",
+            "name": "Appointment letter",
+            "category": "Hiring",
+            "format": "PDF",
+            "updatedAt": "2026-05-20",
+            "owner": "HR"
+          },
+          {
+            "id": "doc-seed-t3",
+            "name": "Experience letter",
+            "category": "Exit",
+            "format": "DOCX",
+            "updatedAt": "2026-04-05",
+            "owner": "HR"
+          },
+          {
+            "id": "doc-seed-t4",
+            "name": "NDA template",
+            "category": "Compliance",
+            "format": "PDF",
+            "updatedAt": "2026-03-15",
+            "owner": "Legal"
+          }
+        ],
+        "employeeDocsPlaceholder": {
+          "count": 12,
+          "hint": "Documents linked to employee profiles"
+        },
+        "orgDocsPlaceholder": {
+          "count": 4,
+          "hint": "Policies and statutory filings"
+        }
+      },
+      "settingsCards": [
+        {
+          "id": "sc-details",
+          "title": "Organization details",
+          "description": "Legal name, industry, payroll cycle, and timezone",
+          "href": "#org-details",
+          "action": "view-details"
+        },
+        {
+          "id": "sc-branches",
+          "title": "Branches & shifts",
+          "description": "Manage locations and working hours",
+          "href": "/settings",
+          "action": "link"
+        },
+        {
+          "id": "sc-departments",
+          "title": "Departments",
+          "description": "Org units and reporting groups",
+          "href": "/settings",
+          "action": "link"
+        },
+        {
+          "id": "sc-numbering",
+          "title": "Employee ID series",
+          "description": "Configure number series for new hires",
+          "href": "/settings",
+          "action": "link"
+        },
+        {
+          "id": "sc-branding",
+          "title": "Branding",
+          "description": "Logo and theme for employee portals",
+          "href": "/settings",
+          "action": "link"
+        },
+        {
+          "id": "sc-integrations",
+          "title": "Integrations",
+          "description": "SSO, payroll, and calendar sync",
+          "href": "/settings",
+          "action": "link"
+        }
+      ]
+    },
+    "org-stocknavii": {
+      "dashboard": {
+        "employeeCounts": [
+          {
+            "id": "total",
+            "label": "Total employees",
+            "value": 3,
+            "icon": "users"
+          },
+          {
+            "id": "fulltime",
+            "label": "FullTime",
+            "value": 3,
+            "icon": "check"
+          },
+          {
+            "id": "intern",
+            "label": "Intern",
+            "value": 0,
+            "icon": "clock"
+          },
+          {
+            "id": "consultants",
+            "label": "Consultants",
+            "value": 0,
+            "icon": "briefcase"
+          }
+        ],
+        "bulkActionGroups": [
+          {
+            "id": "finance",
+            "title": "Employee Financial Bulk Upload (Excel)",
+            "links": [
+              {
+                "id": "fin-ctc",
+                "label": "Employee Bulk CTC, Bonus, Monthly Payroll Upload",
+                "href": "#"
+              },
+              {
+                "id": "fin-details",
+                "label": "Employee Bulk Financial Details Upload",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "id": "projects",
+            "title": "Project Allocation",
+            "links": [
+              {
+                "id": "proj-alloc",
+                "label": "Update Project Allocation",
+                "href": "/projects"
+              }
+            ]
+          },
+          {
+            "id": "expense",
+            "title": "Expense Bulk Upload",
+            "links": [
+              {
+                "id": "exp-bulk",
+                "label": "Expense Bulk Upload",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "id": "updates",
+            "title": "Employee Updates",
+            "links": [
+              {
+                "id": "emp-update",
+                "label": "Update Employees",
+                "href": "/employees"
+              }
+            ]
+          },
+          {
+            "id": "exit",
+            "title": "Exit Employees",
+            "links": [
+              {
+                "id": "exit-bulk",
+                "label": "Exit Bulk Employees",
+                "href": "#exits"
+              }
+            ]
+          },
+          {
+            "id": "letters",
+            "title": "HR Letters",
+            "links": [
+              {
+                "id": "hr-letters",
+                "label": "HR Letters",
+                "href": "#documents"
+              }
+            ]
+          },
+          {
+            "id": "holidays",
+            "title": "Holidays",
+            "links": [
+              {
+                "id": "add-holidays",
+                "label": "Add Holidays",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "id": "bench",
+            "title": "Bench Employees",
+            "links": [
+              {
+                "id": "bench-view",
+                "label": "View Bench Employees",
+                "href": "/employees"
+              }
+            ]
+          }
+        ],
+        "pendingMetrics": [
+          {
+            "id": "documents",
+            "label": "Documents",
+            "value": "4",
+            "tone": "orange"
+          },
+          {
+            "id": "expenses",
+            "label": "Expenses",
+            "value": "$ 0",
+            "tone": "green"
+          },
+          {
+            "id": "probations",
+            "label": "Probations",
+            "value": "1",
+            "tone": "pink"
+          },
+          {
+            "id": "onboarding",
+            "label": "Onboarding Tasks",
+            "value": "1",
+            "tone": "amber"
+          },
+          {
+            "id": "notice",
+            "label": "Notice period",
+            "value": "0",
+            "tone": "blue"
+          },
+          {
+            "id": "exit",
+            "label": "Exit",
+            "value": "0",
+            "tone": "purple"
+          }
+        ],
+        "loginChartData": [
+          {
+            "date": "Jul 11",
+            "value": 2
+          },
+          {
+            "date": "Jul 12",
+            "value": 3
+          },
+          {
+            "date": "Jul 13",
+            "value": 2
+          },
+          {
+            "date": "Jul 14",
+            "value": 3
+          },
+          {
+            "date": "Jul 15",
+            "value": 2
+          },
+          {
+            "date": "Jul 16",
+            "value": 3
+          },
+          {
+            "date": "Jul 17",
+            "value": 3
+          }
+        ],
+        "sectionTotals": {
+          "exits": 0,
+          "onboarding": 1,
+          "probation": 1,
+          "notice": 0,
+          "birthdays": 1,
+          "anniversaries": 1
+        },
+        "exits": [
+          {
+            "id": "org-stocknavii-ex-1",
+            "employeeId": "emp-031",
+            "name": "Ishaan Verma",
+            "position": "Trading Analyst",
+            "location": "Office Address",
+            "lastDay": "2026-08-31",
+            "status": "Notice Period"
+          }
+        ],
+        "onboarding": [
+          {
+            "id": "org-stocknavii-ob-1",
+            "employeeId": "emp-030",
+            "name": "Aditya Shah",
+            "position": "Product Manager",
+            "location": "Office Address",
+            "joiningDate": "2026-08-18",
+            "status": "In Progress"
+          }
+        ],
+        "probation": [
+          {
+            "id": "org-stocknavii-pr-1",
+            "employeeId": "emp-030",
+            "name": "Aditya Shah",
+            "position": "Product Manager",
+            "location": "Office Address",
+            "endsOn": "2026-10-12",
+            "progress": 55
+          }
+        ],
+        "notice": [
+          {
+            "id": "org-stocknavii-nt-1",
+            "employeeId": "emp-031",
+            "name": "Ishaan Verma",
+            "position": "Trading Analyst",
+            "location": "Office Address",
+            "lastDay": "2026-08-31",
+            "daysLeft": 26
+          }
+        ],
+        "birthdays": [
+          {
+            "id": "org-stocknavii-bd-1",
+            "employeeId": "emp-029",
+            "name": "Meera Kapoor",
+            "position": "Org Administrator",
+            "location": "Office Address",
+            "date": "2026-08-12"
+          }
+        ],
+        "anniversaries": [
+          {
+            "id": "org-stocknavii-an-1",
+            "employeeId": "emp-029",
+            "name": "Meera Kapoor",
+            "position": "Org Administrator",
+            "location": "Office Address",
+            "years": 2,
+            "date": "2026-08-05"
+          }
+        ]
+      },
+      "projects": [
+        {
+          "id": "all",
+          "label": "All projects"
+        },
+        {
+          "id": "proj-snv-nav",
+          "label": "Navii Markets"
+        },
+        {
+          "id": "proj-snv-wealth",
+          "label": "Wealth OS"
+        }
+      ],
+      "orgTree": [
+        {
+          "id": "emp-029",
+          "name": "Meera Kapoor",
+          "designation": "Org Administrator",
+          "department": "Human Resources",
+          "children": [
+            {
+              "id": "emp-030",
+              "name": "Aditya Shah",
+              "designation": "Product Manager",
+              "department": "Product & Trading",
+              "children": [
+                {
+                  "id": "emp-031",
+                  "name": "Ishaan Verma",
+                  "designation": "Trading Analyst",
+                  "department": "Product & Trading",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "preOnboarding": {
+        "statusCounts": [
+          {
+            "id": "not-started",
+            "label": "Not Started",
+            "value": 1
+          },
+          {
+            "id": "in-progress",
+            "label": "In Progress",
+            "value": 1
+          },
+          {
+            "id": "completed",
+            "label": "Completed",
+            "value": 0
+          }
+        ],
+        "employees": [
+          {
+            "id": "stocknavii-pre-1",
+            "name": "Ishaan Verma",
+            "email": "new.hire@example.com",
+            "department": "Trading",
+            "designation": "Associate",
+            "joiningDate": "2026-09-01",
+            "status": "In Progress",
+            "progress": 40
+          }
+        ]
+      },
+      "onboardingTasks": {
+        "filterOptions": {
+          "departments": [
+            {
+              "label": "All departments",
+              "value": ""
+            },
+            {
+              "label": "Product",
+              "value": "Product"
+            },
+            {
+              "label": "Finance",
+              "value": "Finance"
+            },
+            {
+              "label": "Sales",
+              "value": "Sales"
+            },
+            {
+              "label": "Human Resources",
+              "value": "Human Resources"
+            }
+          ],
+          "locations": [
+            {
+              "label": "All locations",
+              "value": ""
+            },
+            {
+              "label": "Hyderabad",
+              "value": "Hyderabad"
+            },
+            {
+              "label": "Bangalore",
+              "value": "Bangalore"
+            }
+          ],
+          "joiningMonths": [
+            {
+              "label": "All months",
+              "value": ""
+            },
+            {
+              "label": "July 2026",
+              "value": "2026-07"
+            },
+            {
+              "label": "August 2026",
+              "value": "2026-08"
+            }
+          ]
+        },
+        "stats": [
+          {
+            "id": "notInitiated",
+            "label": "Not Initiated",
+            "value": 1
+          },
+          {
+            "id": "inProgress",
+            "label": "In Progress",
+            "value": 1
+          },
+          {
+            "id": "completed",
+            "label": "Completed",
+            "value": 0
+          },
+          {
+            "id": "skipped",
+            "label": "Skipped",
+            "value": 0
+          }
+        ],
+        "employees": [
+          {
+            "id": "stocknavii-ot-1",
+            "name": "Aditya Shah",
+            "employeeId": "SNV-1001",
+            "department": "Product",
+            "location": "Mumbai",
+            "joiningDate": "2026-08-18",
+            "status": "In Progress",
+            "tasksDone": 2,
+            "tasksTotal": 5,
+            "owner": "Meera Kapoor"
+          }
+        ]
+      },
+      "taskTemplates": {
+        "ownerOptions": [
+          {
+            "label": "HR",
+            "value": "HR"
+          },
+          {
+            "label": "IT",
+            "value": "IT"
+          },
+          {
+            "label": "Manager",
+            "value": "Manager"
+          }
+        ],
+        "defaults": {
+          "when": "Before joining",
+          "dueDate": "D+0"
+        },
+        "items": [
+          {
+            "id": "tt-infy-1",
+            "name": "Collect KYC pack",
+            "owner": "HR",
+            "when": "Before joining",
+            "dueDate": "D-7"
+          },
+          {
+            "id": "tt-infy-2",
+            "name": "Provision laptop & VPN",
+            "owner": "IT",
+            "when": "On joining day",
+            "dueDate": "D+0"
+          },
+          {
+            "id": "tt-infy-3",
+            "name": "Assign buddy",
+            "owner": "Manager",
+            "when": "On joining day",
+            "dueDate": "D+1"
+          }
+        ]
+      },
+      "onboardingSettings": [
+        {
+          "id": "auto-initiate",
+          "label": "Auto-initiate onboarding",
+          "description": "Start task pack when pre-onboarding is completed",
+          "enabled": true
+        },
+        {
+          "id": "reminders",
+          "label": "Email reminders",
+          "description": "Send reminder emails for overdue tasks",
+          "enabled": true
+        },
+        {
+          "id": "manager-digest",
+          "label": "Manager weekly digest",
+          "description": "Summarize open onboarding items for managers",
+          "enabled": false
+        },
+        {
+          "id": "skip-approval",
+          "label": "Require skip approval",
+          "description": "HR must approve before skipping a task pack",
+          "enabled": true
+        },
+        {
+          "id": "portal-access",
+          "label": "Pre-join portal access",
+          "description": "Allow candidates to upload docs before day one",
+          "enabled": true
+        }
+      ],
+      "exits": {
+        "noticePeriod": [
+          {
+            "id": "stocknavii-exit-1",
+            "employeeRef": "emp-031",
+            "lastWorkingDay": "2026-08-31",
+            "noticeStart": "2026-07-15",
+            "reason": "Personal",
+            "status": "Notice Period",
+            "checklist": [
+              {
+                "id": "c1",
+                "label": "Resignation accepted",
+                "done": true
+              },
+              {
+                "id": "c2",
+                "label": "Knowledge transfer planned",
+                "done": true
+              },
+              {
+                "id": "c3",
+                "label": "Asset return scheduled",
+                "done": false
+              },
+              {
+                "id": "c4",
+                "label": "Exit interview booked",
+                "done": false
+              }
+            ]
+          }
+        ],
+        "exitProcess": [
+          {
+            "id": "stocknavii-exit-proc-1",
+            "employeeRef": "emp-030",
+            "lastWorkingDay": "2026-07-20",
+            "noticeStart": "2026-06-20",
+            "reason": "Better opportunity",
+            "status": "Exit Process",
+            "checklist": [
+              {
+                "id": "c1",
+                "label": "Resignation accepted",
+                "done": true
+              },
+              {
+                "id": "c2",
+                "label": "Knowledge transfer planned",
+                "done": true
+              },
+              {
+                "id": "c3",
+                "label": "Asset return scheduled",
+                "done": false
+              },
+              {
+                "id": "c4",
+                "label": "Exit interview booked",
+                "done": false
+              }
+            ]
+          }
+        ],
+        "exitCompleted": [
+          {
+            "id": "stocknavii-exit-done-1",
+            "employeeRef": "emp-030",
+            "lastWorkingDay": "2026-05-30",
+            "noticeStart": "2026-04-30",
+            "reason": "Relocation",
+            "status": "Completed",
+            "checklist": [
+              {
+                "id": "c1",
+                "label": "Resignation accepted",
+                "done": true
+              },
+              {
+                "id": "c2",
+                "label": "Knowledge transfer planned",
+                "done": true
+              },
+              {
+                "id": "c3",
+                "label": "Asset return scheduled",
+                "done": true
+              },
+              {
+                "id": "c4",
+                "label": "Exit interview booked",
+                "done": true
+              }
+            ]
+          }
+        ],
+        "exitSkipped": [
+          {
+            "id": "stocknavii-exit-skip-1",
+            "employeeRef": "emp-031",
+            "lastWorkingDay": "2026-03-15",
+            "noticeStart": "2026-03-01",
+            "reason": "Absconding",
+            "status": "Skipped",
+            "checklist": [
+              {
+                "id": "c1",
+                "label": "Resignation accepted",
+                "done": false
+              },
+              {
+                "id": "c2",
+                "label": "Knowledge transfer planned",
+                "done": false
+              },
+              {
+                "id": "c3",
+                "label": "Asset return scheduled",
+                "done": false
+              },
+              {
+                "id": "c4",
+                "label": "Exit interview booked",
+                "done": false
+              }
+            ]
+          }
+        ],
+        "taskTemplateFields": [
+          {
+            "id": "etf-1",
+            "label": "Resignation Intimated Date",
+            "fieldId": "resignationIntimatedDate",
+            "type": "date",
+            "required": true
+          },
+          {
+            "id": "etf-2",
+            "label": "Expected Notice Period Date",
+            "fieldId": "expectedNoticePeriodDate",
+            "type": "date",
+            "required": true
+          },
+          {
+            "id": "etf-3",
+            "label": "Informed to Manager/HR",
+            "fieldId": "informedToManagerHr",
+            "type": "boolean",
+            "required": true
+          },
+          {
+            "id": "etf-4",
+            "label": "Knowledge Transfer (KT)",
+            "fieldId": "knowledgeTransfer",
+            "type": "kt",
+            "required": false
+          }
+        ]
+      },
+      "documents": {
+        "templates": [
+          {
+            "id": "doc-seed-t1",
+            "name": "Offer letter",
+            "category": "Hiring",
+            "format": "DOCX",
+            "updatedAt": "2026-06-10",
+            "owner": "HR"
+          },
+          {
+            "id": "doc-seed-t2",
+            "name": "Appointment letter",
+            "category": "Hiring",
+            "format": "PDF",
+            "updatedAt": "2026-05-20",
+            "owner": "HR"
+          },
+          {
+            "id": "doc-seed-t3",
+            "name": "Experience letter",
+            "category": "Exit",
+            "format": "DOCX",
+            "updatedAt": "2026-04-05",
+            "owner": "HR"
+          },
+          {
+            "id": "doc-seed-t4",
+            "name": "NDA template",
+            "category": "Compliance",
+            "format": "PDF",
+            "updatedAt": "2026-03-15",
+            "owner": "Legal"
+          }
+        ],
+        "employeeDocsPlaceholder": {
+          "count": 12,
+          "hint": "Documents linked to employee profiles"
+        },
+        "orgDocsPlaceholder": {
+          "count": 4,
+          "hint": "Policies and statutory filings"
+        }
+      },
+      "settingsCards": [
+        {
+          "id": "sc-details",
+          "title": "Organization details",
+          "description": "Legal name, industry, payroll cycle, and timezone",
+          "href": "#org-details",
+          "action": "view-details"
+        },
+        {
+          "id": "sc-branches",
+          "title": "Branches & shifts",
+          "description": "Manage locations and working hours",
+          "href": "/settings",
+          "action": "link"
+        },
+        {
+          "id": "sc-departments",
+          "title": "Departments",
+          "description": "Org units and reporting groups",
+          "href": "/settings",
+          "action": "link"
+        },
+        {
+          "id": "sc-numbering",
+          "title": "Employee ID series",
+          "description": "Configure number series for new hires",
+          "href": "/settings",
+          "action": "link"
+        },
+        {
+          "id": "sc-branding",
+          "title": "Branding",
+          "description": "Logo and theme for employee portals",
+          "href": "/settings",
+          "action": "link"
+        },
+        {
+          "id": "sc-integrations",
+          "title": "Integrations",
+          "description": "SSO, payroll, and calendar sync",
+          "href": "/settings",
+          "action": "link"
+        }
+      ]
+    }
+  }
+}

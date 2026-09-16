@@ -1,0 +1,572 @@
+{
+  "copy": {
+    "subTabs": [
+      {
+        "id": "recurring",
+        "label": "Recurring components"
+      },
+      {
+        "id": "adhoc",
+        "label": "Ad hoc components"
+      },
+      {
+        "id": "order",
+        "label": "Order of components"
+      },
+      {
+        "id": "accounting",
+        "label": "Accounting code"
+      }
+    ],
+    "defaultSubTab": "recurring",
+    "recurring": {
+      "title": "Recurring Components",
+      "subtitle": "This list contains all the recurring salary components under your organization.",
+      "addButton": "Add new component",
+      "whatAreLink": "What are recurring components?",
+      "emptyTitle": "No recurring components",
+      "enableLegend": "Enable",
+      "disableLegend": "Disable"
+    },
+    "adhoc": {
+      "title": "Ad-hoc Components",
+      "subtitle": "This list contains all the ad-hoc salary components (one time payments and deductions) that gets paid out/deducted in your organization.",
+      "addButton": "Add Ad-hoc Allowance",
+      "whatAreLink": "What are Ad-hoc components?",
+      "emptyTitle": "No ad-hoc components",
+      "totalLabel": "Total: {count}"
+    },
+    "order": {
+      "title": "Order of components",
+      "subtitle": "Drag or reorder how salary components appear in structures and payslips.",
+      "emptyTitle": "No components to order"
+    },
+    "accounting": {
+      "title": "Accounting code",
+      "subtitle": "Map salary components to accounting ledger codes.",
+      "emptyTitle": "No accounting mappings yet",
+      "columns": {
+        "component": "Component",
+        "code": "Accounting code",
+        "actions": "Actions"
+      }
+    },
+    "eligibleEmployees": {
+      "drawerTitle": "Eligible employees",
+      "drawerSubtitle": "Employees mapped to {component} in salary structures",
+      "employeeIdHeader": "Employee ID",
+      "nameHeader": "Name",
+      "empty": "No eligible employees found",
+      "close": "Close",
+      "countLabel": "Yes",
+      "countSeparator": " • "
+    },
+    "filters": {
+      "componentType": "Component Type",
+      "componentStatus": "Component Status",
+      "taxability": "Taxability",
+      "allTypes": "All types",
+      "allStatuses": "All statuses",
+      "allTaxability": "All taxability",
+      "searchPlaceholder": "Search"
+    },
+    "columns": {
+      "componentName": "Component name",
+      "type": "Type",
+      "componentType": "Component type",
+      "taxability": "Taxability",
+      "maxLimitYear": "Max limit (year)",
+      "requireDocs": "Require docs",
+      "presentInStructure": "Present in salary structure",
+      "actions": "Actions"
+    },
+    "status": {
+      "yes": "Yes",
+      "no": "No",
+      "autoCalculated": "Auto Calculated",
+      "presentYesCount": "Yes • {count}",
+      "enabledUsed": "This component is Enabled and is used in salary structures.",
+      "cannotDisable": "Cannot be disabled as it is used in salary structures.",
+      "taxableLocked": "This component is Taxable",
+      "taxableLockedHint": "The taxability of this component cannot be changed as it is system defined."
+    },
+    "modals": {
+      "addRecurringTitle": "Add new salary component",
+      "editRecurringTitle": "Edit Salary Component - {name}",
+      "addAdhocTitle": "Add new Ad-hoc Allowance",
+      "editAdhocTitle": "Edit Ad-hoc Allowance - {name}",
+      "componentTypeLabel": "Component type",
+      "earningSectionLabel": "Earning Section",
+      "componentNameLabel": "Component name",
+      "componentNamePlaceholder": "Enter component name",
+      "maxLimitLabel": "Maximum limit per annum",
+      "maxLimitPlaceholder": "Enter amount",
+      "maxLimitAuto": "Auto calculated",
+      "maxLimitHint": "This is the maximum amount any employee can receive in a year. To avoid any manual errors, system will limit the amount to this value.",
+      "addDescription": "+ Add Description",
+      "descriptionLabel": "Description (Optional)",
+      "descriptionRequiredLabel": "Description",
+      "cancel": "Cancel",
+      "discard": "Discard",
+      "add": "Add",
+      "addAllowance": "Add Allowance",
+      "update": "Update",
+      "gotIt": "Got it",
+      "advancedSettings": "Advanced Settings",
+      "beta": "Beta",
+      "explain": "Explain"
+    },
+    "options": {
+      "taxExempted": "This component is tax exempted (non taxable)",
+      "fbp": "This component is part of Flexible Benefit Plan (FBP)/Bouquet of Benefits (BoB)",
+      "arrears": "Include this component in arrears calculation.",
+      "employeeOverride": "Allow this component to be customized and overridden at employee level.",
+      "earningsAndDeductions": "Mark this component as part of both Earnings and Deductions.",
+      "payOutside": "Pay this component outside Regular salary of employees. A separate payment statement will be created.",
+      "hideInPayslip": "Hide component in payslip (and exclude from gross earnings calculation in payslip)",
+      "outsideStructure": "Mark this component outside employee's regular salary in salary structure",
+      "includeInTax": "Include this component in the Tax computation",
+      "notImpactedByLop": "This component value is not impacted by Loss of Pay (LOP), due to employee's attendance or Unpaid leave?",
+      "adjustAgainstSpecial": "Adjust the difference amount (Paid value - Actual value due to LOP) against Special Allowance",
+      "deductTaxQuestion": "Do you deduct the total payable tax on this component in the months it is paid out?",
+      "paySeparatelyQuestion": "Do you want to pay this component separately?",
+      "yes": "Yes",
+      "no": "No",
+      "fixedFormulaSame": "Component value/formula is fixed and is same for all the employees",
+      "fixedFormulaHint": "The value of the component can either be fixed or formula based."
+    },
+    "explainHelp": {
+      "arrears": {
+        "title": "Arrears calculation",
+        "body": "When enabled, any retrospective salary revision for this component is calculated as arrears and paid in the current payroll cycle along with regular earnings."
+      },
+      "earningsAndDeductions": {
+        "title": "Earnings and Deductions",
+        "body": "Marking a component as both Earnings and Deductions means it can appear on either side of payroll depending on configuration, such as recoveries that also affect taxable earnings."
+      },
+      "payOutside": {
+        "title": "Pay outside regular salary",
+        "body": "When enabled, this component is paid through a separate payment statement instead of being included in the regular monthly salary payout."
+      },
+      "deductTax": {
+        "title": "Tax deduction on payout",
+        "body": "If Yes, the full tax liability for this ad-hoc component is deducted in the same month it is paid. If No, tax may be projected across remaining months."
+      },
+      "paySeparately": {
+        "title": "Pay separately",
+        "body": "If Yes, this ad-hoc component is processed as a separate payment and is not clubbed with the regular salary bank transfer."
+      }
+    }
+  },
+  "componentTypeOptions": [
+    {
+      "label": "Fixed",
+      "value": "Fixed"
+    },
+    {
+      "label": "Allowance",
+      "value": "Allowance"
+    },
+    {
+      "label": "Ad hoc Allowance",
+      "value": "Ad hoc Allowance"
+    },
+    {
+      "label": "Deduction",
+      "value": "Deduction"
+    }
+  ],
+  "statusOptions": [
+    {
+      "label": "Enabled",
+      "value": "enabled"
+    },
+    {
+      "label": "Disabled",
+      "value": "disabled"
+    }
+  ],
+  "taxabilityOptions": [
+    {
+      "label": "Taxable",
+      "value": "Taxable"
+    },
+    {
+      "label": "Exempted Section 10(13A)",
+      "value": "Exempted Section 10(13A)"
+    },
+    {
+      "label": "Exempted Section 10",
+      "value": "Exempted Section 10"
+    }
+  ],
+  "earningSectionOptions": [
+    {
+      "label": "Section 17(1) - Salary",
+      "value": "Section 17(1) - Salary"
+    },
+    {
+      "label": "Section 17(2) - Perquisites",
+      "value": "Section 17(2) - Perquisites"
+    },
+    {
+      "label": "Section 17(3) - Profits in lieu of salary",
+      "value": "Section 17(3) - Profits in lieu of salary"
+    }
+  ],
+  "recurringComponents": [
+    {
+      "id": "sc-basic",
+      "name": "Basic",
+      "type": "Fixed",
+      "taxability": "Taxable",
+      "maxLimitYear": null,
+      "maxLimitAuto": true,
+      "requireDocs": false,
+      "presentInStructures": true,
+      "structureCount": 11,
+      "enabled": true,
+      "earningSection": "Section 17(1) - Salary",
+      "description": "",
+      "includeInArrears": true,
+      "allowEmployeeOverride": false,
+      "isFbp": false,
+      "isEarningsAndDeductions": false,
+      "payOutsideRegular": false,
+      "hideInPayslip": false,
+      "outsideStructure": false,
+      "includeInTax": false,
+      "notImpactedByLop": false,
+      "adjustAgainstSpecial": false,
+      "taxExempted": false,
+      "kind": "recurring",
+      "systemDefined": true,
+      "eligibleEmployeeIds": [
+        "emp-023",
+        "emp-024",
+        "emp-025",
+        "emp-026",
+        "emp-027",
+        "emp-028",
+        "emp-029",
+        "emp-030",
+        "emp-031",
+        "emp-024",
+        "emp-025"
+      ]
+    },
+    {
+      "id": "sc-hra",
+      "name": "HRA",
+      "type": "Fixed",
+      "taxability": "Exempted Section 10(13A)",
+      "maxLimitYear": null,
+      "maxLimitAuto": true,
+      "requireDocs": false,
+      "presentInStructures": true,
+      "structureCount": 11,
+      "enabled": true,
+      "earningSection": "Section 17(1) - Salary",
+      "description": "House Rent Allowance or HRA is a part of the salary provided by an employer to his employee for his rented accommodation. HRA exemption can be claimed only if the employee is residing in a rented house. It comes under Section 10 and the exemption.",
+      "includeInArrears": true,
+      "allowEmployeeOverride": false,
+      "isFbp": false,
+      "isEarningsAndDeductions": false,
+      "payOutsideRegular": false,
+      "hideInPayslip": false,
+      "outsideStructure": false,
+      "includeInTax": false,
+      "notImpactedByLop": false,
+      "adjustAgainstSpecial": false,
+      "taxExempted": true,
+      "kind": "recurring",
+      "systemDefined": true,
+      "eligibleEmployeeIds": [
+        "emp-023",
+        "emp-024",
+        "emp-025",
+        "emp-026",
+        "emp-027",
+        "emp-028",
+        "emp-029",
+        "emp-030",
+        "emp-031",
+        "emp-024",
+        "emp-025"
+      ]
+    },
+    {
+      "id": "sc-medical",
+      "name": "Medical Allowance",
+      "type": "Allowance",
+      "taxability": "Taxable",
+      "maxLimitYear": 15000,
+      "maxLimitAuto": false,
+      "requireDocs": true,
+      "presentInStructures": true,
+      "structureCount": 2,
+      "enabled": true,
+      "earningSection": "Section 17(1) - Salary",
+      "description": "A maximum of Rs. 15,000 per annum is allowed as deduction when bills are provided. This can be claimed for self, spouse, children, parents and siblings who are dependent on the employee.",
+      "includeInArrears": true,
+      "allowEmployeeOverride": false,
+      "isFbp": false,
+      "isEarningsAndDeductions": false,
+      "payOutsideRegular": false,
+      "hideInPayslip": false,
+      "outsideStructure": false,
+      "includeInTax": false,
+      "notImpactedByLop": false,
+      "adjustAgainstSpecial": false,
+      "taxExempted": false,
+      "kind": "recurring",
+      "notice": "Medical Allowance is a taxable allowance post F.Y. 2018-19.",
+      "systemDefined": false,
+      "eligibleEmployeeIds": [
+        "emp-023",
+        "emp-027"
+      ]
+    },
+    {
+      "id": "sc-special",
+      "name": "Special Allowance",
+      "type": "Allowance",
+      "taxability": "Taxable",
+      "maxLimitYear": null,
+      "maxLimitAuto": true,
+      "requireDocs": false,
+      "presentInStructures": true,
+      "structureCount": 11,
+      "enabled": true,
+      "earningSection": "Section 17(1) - Salary",
+      "description": "Special Allowance is used as a bucket for allocating the balance of salary left after allocating all the other allowances and components. You can edit the name of Special Allowance to suit your needs.",
+      "includeInArrears": true,
+      "allowEmployeeOverride": false,
+      "isFbp": false,
+      "isEarningsAndDeductions": false,
+      "payOutsideRegular": false,
+      "hideInPayslip": false,
+      "outsideStructure": false,
+      "includeInTax": false,
+      "notImpactedByLop": false,
+      "adjustAgainstSpecial": false,
+      "taxExempted": false,
+      "kind": "recurring",
+      "systemDefined": true,
+      "eligibleEmployeeIds": [
+        "emp-023",
+        "emp-024",
+        "emp-025",
+        "emp-026",
+        "emp-027",
+        "emp-028",
+        "emp-029",
+        "emp-030",
+        "emp-031",
+        "emp-024",
+        "emp-025"
+      ]
+    }
+  ],
+  "adhocComponents": [
+    {
+      "id": "sc-leave-encashment",
+      "name": "Leave Encashment",
+      "type": "Ad hoc Allowance",
+      "taxability": "Taxable",
+      "maxLimitYear": null,
+      "maxLimitAuto": true,
+      "requireDocs": false,
+      "presentInStructures": false,
+      "structureCount": 0,
+      "enabled": true,
+      "earningSection": "Section 17(1) - Salary",
+      "description": "Leave Encashment.",
+      "includeInArrears": false,
+      "allowEmployeeOverride": false,
+      "isFbp": false,
+      "isEarningsAndDeductions": false,
+      "payOutsideRegular": false,
+      "hideInPayslip": false,
+      "outsideStructure": false,
+      "includeInTax": false,
+      "notImpactedByLop": false,
+      "adjustAgainstSpecial": false,
+      "taxExempted": false,
+      "deductTaxOnPayout": false,
+      "paySeparately": false,
+      "fixedFormulaSame": false,
+      "kind": "adhoc",
+      "systemDefined": true,
+      "taxabilityLocked": true
+    },
+    {
+      "id": "sc-ot",
+      "name": "Over Time (OT)",
+      "type": "Ad hoc Allowance",
+      "taxability": "Taxable",
+      "maxLimitYear": null,
+      "maxLimitAuto": true,
+      "requireDocs": false,
+      "presentInStructures": false,
+      "structureCount": 0,
+      "enabled": true,
+      "earningSection": "Section 17(1) - Salary",
+      "description": "",
+      "includeInArrears": false,
+      "allowEmployeeOverride": false,
+      "isFbp": false,
+      "isEarningsAndDeductions": false,
+      "payOutsideRegular": false,
+      "hideInPayslip": false,
+      "outsideStructure": false,
+      "includeInTax": false,
+      "notImpactedByLop": false,
+      "adjustAgainstSpecial": false,
+      "taxExempted": false,
+      "deductTaxOnPayout": false,
+      "paySeparately": false,
+      "fixedFormulaSame": false,
+      "kind": "adhoc",
+      "systemDefined": false
+    },
+    {
+      "id": "sc-shift",
+      "name": "Shift Allowance (SA)",
+      "type": "Ad hoc Allowance",
+      "taxability": "Taxable",
+      "maxLimitYear": null,
+      "maxLimitAuto": true,
+      "requireDocs": false,
+      "presentInStructures": false,
+      "structureCount": 0,
+      "enabled": true,
+      "earningSection": "Section 17(1) - Salary",
+      "description": "",
+      "includeInArrears": false,
+      "allowEmployeeOverride": false,
+      "isFbp": false,
+      "isEarningsAndDeductions": false,
+      "payOutsideRegular": false,
+      "hideInPayslip": false,
+      "outsideStructure": false,
+      "includeInTax": false,
+      "notImpactedByLop": false,
+      "adjustAgainstSpecial": false,
+      "taxExempted": false,
+      "deductTaxOnPayout": false,
+      "paySeparately": false,
+      "fixedFormulaSame": false,
+      "kind": "adhoc",
+      "systemDefined": false
+    },
+    {
+      "id": "sc-health-arrears",
+      "name": "Health Insurance Arrears",
+      "type": "Ad hoc Allowance",
+      "taxability": "Taxable",
+      "maxLimitYear": null,
+      "maxLimitAuto": true,
+      "requireDocs": false,
+      "presentInStructures": false,
+      "structureCount": 0,
+      "enabled": true,
+      "earningSection": "Section 17(1) - Salary",
+      "description": "",
+      "includeInArrears": true,
+      "allowEmployeeOverride": false,
+      "isFbp": false,
+      "isEarningsAndDeductions": false,
+      "payOutsideRegular": false,
+      "hideInPayslip": false,
+      "outsideStructure": false,
+      "includeInTax": false,
+      "notImpactedByLop": false,
+      "adjustAgainstSpecial": false,
+      "taxExempted": false,
+      "deductTaxOnPayout": false,
+      "paySeparately": false,
+      "fixedFormulaSame": false,
+      "kind": "adhoc",
+      "systemDefined": false
+    },
+    {
+      "id": "sc-tax-diff",
+      "name": "Tax difference of F.Y 24-25",
+      "type": "Deduction",
+      "taxability": "Taxable",
+      "maxLimitYear": null,
+      "maxLimitAuto": true,
+      "requireDocs": false,
+      "presentInStructures": false,
+      "structureCount": 0,
+      "enabled": true,
+      "earningSection": "Section 17(1) - Salary",
+      "description": "",
+      "includeInArrears": false,
+      "allowEmployeeOverride": false,
+      "isFbp": false,
+      "isEarningsAndDeductions": true,
+      "payOutsideRegular": false,
+      "hideInPayslip": false,
+      "outsideStructure": false,
+      "includeInTax": true,
+      "notImpactedByLop": false,
+      "adjustAgainstSpecial": false,
+      "taxExempted": false,
+      "deductTaxOnPayout": true,
+      "paySeparately": false,
+      "fixedFormulaSame": false,
+      "kind": "adhoc",
+      "systemDefined": false
+    },
+    {
+      "id": "sc-asset-damage",
+      "name": "Asset Damage Recovery (ADR)",
+      "type": "Deduction",
+      "taxability": "Taxable",
+      "maxLimitYear": null,
+      "maxLimitAuto": true,
+      "requireDocs": false,
+      "presentInStructures": false,
+      "structureCount": 0,
+      "enabled": true,
+      "earningSection": "Section 17(1) - Salary",
+      "description": "",
+      "includeInArrears": false,
+      "allowEmployeeOverride": false,
+      "isFbp": false,
+      "isEarningsAndDeductions": true,
+      "payOutsideRegular": false,
+      "hideInPayslip": false,
+      "outsideStructure": false,
+      "includeInTax": false,
+      "notImpactedByLop": false,
+      "adjustAgainstSpecial": false,
+      "taxExempted": false,
+      "deductTaxOnPayout": false,
+      "paySeparately": false,
+      "fixedFormulaSame": false,
+      "kind": "adhoc",
+      "systemDefined": false
+    }
+  ],
+  "accountingMappings": [
+    {
+      "componentId": "sc-basic",
+      "code": "SAL-BASIC-001"
+    },
+    {
+      "componentId": "sc-hra",
+      "code": "SAL-HRA-002"
+    },
+    {
+      "componentId": "sc-special",
+      "code": "SAL-SPL-003"
+    },
+    {
+      "componentId": "sc-medical",
+      "code": "SAL-MED-004"
+    }
+  ]
+}

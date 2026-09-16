@@ -1,0 +1,79 @@
+[
+    {
+        "id":  "des-eng-mgr",
+        "title":  "Engineering Manager",
+        "department":  "Engineering",
+        "level":  "M2",
+        "employees":  4
+    },
+    {
+        "id":  "des-sse",
+        "title":  "Senior Software Engineer",
+        "department":  "Engineering",
+        "level":  "IC3",
+        "employees":  26
+    },
+    {
+        "id":  "des-devops",
+        "title":  "DevOps Engineer",
+        "department":  "Engineering",
+        "level":  "IC2",
+        "employees":  8
+    },
+    {
+        "id":  "des-ux",
+        "title":  "UX Designer",
+        "department":  "Engineering",
+        "level":  "IC2",
+        "employees":  6
+    },
+    {
+        "id":  "des-hrbp",
+        "title":  "HR Business Partner",
+        "department":  "Human Resources",
+        "level":  "M1",
+        "employees":  3
+    },
+    {
+        "id":  "des-ta",
+        "title":  "Talent Acquisition Specialist",
+        "department":  "Human Resources",
+        "level":  "IC2",
+        "employees":  5
+    },
+    {
+        "id":  "des-pm",
+        "title":  "Product Manager",
+        "department":  "Product",
+        "level":  "IC3",
+        "employees":  9
+    },
+    {
+        "id":  "des-fin-analyst",
+        "title":  "Financial Analyst",
+        "department":  "Finance",
+        "level":  "IC2",
+        "employees":  10
+    },
+    {
+        "id":  "des-fin-manager",
+        "title":  "Finance Manager",
+        "department":  "Finance",
+        "level":  "M2",
+        "employees":  2
+    },
+    {
+        "id":  "des-sales-director",
+        "title":  "Sales Director",
+        "department":  "Sales",
+        "level":  "M3",
+        "employees":  2
+    },
+    {
+        "id":  "des-account-exec",
+        "title":  "Senior Account Executive",
+        "department":  "Sales",
+        "level":  "IC3",
+        "employees":  18
+    }
+]

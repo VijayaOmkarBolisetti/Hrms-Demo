@@ -1,0 +1,55 @@
+{
+    "periodOptions":  [
+                          {
+                              "label":  "This month",
+                              "value":  "month"
+                          },
+                          {
+                              "label":  "This quarter",
+                              "value":  "quarter"
+                          },
+                          {
+                              "label":  "This year",
+                              "value":  "year"
+                          }
+                      ],
+    "defaultPeriod":  "month",
+    "allDepartmentsOption":  {
+                                 "label":  "All",
+                                 "value":  ""
+                             },
+    "attendanceStatusMix":  [
+                                {
+                                    "label":  "Present",
+                                    "value":  72,
+                                    "color":  "bg-success-500"
+                                },
+                                {
+                                    "label":  "Late",
+                                    "value":  12,
+                                    "color":  "bg-warning-500"
+                                },
+                                {
+                                    "label":  "WFH",
+                                    "value":  18,
+                                    "color":  "bg-brand-500"
+                                },
+                                {
+                                    "label":  "Leave",
+                                    "value":  10,
+                                    "color":  "bg-info-500"
+                                },
+                                {
+                                    "label":  "Absent",
+                                    "value":  4,
+                                    "color":  "bg-danger-500"
+                                }
+                            ],
+    "stats":  {
+                  "avgAttendance":  "91%",
+                  "avgAttendanceChange":  "+1.2%",
+                  "attritionYtd":  "4.8%",
+                  "attritionChange":  "-0.6%",
+                  "headcountChangeOrg":  "+2 this month"
+              }
+}

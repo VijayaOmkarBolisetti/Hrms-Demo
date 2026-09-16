@@ -1,0 +1,2273 @@
+{
+  "aboutByEmployee": {
+    "emp-000": {
+      "summary": "Global administrator for the Eficens HRMS platform across tenant organizations.",
+      "loveAboutJob": "Enabling customers to run people ops with clarity and control.",
+      "interests": "SaaS operations, mentoring, travel"
+    },
+    "emp-023": {
+      "summary": "Org administrator for Eficens — people strategy, policies, and branch operations.",
+      "loveAboutJob": "Building a research culture where talent thrives.",
+      "interests": "People analytics, yoga, volunteering"
+    },
+    "emp-024": {
+      "summary": "Research analyst focused on market insights and client deliverables for Eficens.",
+      "loveAboutJob": "Turning complex data into clear recommendations.",
+      "interests": "Running, photography, board games"
+    },
+    "emp-025": {
+      "summary": "Senior analyst supporting Eficens research programs and reporting quality.",
+      "loveAboutJob": "Deep-dive analysis and mentoring junior analysts.",
+      "interests": "Statistics, classical music, hiking"
+    },
+    "emp-026": {
+      "summary": "Org administrator for STELZ — parking & mobility people operations.",
+      "loveAboutJob": "Keeping field and HQ teams aligned on service excellence.",
+      "interests": "Ops excellence, cooking, travel"
+    },
+    "emp-027": {
+      "summary": "Site operations lead coordinating STELZ field teams across Bengaluru sites.",
+      "loveAboutJob": "Solving on-ground issues quickly for customers.",
+      "interests": "Cricket, logistics, coffee"
+    },
+    "emp-028": {
+      "summary": "Parking coordinator ensuring smooth site operations and customer handoffs.",
+      "loveAboutJob": "Making every site visit seamless for drivers.",
+      "interests": "Customer success, podcasts, cycling"
+    },
+    "emp-029": {
+      "summary": "Org administrator for Stock Navii — fintech people ops and compliance readiness.",
+      "loveAboutJob": "Balancing growth with strong people governance.",
+      "interests": "Fintech trends, reading, pilates"
+    },
+    "emp-030": {
+      "summary": "Product manager for Stock Navii trading and wealth experiences.",
+      "loveAboutJob": "Shipping features that investors actually use.",
+      "interests": "Markets, product design, football"
+    },
+    "emp-031": {
+      "summary": "Trading analyst supporting Stock Navii market research and desk workflows.",
+      "loveAboutJob": "Finding signal in noisy market data.",
+      "interests": "Trading journals, chess, running"
+    }
+  },
+  "aboutCopy": {
+    "title": "About",
+    "professionalSummary": "Professional Summary",
+    "loveAboutJob": "What I love about my job?",
+    "interests": "My Interests and Hobbies",
+    "cancel": "Cancel",
+    "saveChanges": "Save Changes",
+    "maxLength": 173
+  },
+  "personalCopy": {
+    "title": "Personal Information",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "displayName": "Display Name",
+    "gender": "Gender",
+    "dateOfBirth": "Date of Birth",
+    "bloodGroup": "Blood Group",
+    "cancel": "Cancel",
+    "saveChanges": "Save Changes"
+  },
+  "contactCopy": {
+    "title": "Contact Information",
+    "contactDetails": "Contact Details",
+    "workPhone": "Work Phone",
+    "primaryNumber": "Primary Number",
+    "workEmail": "Work Email",
+    "personalEmail": "Personal Email",
+    "emergencyContact": "Emergency Contact",
+    "emergencyName": "Name",
+    "emergencyPhone": "Phone Number",
+    "emergencyRelation": "Relation",
+    "cancel": "Cancel",
+    "saveChanges": "Save Changes"
+  },
+  "addressCopy": {
+    "title": "Address Information",
+    "currentAddress": "Current Address",
+    "permanentAddress": "Permanent Address",
+    "sameAsCurrent": "Permanent address same as current",
+    "address": "Address",
+    "city": "City",
+    "state": "State",
+    "pincode": "Pincode",
+    "country": "Country",
+    "cancel": "Cancel",
+    "saveChanges": "Save Changes",
+    "sameAsCurrentView": "Same as Current Address",
+    "edit": "Edit"
+  },
+  "skillsCopy": {
+    "title": "Skills",
+    "selectSkill": "Select Skill",
+    "searchSkills": "Search skills...",
+    "addNewSkill": "Add New Skill",
+    "proficiencyLevel": "Proficiency Level",
+    "addToList": "Add to List",
+    "cancel": "Cancel",
+    "saveChanges": "Save Changes",
+    "edit": "Edit"
+  },
+  "skillCatalog": [
+    "Agile",
+    "API Testing",
+    "Bootstrap",
+    "CSS",
+    "Cypress",
+    "Generative AI with Software Testing",
+    "JavaScript",
+    "Node.js",
+    "Python",
+    "React",
+    "TypeScript",
+    "SQL",
+    "Docker",
+    "Kubernetes",
+    "AWS"
+  ],
+  "skillLevels": [
+    {
+      "label": "Beginner",
+      "value": "Beginner"
+    },
+    {
+      "label": "Intermediate",
+      "value": "Intermediate"
+    },
+    {
+      "label": "Advanced",
+      "value": "Advanced"
+    },
+    {
+      "label": "Expert",
+      "value": "Expert"
+    }
+  ],
+  "educationCopy": {
+    "title": "Education",
+    "editEducation": "Edit Education",
+    "addEducation": "Add Education",
+    "degree": "Degree",
+    "selectDegree": "Select degree",
+    "institution": "Institution",
+    "institutionPlaceholder": "E.G : University of Example",
+    "branch": "Branch/Specialization",
+    "selectBranch": "Select branch",
+    "yearOfJoining": "Year of Joining",
+    "yearOfJoiningPlaceholder": "E.G : 2020",
+    "yearOfCompletion": "Year of Completion",
+    "yearOfCompletionPlaceholder": "E.G : 2024",
+    "grade": "CGPA/Percentage",
+    "gradePlaceholder": "E.G : 3.8 or 85.5",
+    "certificate": "Certificate",
+    "cancel": "Cancel",
+    "saveChanges": "Save Changes",
+    "edit": "Edit",
+    "add": "Add Education"
+  },
+  "relationsCopy": {
+    "title": "Relations",
+    "newRelation": "New Relation",
+    "editRelation": "Edit Relation",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Enter Full Name",
+    "mobileNumber": "Mobile Number",
+    "mobilePlaceholder": "Enter mobile number",
+    "relationship": "Relationship",
+    "selectRelationship": "Select Relationship",
+    "gender": "Gender",
+    "selectGender": "Select Gender",
+    "email": "Email",
+    "emailPlaceholder": "Enter email",
+    "dateOfBirth": "Date of Birth",
+    "aadhaarCard": "Aadhaar Card",
+    "cancel": "Cancel",
+    "saveChanges": "Save Changes",
+    "edit": "Edit",
+    "addRelation": "Add Relation",
+    "relationColumn": "Relation",
+    "nameColumn": "Name",
+    "phoneColumn": "Phone"
+  },
+  "degreeOptions": [
+    {
+      "label": "B.Tech",
+      "value": "B.Tech"
+    },
+    {
+      "label": "B.E.",
+      "value": "B.E."
+    },
+    {
+      "label": "B.Com",
+      "value": "B.Com"
+    },
+    {
+      "label": "B.Des",
+      "value": "B.Des"
+    },
+    {
+      "label": "MBA",
+      "value": "MBA"
+    },
+    {
+      "label": "PGDM",
+      "value": "PGDM"
+    },
+    {
+      "label": "PG Diploma",
+      "value": "PG Diploma"
+    },
+    {
+      "label": "M.Tech",
+      "value": "M.Tech"
+    },
+    {
+      "label": "Ph.D",
+      "value": "Ph.D"
+    }
+  ],
+  "branchFieldOptions": [
+    {
+      "label": "Computer Science Engineering",
+      "value": "Computer Science Engineering"
+    },
+    {
+      "label": "Information Technology",
+      "value": "Information Technology"
+    },
+    {
+      "label": "Data Science",
+      "value": "Data Science"
+    },
+    {
+      "label": "Human Resource Management",
+      "value": "Human Resource Management"
+    },
+    {
+      "label": "Strategy and Leadership",
+      "value": "Strategy and Leadership"
+    },
+    {
+      "label": "Finance",
+      "value": "Finance"
+    },
+    {
+      "label": "Mechanical Engineering",
+      "value": "Mechanical Engineering"
+    },
+    {
+      "label": "Electronics and Communication",
+      "value": "Electronics and Communication"
+    }
+  ],
+  "bloodGroupOptions": [
+    {
+      "label": "A+",
+      "value": "A+"
+    },
+    {
+      "label": "A-",
+      "value": "A-"
+    },
+    {
+      "label": "B+",
+      "value": "B+"
+    },
+    {
+      "label": "B-",
+      "value": "B-"
+    },
+    {
+      "label": "AB+",
+      "value": "AB+"
+    },
+    {
+      "label": "AB-",
+      "value": "AB-"
+    },
+    {
+      "label": "O+",
+      "value": "O+"
+    },
+    {
+      "label": "O-",
+      "value": "O-"
+    }
+  ],
+  "relationOptions": [
+    {
+      "label": "Spouse",
+      "value": "Spouse"
+    },
+    {
+      "label": "Parent",
+      "value": "Parent"
+    },
+    {
+      "label": "Sibling",
+      "value": "Sibling"
+    },
+    {
+      "label": "Child",
+      "value": "Child"
+    },
+    {
+      "label": "Friend",
+      "value": "Friend"
+    },
+    {
+      "label": "Other",
+      "value": "Other"
+    }
+  ],
+  "identityFieldTemplates": {
+    "Aadhaar": [
+      {
+        "label": "Aadhaar Number"
+      },
+      {
+        "label": "Name on Card"
+      },
+      {
+        "label": "Date of Birth"
+      }
+    ],
+    "PAN": [
+      {
+        "label": "PAN Number"
+      },
+      {
+        "label": "Name on Card"
+      },
+      {
+        "label": "Date of Birth"
+      }
+    ],
+    "UAN": [
+      {
+        "label": "UAN Card Number"
+      },
+      {
+        "label": "PF Number"
+      },
+      {
+        "label": "PF Start Date"
+      }
+    ],
+    "Voter ID": [
+      {
+        "label": "Voter ID Number"
+      },
+      {
+        "label": "Name on Card"
+      },
+      {
+        "label": "Date of Birth"
+      }
+    ],
+    "Passport": [
+      {
+        "label": "Passport Number"
+      },
+      {
+        "label": "Name on Card"
+      },
+      {
+        "label": "Date of Expiry"
+      }
+    ]
+  },
+  "identityCopy": {
+    "sectionTitle": "Identity Information",
+    "emptyMessage": "No Data Available",
+    "documentButton": "Document",
+    "uploadDocument": "Upload",
+    "replaceDocument": "Replace",
+    "uploadAccept": ".pdf,.jpg,.jpeg,.png,.doc,.docx",
+    "editButton": "Edit",
+    "cancel": "Cancel",
+    "saveChanges": "Save Changes"
+  },
+  "identityDocDefaults": [
+    {
+      "type": "Aadhaar",
+      "title": "Aadhaar Card"
+    },
+    {
+      "type": "PAN",
+      "title": "PAN Card"
+    },
+    {
+      "type": "UAN",
+      "title": "UAN Card"
+    },
+    {
+      "type": "Voter ID",
+      "title": "Voter ID"
+    },
+    {
+      "type": "Passport",
+      "title": "Passport"
+    }
+  ],
+  "identityByEmployee": {
+    "emp-000": [
+      {
+        "id": "id-emp-000-aadhaar",
+        "type": "Aadhaar",
+        "title": "Aadhaar Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "Aadhaar Number",
+            "value": "900112223344"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Vasanthi Rao"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "12 Jun 1985"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-000-pan",
+        "type": "PAN",
+        "title": "PAN Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "PAN Number",
+            "value": "VRXHP1001A"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Vasanthi Rao"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "12 Jun 1985"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-000-uan",
+        "type": "UAN",
+        "title": "UAN Card",
+        "status": "Submitted",
+        "statusLabel": "Submitted",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "UAN Card Number",
+            "value": "100900112233"
+          },
+          {
+            "label": "PF Number",
+            "value": "APHYD00900112000000001"
+          },
+          {
+            "label": "PF Start Date",
+            "value": "15-01-2020"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-000-voter",
+        "type": "Voter ID",
+        "title": "Voter ID",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      },
+      {
+        "id": "id-emp-000-passport",
+        "type": "Passport",
+        "title": "Passport",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      }
+    ],
+    "emp-023": [
+      {
+        "id": "id-emp-023-aadhaar",
+        "type": "Aadhaar",
+        "title": "Aadhaar Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "Aadhaar Number",
+            "value": "812345678901"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Sneha Reddy"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "18 Aug 1987"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-023-pan",
+        "type": "PAN",
+        "title": "PAN Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "PAN Number",
+            "value": "SRXRD2301B"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Sneha Reddy"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "18 Aug 1987"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-023-uan",
+        "type": "UAN",
+        "title": "UAN Card",
+        "status": "Submitted",
+        "statusLabel": "Submitted",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "UAN Card Number",
+            "value": "100812345678"
+          },
+          {
+            "label": "PF Number",
+            "value": "APHYD00812345000000023"
+          },
+          {
+            "label": "PF Start Date",
+            "value": "10-04-2017"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-023-voter",
+        "type": "Voter ID",
+        "title": "Voter ID",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      },
+      {
+        "id": "id-emp-023-passport",
+        "type": "Passport",
+        "title": "Passport",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      }
+    ],
+    "emp-024": [
+      {
+        "id": "id-emp-024-aadhaar",
+        "type": "Aadhaar",
+        "title": "Aadhaar Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "Aadhaar Number",
+            "value": "823456789012"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Karthik Iyer"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "14 Feb 1994"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-024-pan",
+        "type": "PAN",
+        "title": "PAN Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "PAN Number",
+            "value": "KIXRD2401C"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Karthik Iyer"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "14 Feb 1994"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-024-uan",
+        "type": "UAN",
+        "title": "UAN Card",
+        "status": "Submitted",
+        "statusLabel": "Submitted",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "UAN Card Number",
+            "value": "100823456789"
+          },
+          {
+            "label": "PF Number",
+            "value": "APHYD00823456000000024"
+          },
+          {
+            "label": "PF Start Date",
+            "value": "01-09-2021"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-024-voter",
+        "type": "Voter ID",
+        "title": "Voter ID",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      },
+      {
+        "id": "id-emp-024-passport",
+        "type": "Passport",
+        "title": "Passport",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      }
+    ],
+    "emp-025": [
+      {
+        "id": "id-emp-025-aadhaar",
+        "type": "Aadhaar",
+        "title": "Aadhaar Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "Aadhaar Number",
+            "value": "834567890123"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Divya Nair"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "08 Jun 1993"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-025-pan",
+        "type": "PAN",
+        "title": "PAN Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "PAN Number",
+            "value": "DNXRD2501D"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Divya Nair"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "08 Jun 1993"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-025-uan",
+        "type": "UAN",
+        "title": "UAN Card",
+        "status": "Submitted",
+        "statusLabel": "Submitted",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "UAN Card Number",
+            "value": "100834567890"
+          },
+          {
+            "label": "PF Number",
+            "value": "APHYD00834567000000025"
+          },
+          {
+            "label": "PF Start Date",
+            "value": "15-03-2022"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-025-voter",
+        "type": "Voter ID",
+        "title": "Voter ID",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      },
+      {
+        "id": "id-emp-025-passport",
+        "type": "Passport",
+        "title": "Passport",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      }
+    ],
+    "emp-026": [
+      {
+        "id": "id-emp-026-aadhaar",
+        "type": "Aadhaar",
+        "title": "Aadhaar Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "Aadhaar Number",
+            "value": "845678901234"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Priya Menon"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "22 Jan 1988"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-026-pan",
+        "type": "PAN",
+        "title": "PAN Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "PAN Number",
+            "value": "PMXST2601E"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Priya Menon"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "22 Jan 1988"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-026-uan",
+        "type": "UAN",
+        "title": "UAN Card",
+        "status": "Submitted",
+        "statusLabel": "Submitted",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "UAN Card Number",
+            "value": "100845678901"
+          },
+          {
+            "label": "PF Number",
+            "value": "KABLR00845678000000026"
+          },
+          {
+            "label": "PF Start Date",
+            "value": "01-08-2019"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-026-voter",
+        "type": "Voter ID",
+        "title": "Voter ID",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      },
+      {
+        "id": "id-emp-026-passport",
+        "type": "Passport",
+        "title": "Passport",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      }
+    ],
+    "emp-027": [
+      {
+        "id": "id-emp-027-aadhaar",
+        "type": "Aadhaar",
+        "title": "Aadhaar Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "Aadhaar Number",
+            "value": "856789012345"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Arjun Rao"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "03 Sept 1991"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-027-pan",
+        "type": "PAN",
+        "title": "PAN Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "PAN Number",
+            "value": "ARXST2701F"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Arjun Rao"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "03 Sept 1991"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-027-uan",
+        "type": "UAN",
+        "title": "UAN Card",
+        "status": "Submitted",
+        "statusLabel": "Submitted",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "UAN Card Number",
+            "value": "100856789012"
+          },
+          {
+            "label": "PF Number",
+            "value": "KABLR00856789000000027"
+          },
+          {
+            "label": "PF Start Date",
+            "value": "10-11-2020"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-027-voter",
+        "type": "Voter ID",
+        "title": "Voter ID",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      },
+      {
+        "id": "id-emp-027-passport",
+        "type": "Passport",
+        "title": "Passport",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      }
+    ],
+    "emp-028": [
+      {
+        "id": "id-emp-028-aadhaar",
+        "type": "Aadhaar",
+        "title": "Aadhaar Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "Aadhaar Number",
+            "value": "867890123456"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Lakshmi Patel"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "11 Dec 1996"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-028-pan",
+        "type": "PAN",
+        "title": "PAN Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "PAN Number",
+            "value": "LPXST2801G"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Lakshmi Patel"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "11 Dec 1996"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-028-uan",
+        "type": "UAN",
+        "title": "UAN Card",
+        "status": "Submitted",
+        "statusLabel": "Submitted",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "UAN Card Number",
+            "value": "100867890123"
+          },
+          {
+            "label": "PF Number",
+            "value": "KABLR00867890100000028"
+          },
+          {
+            "label": "PF Start Date",
+            "value": "16-01-2023"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-028-voter",
+        "type": "Voter ID",
+        "title": "Voter ID",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      },
+      {
+        "id": "id-emp-028-passport",
+        "type": "Passport",
+        "title": "Passport",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      }
+    ],
+    "emp-029": [
+      {
+        "id": "id-emp-029-aadhaar",
+        "type": "Aadhaar",
+        "title": "Aadhaar Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "Aadhaar Number",
+            "value": "878901234567"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Meera Kapoor"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "17 Apr 1989"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-029-pan",
+        "type": "PAN",
+        "title": "PAN Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "PAN Number",
+            "value": "MKXSN2901H"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Meera Kapoor"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "17 Apr 1989"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-029-uan",
+        "type": "UAN",
+        "title": "UAN Card",
+        "status": "Submitted",
+        "statusLabel": "Submitted",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "UAN Card Number",
+            "value": "100878901234"
+          },
+          {
+            "label": "PF Number",
+            "value": "MHMUM00878901200000029"
+          },
+          {
+            "label": "PF Start Date",
+            "value": "03-05-2021"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-029-voter",
+        "type": "Voter ID",
+        "title": "Voter ID",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      },
+      {
+        "id": "id-emp-029-passport",
+        "type": "Passport",
+        "title": "Passport",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      }
+    ],
+    "emp-030": [
+      {
+        "id": "id-emp-030-aadhaar",
+        "type": "Aadhaar",
+        "title": "Aadhaar Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "Aadhaar Number",
+            "value": "889012345678"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Aditya Shah"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "29 Oct 1992"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-030-pan",
+        "type": "PAN",
+        "title": "PAN Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "PAN Number",
+            "value": "ASXSN3001I"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Aditya Shah"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "29 Oct 1992"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-030-uan",
+        "type": "UAN",
+        "title": "UAN Card",
+        "status": "Submitted",
+        "statusLabel": "Submitted",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "UAN Card Number",
+            "value": "100889012345"
+          },
+          {
+            "label": "PF Number",
+            "value": "MHMUM00889012300000030"
+          },
+          {
+            "label": "PF Start Date",
+            "value": "18-07-2022"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-030-voter",
+        "type": "Voter ID",
+        "title": "Voter ID",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      },
+      {
+        "id": "id-emp-030-passport",
+        "type": "Passport",
+        "title": "Passport",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      }
+    ],
+    "emp-031": [
+      {
+        "id": "id-emp-031-aadhaar",
+        "type": "Aadhaar",
+        "title": "Aadhaar Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "Aadhaar Number",
+            "value": "890123456789"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Ishaan Verma"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "21 Aug 1997"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-031-pan",
+        "type": "PAN",
+        "title": "PAN Card",
+        "status": "Verified",
+        "statusLabel": "Valid",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "PAN Number",
+            "value": "IVXSN3101J"
+          },
+          {
+            "label": "Name on Card",
+            "value": "Ishaan Verma"
+          },
+          {
+            "label": "Date of Birth",
+            "value": "21 Aug 1997"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-031-uan",
+        "type": "UAN",
+        "title": "UAN Card",
+        "status": "Submitted",
+        "statusLabel": "Submitted",
+        "hasDocument": true,
+        "fields": [
+          {
+            "label": "UAN Card Number",
+            "value": "100890123456"
+          },
+          {
+            "label": "PF Number",
+            "value": "MHMUM00890123400000031"
+          },
+          {
+            "label": "PF Start Date",
+            "value": "05-02-2024"
+          }
+        ]
+      },
+      {
+        "id": "id-emp-031-voter",
+        "type": "Voter ID",
+        "title": "Voter ID",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      },
+      {
+        "id": "id-emp-031-passport",
+        "type": "Passport",
+        "title": "Passport",
+        "status": "Missing",
+        "hasDocument": false,
+        "fields": []
+      }
+    ]
+  },
+  "relationsByEmployee": {
+    "emp-000": [
+      {
+        "id": "rel-000",
+        "name": "Support Desk",
+        "relation": "Other",
+        "phone": "+91 90000 00002"
+      }
+    ],
+    "emp-023": [
+      {
+        "id": "rel-023",
+        "name": "Ravi Reddy",
+        "relation": "Spouse",
+        "phone": "+91 98490 44001",
+        "dateOfBirth": "1985-03-10"
+      }
+    ],
+    "emp-024": [
+      {
+        "id": "rel-024",
+        "name": "Lakshmi Iyer",
+        "relation": "Mother",
+        "phone": "+91 98490 44011"
+      }
+    ],
+    "emp-025": [
+      {
+        "id": "rel-025",
+        "name": "Anil Nair",
+        "relation": "Father",
+        "phone": "+91 98490 44021"
+      }
+    ],
+    "emp-026": [
+      {
+        "id": "rel-026",
+        "name": "Nikhil Menon",
+        "relation": "Spouse",
+        "phone": "+91 98860 55001",
+        "dateOfBirth": "1986-07-19"
+      }
+    ],
+    "emp-027": [
+      {
+        "id": "rel-027",
+        "name": "Sneha Rao",
+        "relation": "Spouse",
+        "phone": "+91 98860 55011",
+        "dateOfBirth": "1993-02-02"
+      }
+    ],
+    "emp-028": [
+      {
+        "id": "rel-028",
+        "name": "Ramesh Patel",
+        "relation": "Father",
+        "phone": "+91 98860 55021"
+      }
+    ],
+    "emp-029": [
+      {
+        "id": "rel-029",
+        "name": "Rohan Kapoor",
+        "relation": "Spouse",
+        "phone": "+91 98200 66001",
+        "dateOfBirth": "1987-11-05"
+      }
+    ],
+    "emp-030": [
+      {
+        "id": "rel-030",
+        "name": "Neha Shah",
+        "relation": "Sister",
+        "phone": "+91 98200 66011"
+      }
+    ],
+    "emp-031": [
+      {
+        "id": "rel-031",
+        "name": "Kavita Verma",
+        "relation": "Mother",
+        "phone": "+91 98200 66021"
+      }
+    ]
+  },
+  "jobHistoryByEmployee": {
+    "emp-000": [
+      {
+        "id": "job-emp-000-cur",
+        "title": "Current Role",
+        "employeeNumber": "EFC-0001",
+        "designation": "Global Administrator",
+        "department": "Platform",
+        "employeeType": "Full Time",
+        "dateOfJoining": "2020-01-15",
+        "reportingManager": "Board",
+        "isCurrent": true
+      }
+    ],
+    "emp-023": [
+      {
+        "id": "job-emp-023-cur",
+        "title": "Current Role",
+        "employeeNumber": "EFC-1000",
+        "designation": "Org Administrator",
+        "department": "Human Resources",
+        "employeeType": "Full Time",
+        "dateOfJoining": "2017-04-10",
+        "reportingManager": "Board of Directors",
+        "isCurrent": true
+      }
+    ],
+    "emp-024": [
+      {
+        "id": "job-emp-024-cur",
+        "title": "Current Role",
+        "employeeNumber": "EFC-1001",
+        "designation": "Research Analyst",
+        "department": "Research",
+        "employeeType": "Full Time",
+        "dateOfJoining": "2021-09-01",
+        "reportingManager": "Sneha Reddy",
+        "isCurrent": true
+      }
+    ],
+    "emp-025": [
+      {
+        "id": "job-emp-025-cur",
+        "title": "Current Role",
+        "employeeNumber": "EFC-1002",
+        "designation": "Senior Analyst",
+        "department": "Research",
+        "employeeType": "Full Time",
+        "dateOfJoining": "2022-03-15",
+        "reportingManager": "Sneha Reddy",
+        "isCurrent": true
+      }
+    ],
+    "emp-026": [
+      {
+        "id": "job-emp-026-cur",
+        "title": "Current Role",
+        "employeeNumber": "STZ-2000",
+        "designation": "Org Administrator",
+        "department": "Human Resources",
+        "employeeType": "Full Time",
+        "dateOfJoining": "2019-08-01",
+        "reportingManager": "Board of Directors",
+        "isCurrent": true
+      }
+    ],
+    "emp-027": [
+      {
+        "id": "job-emp-027-cur",
+        "title": "Current Role",
+        "employeeNumber": "STZ-2001",
+        "designation": "Site Operations Lead",
+        "department": "Operations",
+        "employeeType": "Full Time",
+        "dateOfJoining": "2020-11-10",
+        "reportingManager": "Priya Menon",
+        "isCurrent": true
+      }
+    ],
+    "emp-028": [
+      {
+        "id": "job-emp-028-cur",
+        "title": "Current Role",
+        "employeeNumber": "STZ-2002",
+        "designation": "Parking Coordinator",
+        "department": "Operations",
+        "employeeType": "Full Time",
+        "dateOfJoining": "2023-01-16",
+        "reportingManager": "Arjun Rao",
+        "isCurrent": true
+      }
+    ],
+    "emp-029": [
+      {
+        "id": "job-emp-029-cur",
+        "title": "Current Role",
+        "employeeNumber": "SNV-3000",
+        "designation": "Org Administrator",
+        "department": "Human Resources",
+        "employeeType": "Full Time",
+        "dateOfJoining": "2021-05-03",
+        "reportingManager": "Board of Directors",
+        "isCurrent": true
+      }
+    ],
+    "emp-030": [
+      {
+        "id": "job-emp-030-cur",
+        "title": "Current Role",
+        "employeeNumber": "SNV-3001",
+        "designation": "Product Manager",
+        "department": "Product & Trading",
+        "employeeType": "Full Time",
+        "dateOfJoining": "2022-07-18",
+        "reportingManager": "Meera Kapoor",
+        "isCurrent": true
+      }
+    ],
+    "emp-031": [
+      {
+        "id": "job-emp-031-cur",
+        "title": "Current Role",
+        "employeeNumber": "SNV-3002",
+        "designation": "Trading Analyst",
+        "department": "Product & Trading",
+        "employeeType": "Full Time",
+        "dateOfJoining": "2024-02-05",
+        "reportingManager": "Aditya Shah",
+        "isCurrent": true
+      }
+    ]
+  },
+  "allocationsByEmployee": {
+    "emp-000": [],
+    "emp-023": [
+      {
+        "id": "alloc-023",
+        "projectName": "Eficens People Ops",
+        "role": "Org Administrator",
+        "allocationPercent": 100,
+        "startDate": "2017-04-10",
+        "status": "Active"
+      }
+    ],
+    "emp-024": [
+      {
+        "id": "alloc-024",
+        "projectName": "Market Insights FY26",
+        "role": "Research Analyst",
+        "allocationPercent": 100,
+        "startDate": "2025-01-01",
+        "status": "Active"
+      }
+    ],
+    "emp-025": [
+      {
+        "id": "alloc-025",
+        "projectName": "Client Research Desk",
+        "role": "Senior Analyst",
+        "allocationPercent": 100,
+        "startDate": "2024-04-01",
+        "status": "Active"
+      }
+    ],
+    "emp-026": [
+      {
+        "id": "alloc-026",
+        "projectName": "STELZ HQ Operations",
+        "role": "Org Administrator",
+        "allocationPercent": 100,
+        "startDate": "2019-08-01",
+        "status": "Active"
+      }
+    ],
+    "emp-027": [
+      {
+        "id": "alloc-027",
+        "projectName": "Bengaluru Site Network",
+        "role": "Site Operations Lead",
+        "allocationPercent": 100,
+        "startDate": "2023-01-01",
+        "status": "Active"
+      }
+    ],
+    "emp-028": [
+      {
+        "id": "alloc-028",
+        "projectName": "Whitefield Parking Hub",
+        "role": "Parking Coordinator",
+        "allocationPercent": 100,
+        "startDate": "2023-01-16",
+        "status": "Active"
+      }
+    ],
+    "emp-029": [
+      {
+        "id": "alloc-029",
+        "projectName": "Stock Navii People Ops",
+        "role": "Org Administrator",
+        "allocationPercent": 100,
+        "startDate": "2021-05-03",
+        "status": "Active"
+      }
+    ],
+    "emp-030": [
+      {
+        "id": "alloc-030",
+        "projectName": "Wealth App Experience",
+        "role": "Product Manager",
+        "allocationPercent": 80,
+        "startDate": "2024-07-01",
+        "status": "Active"
+      },
+      {
+        "id": "alloc-030b",
+        "projectName": "Trading Desk Tools",
+        "role": "Product Partner",
+        "allocationPercent": 20,
+        "startDate": "2025-01-01",
+        "status": "Active"
+      }
+    ],
+    "emp-031": [
+      {
+        "id": "alloc-031",
+        "projectName": "Trading Desk Tools",
+        "role": "Trading Analyst",
+        "allocationPercent": 100,
+        "startDate": "2024-02-05",
+        "status": "Active"
+      }
+    ]
+  },
+  "timesheetSummaryByEmployee": {
+    "emp-000": {
+      "submitted": 0,
+      "approved": 0,
+      "revised": 0,
+      "pendingLabel": "July 2026 - Current Month",
+      "pendingCount": 0
+    },
+    "emp-023": {
+      "submitted": 2,
+      "approved": 16,
+      "revised": 0,
+      "pendingLabel": "July 2026 - Current Month",
+      "pendingCount": 3
+    },
+    "emp-024": {
+      "submitted": 2,
+      "approved": 16,
+      "revised": 0,
+      "pendingLabel": "July 2026 - Current Month",
+      "pendingCount": 3
+    },
+    "emp-025": {
+      "submitted": 2,
+      "approved": 16,
+      "revised": 0,
+      "pendingLabel": "July 2026 - Current Month",
+      "pendingCount": 3
+    },
+    "emp-026": {
+      "submitted": 2,
+      "approved": 16,
+      "revised": 0,
+      "pendingLabel": "July 2026 - Current Month",
+      "pendingCount": 3
+    },
+    "emp-027": {
+      "submitted": 2,
+      "approved": 16,
+      "revised": 0,
+      "pendingLabel": "July 2026 - Current Month",
+      "pendingCount": 3
+    },
+    "emp-028": {
+      "submitted": 2,
+      "approved": 16,
+      "revised": 0,
+      "pendingLabel": "July 2026 - Current Month",
+      "pendingCount": 3
+    },
+    "emp-029": {
+      "submitted": 2,
+      "approved": 16,
+      "revised": 0,
+      "pendingLabel": "July 2026 - Current Month",
+      "pendingCount": 3
+    },
+    "emp-030": {
+      "submitted": 2,
+      "approved": 16,
+      "revised": 0,
+      "pendingLabel": "July 2026 - Current Month",
+      "pendingCount": 3
+    },
+    "emp-031": {
+      "submitted": 2,
+      "approved": 16,
+      "revised": 0,
+      "pendingLabel": "July 2026 - Current Month",
+      "pendingCount": 3
+    }
+  },
+  "timesheetEntriesByEmployee": {
+    "emp-000": [],
+    "emp-023": [
+      {
+        "id": "ts-emp-023-1",
+        "date": "2026-07-14",
+        "employeeName": "Sneha Reddy",
+        "project": "Market Insights FY26",
+        "description": "Weekly delivery and collaboration",
+        "hours": 8,
+        "status": "Approved"
+      },
+      {
+        "id": "ts-emp-023-2",
+        "date": "2026-07-13",
+        "employeeName": "Sneha Reddy",
+        "project": "Market Insights FY26",
+        "description": "Planning and documentation",
+        "hours": 7.5,
+        "status": "Submitted"
+      }
+    ],
+    "emp-024": [
+      {
+        "id": "ts-emp-024-1",
+        "date": "2026-07-14",
+        "employeeName": "Karthik Iyer",
+        "project": "Market Insights FY26",
+        "description": "Weekly delivery and collaboration",
+        "hours": 8,
+        "status": "Approved"
+      },
+      {
+        "id": "ts-emp-024-2",
+        "date": "2026-07-13",
+        "employeeName": "Karthik Iyer",
+        "project": "Market Insights FY26",
+        "description": "Planning and documentation",
+        "hours": 7.5,
+        "status": "Submitted"
+      }
+    ],
+    "emp-025": [
+      {
+        "id": "ts-emp-025-1",
+        "date": "2026-07-14",
+        "employeeName": "Divya Nair",
+        "project": "Market Insights FY26",
+        "description": "Weekly delivery and collaboration",
+        "hours": 8,
+        "status": "Approved"
+      },
+      {
+        "id": "ts-emp-025-2",
+        "date": "2026-07-13",
+        "employeeName": "Divya Nair",
+        "project": "Market Insights FY26",
+        "description": "Planning and documentation",
+        "hours": 7.5,
+        "status": "Submitted"
+      }
+    ],
+    "emp-026": [
+      {
+        "id": "ts-emp-026-1",
+        "date": "2026-07-14",
+        "employeeName": "Priya Menon",
+        "project": "Bengaluru Site Network",
+        "description": "Weekly delivery and collaboration",
+        "hours": 8,
+        "status": "Approved"
+      },
+      {
+        "id": "ts-emp-026-2",
+        "date": "2026-07-13",
+        "employeeName": "Priya Menon",
+        "project": "Bengaluru Site Network",
+        "description": "Planning and documentation",
+        "hours": 7.5,
+        "status": "Submitted"
+      }
+    ],
+    "emp-027": [
+      {
+        "id": "ts-emp-027-1",
+        "date": "2026-07-14",
+        "employeeName": "Arjun Rao",
+        "project": "Bengaluru Site Network",
+        "description": "Weekly delivery and collaboration",
+        "hours": 8,
+        "status": "Approved"
+      },
+      {
+        "id": "ts-emp-027-2",
+        "date": "2026-07-13",
+        "employeeName": "Arjun Rao",
+        "project": "Bengaluru Site Network",
+        "description": "Planning and documentation",
+        "hours": 7.5,
+        "status": "Submitted"
+      }
+    ],
+    "emp-028": [
+      {
+        "id": "ts-emp-028-1",
+        "date": "2026-07-14",
+        "employeeName": "Lakshmi Patel",
+        "project": "Bengaluru Site Network",
+        "description": "Weekly delivery and collaboration",
+        "hours": 8,
+        "status": "Approved"
+      },
+      {
+        "id": "ts-emp-028-2",
+        "date": "2026-07-13",
+        "employeeName": "Lakshmi Patel",
+        "project": "Bengaluru Site Network",
+        "description": "Planning and documentation",
+        "hours": 7.5,
+        "status": "Submitted"
+      }
+    ],
+    "emp-029": [
+      {
+        "id": "ts-emp-029-1",
+        "date": "2026-07-14",
+        "employeeName": "Meera Kapoor",
+        "project": "Wealth App Experience",
+        "description": "Weekly delivery and collaboration",
+        "hours": 8,
+        "status": "Approved"
+      },
+      {
+        "id": "ts-emp-029-2",
+        "date": "2026-07-13",
+        "employeeName": "Meera Kapoor",
+        "project": "Wealth App Experience",
+        "description": "Planning and documentation",
+        "hours": 7.5,
+        "status": "Submitted"
+      }
+    ],
+    "emp-030": [
+      {
+        "id": "ts-emp-030-1",
+        "date": "2026-07-14",
+        "employeeName": "Aditya Shah",
+        "project": "Wealth App Experience",
+        "description": "Weekly delivery and collaboration",
+        "hours": 8,
+        "status": "Approved"
+      },
+      {
+        "id": "ts-emp-030-2",
+        "date": "2026-07-13",
+        "employeeName": "Aditya Shah",
+        "project": "Wealth App Experience",
+        "description": "Planning and documentation",
+        "hours": 7.5,
+        "status": "Submitted"
+      }
+    ],
+    "emp-031": [
+      {
+        "id": "ts-emp-031-1",
+        "date": "2026-07-14",
+        "employeeName": "Ishaan Verma",
+        "project": "Wealth App Experience",
+        "description": "Weekly delivery and collaboration",
+        "hours": 8,
+        "status": "Approved"
+      },
+      {
+        "id": "ts-emp-031-2",
+        "date": "2026-07-13",
+        "employeeName": "Ishaan Verma",
+        "project": "Wealth App Experience",
+        "description": "Planning and documentation",
+        "hours": 7.5,
+        "status": "Submitted"
+      }
+    ]
+  },
+  "salaryRevisionsByEmployee": {
+    "emp-000": [
+      {
+        "id": "sal-emp-000",
+        "effectiveDate": "2025-04-01",
+        "ctc": 900000,
+        "currency": "INR"
+      }
+    ],
+    "emp-023": [
+      {
+        "id": "sal-emp-023",
+        "effectiveDate": "2025-04-01",
+        "ctc": 1020000,
+        "currency": "INR"
+      }
+    ],
+    "emp-024": [
+      {
+        "id": "sal-emp-024",
+        "effectiveDate": "2025-04-01",
+        "ctc": 1140000,
+        "currency": "INR"
+      }
+    ],
+    "emp-025": [
+      {
+        "id": "sal-emp-025",
+        "effectiveDate": "2025-04-01",
+        "ctc": 1260000,
+        "currency": "INR"
+      }
+    ],
+    "emp-026": [
+      {
+        "id": "sal-emp-026",
+        "effectiveDate": "2025-04-01",
+        "ctc": 1380000,
+        "currency": "INR"
+      }
+    ],
+    "emp-027": [
+      {
+        "id": "sal-emp-027",
+        "effectiveDate": "2025-04-01",
+        "ctc": 1500000,
+        "currency": "INR"
+      }
+    ],
+    "emp-028": [
+      {
+        "id": "sal-emp-028",
+        "effectiveDate": "2025-04-01",
+        "ctc": 1620000,
+        "currency": "INR"
+      }
+    ],
+    "emp-029": [
+      {
+        "id": "sal-emp-029",
+        "effectiveDate": "2025-04-01",
+        "ctc": 1740000,
+        "currency": "INR"
+      }
+    ],
+    "emp-030": [
+      {
+        "id": "sal-emp-030",
+        "effectiveDate": "2025-04-01",
+        "ctc": 1860000,
+        "currency": "INR"
+      }
+    ],
+    "emp-031": [
+      {
+        "id": "sal-emp-031",
+        "effectiveDate": "2025-04-01",
+        "ctc": 1980000,
+        "currency": "INR"
+      }
+    ]
+  },
+  "monthlySalaryByEmployee": {
+    "emp-000": [
+      {
+        "id": "ms-emp-000-1",
+        "month": "2026-06",
+        "amount": 75000,
+        "currency": "INR",
+        "status": "Paid"
+      },
+      {
+        "id": "ms-emp-000-2",
+        "month": "2026-05",
+        "amount": 75000,
+        "currency": "INR",
+        "status": "Paid"
+      }
+    ],
+    "emp-023": [
+      {
+        "id": "ms-emp-023-1",
+        "month": "2026-06",
+        "amount": 85000,
+        "currency": "INR",
+        "status": "Paid"
+      },
+      {
+        "id": "ms-emp-023-2",
+        "month": "2026-05",
+        "amount": 85000,
+        "currency": "INR",
+        "status": "Paid"
+      }
+    ],
+    "emp-024": [
+      {
+        "id": "ms-emp-024-1",
+        "month": "2026-06",
+        "amount": 95000,
+        "currency": "INR",
+        "status": "Paid"
+      },
+      {
+        "id": "ms-emp-024-2",
+        "month": "2026-05",
+        "amount": 95000,
+        "currency": "INR",
+        "status": "Paid"
+      }
+    ],
+    "emp-025": [
+      {
+        "id": "ms-emp-025-1",
+        "month": "2026-06",
+        "amount": 105000,
+        "currency": "INR",
+        "status": "Paid"
+      },
+      {
+        "id": "ms-emp-025-2",
+        "month": "2026-05",
+        "amount": 105000,
+        "currency": "INR",
+        "status": "Paid"
+      }
+    ],
+    "emp-026": [
+      {
+        "id": "ms-emp-026-1",
+        "month": "2026-06",
+        "amount": 115000,
+        "currency": "INR",
+        "status": "Paid"
+      },
+      {
+        "id": "ms-emp-026-2",
+        "month": "2026-05",
+        "amount": 115000,
+        "currency": "INR",
+        "status": "Paid"
+      }
+    ],
+    "emp-027": [
+      {
+        "id": "ms-emp-027-1",
+        "month": "2026-06",
+        "amount": 125000,
+        "currency": "INR",
+        "status": "Paid"
+      },
+      {
+        "id": "ms-emp-027-2",
+        "month": "2026-05",
+        "amount": 125000,
+        "currency": "INR",
+        "status": "Paid"
+      }
+    ],
+    "emp-028": [
+      {
+        "id": "ms-emp-028-1",
+        "month": "2026-06",
+        "amount": 135000,
+        "currency": "INR",
+        "status": "Paid"
+      },
+      {
+        "id": "ms-emp-028-2",
+        "month": "2026-05",
+        "amount": 135000,
+        "currency": "INR",
+        "status": "Paid"
+      }
+    ],
+    "emp-029": [
+      {
+        "id": "ms-emp-029-1",
+        "month": "2026-06",
+        "amount": 145000,
+        "currency": "INR",
+        "status": "Paid"
+      },
+      {
+        "id": "ms-emp-029-2",
+        "month": "2026-05",
+        "amount": 145000,
+        "currency": "INR",
+        "status": "Paid"
+      }
+    ],
+    "emp-030": [
+      {
+        "id": "ms-emp-030-1",
+        "month": "2026-06",
+        "amount": 155000,
+        "currency": "INR",
+        "status": "Paid"
+      },
+      {
+        "id": "ms-emp-030-2",
+        "month": "2026-05",
+        "amount": 155000,
+        "currency": "INR",
+        "status": "Paid"
+      }
+    ],
+    "emp-031": [
+      {
+        "id": "ms-emp-031-1",
+        "month": "2026-06",
+        "amount": 165000,
+        "currency": "INR",
+        "status": "Paid"
+      },
+      {
+        "id": "ms-emp-031-2",
+        "month": "2026-05",
+        "amount": 165000,
+        "currency": "INR",
+        "status": "Paid"
+      }
+    ]
+  },
+  "bonusesByEmployee": {
+    "emp-000": [],
+    "emp-023": [
+      {
+        "id": "bon-emp-023",
+        "title": "FY26 Performance Bonus",
+        "amount": 75000,
+        "currency": "INR",
+        "date": "2026-04-15"
+      }
+    ],
+    "emp-024": [
+      {
+        "id": "bon-emp-024",
+        "title": "FY26 Performance Bonus",
+        "amount": 75000,
+        "currency": "INR",
+        "date": "2026-04-15"
+      }
+    ],
+    "emp-025": [
+      {
+        "id": "bon-emp-025",
+        "title": "FY26 Performance Bonus",
+        "amount": 75000,
+        "currency": "INR",
+        "date": "2026-04-15"
+      }
+    ],
+    "emp-026": [
+      {
+        "id": "bon-emp-026",
+        "title": "FY26 Performance Bonus",
+        "amount": 75000,
+        "currency": "INR",
+        "date": "2026-04-15"
+      }
+    ],
+    "emp-027": [
+      {
+        "id": "bon-emp-027",
+        "title": "FY26 Performance Bonus",
+        "amount": 75000,
+        "currency": "INR",
+        "date": "2026-04-15"
+      }
+    ],
+    "emp-028": [
+      {
+        "id": "bon-emp-028",
+        "title": "FY26 Performance Bonus",
+        "amount": 75000,
+        "currency": "INR",
+        "date": "2026-04-15"
+      }
+    ],
+    "emp-029": [
+      {
+        "id": "bon-emp-029",
+        "title": "FY26 Performance Bonus",
+        "amount": 75000,
+        "currency": "INR",
+        "date": "2026-04-15"
+      }
+    ],
+    "emp-030": [
+      {
+        "id": "bon-emp-030",
+        "title": "FY26 Performance Bonus",
+        "amount": 75000,
+        "currency": "INR",
+        "date": "2026-04-15"
+      }
+    ],
+    "emp-031": [
+      {
+        "id": "bon-emp-031",
+        "title": "FY26 Performance Bonus",
+        "amount": 75000,
+        "currency": "INR",
+        "date": "2026-04-15"
+      }
+    ]
+  },
+  "deductionsByEmployee": {
+    "emp-000": [
+      {
+        "id": "ded-emp-000",
+        "title": "Professional Tax",
+        "amount": 200,
+        "currency": "INR",
+        "type": "Statutory",
+        "status": "Active",
+        "startDate": "2020-01-15"
+      }
+    ],
+    "emp-023": [
+      {
+        "id": "ded-emp-023",
+        "title": "Professional Tax",
+        "amount": 200,
+        "currency": "INR",
+        "type": "Statutory",
+        "status": "Active",
+        "startDate": "2017-04-10"
+      }
+    ],
+    "emp-024": [
+      {
+        "id": "ded-emp-024",
+        "title": "Professional Tax",
+        "amount": 200,
+        "currency": "INR",
+        "type": "Statutory",
+        "status": "Active",
+        "startDate": "2021-09-01"
+      }
+    ],
+    "emp-025": [
+      {
+        "id": "ded-emp-025",
+        "title": "Professional Tax",
+        "amount": 200,
+        "currency": "INR",
+        "type": "Statutory",
+        "status": "Active",
+        "startDate": "2022-03-15"
+      }
+    ],
+    "emp-026": [
+      {
+        "id": "ded-emp-026",
+        "title": "Professional Tax",
+        "amount": 200,
+        "currency": "INR",
+        "type": "Statutory",
+        "status": "Active",
+        "startDate": "2019-08-01"
+      }
+    ],
+    "emp-027": [
+      {
+        "id": "ded-emp-027",
+        "title": "Professional Tax",
+        "amount": 200,
+        "currency": "INR",
+        "type": "Statutory",
+        "status": "Active",
+        "startDate": "2020-11-10"
+      }
+    ],
+    "emp-028": [
+      {
+        "id": "ded-emp-028",
+        "title": "Professional Tax",
+        "amount": 200,
+        "currency": "INR",
+        "type": "Statutory",
+        "status": "Active",
+        "startDate": "2023-01-16"
+      }
+    ],
+    "emp-029": [
+      {
+        "id": "ded-emp-029",
+        "title": "Professional Tax",
+        "amount": 200,
+        "currency": "INR",
+        "type": "Statutory",
+        "status": "Active",
+        "startDate": "2021-05-03"
+      }
+    ],
+    "emp-030": [
+      {
+        "id": "ded-emp-030",
+        "title": "Professional Tax",
+        "amount": 200,
+        "currency": "INR",
+        "type": "Statutory",
+        "status": "Active",
+        "startDate": "2022-07-18"
+      }
+    ],
+    "emp-031": [
+      {
+        "id": "ded-emp-031",
+        "title": "Professional Tax",
+        "amount": 200,
+        "currency": "INR",
+        "type": "Statutory",
+        "status": "Active",
+        "startDate": "2024-02-05"
+      }
+    ]
+  }
+}

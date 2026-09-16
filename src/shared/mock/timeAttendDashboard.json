@@ -1,0 +1,1303 @@
+{
+    "todayStats":  {
+                       "totalEmployees":  48,
+                       "onTime":  12,
+                       "late":  9,
+                       "notInYet":  14,
+                       "wfh":  3,
+                       "onDuty":  1,
+                       "remote":  2,
+                       "holidayOff":  7
+                   },
+    "pastStats":  {
+                      "presentPct":  72.4,
+                      "avgWorkHours":  "7h 42m/day",
+                      "avgOvertime":  "0h 48m/day",
+                      "discrepancies":  2,
+                      "presentChange":  "+1.8%",
+                      "presentChangeType":  "up",
+                      "workHoursChange":  "-0.9%",
+                      "workHoursChangeType":  "down",
+                      "overtimeChange":  "+4.2%",
+                      "overtimeChangeType":  "up",
+                      "discrepancyChange":  "-50%",
+                      "discrepancyChangeType":  "up"
+                  },
+    "leaveTodayStats":  {
+                            "paid":  2,
+                            "unpaid":  0,
+                            "sick":  1,
+                            "awol":  0
+                        },
+    "leavePastStats":  {
+                           "onLeavePct":  4.6,
+                           "avgLeaveDays":  1.25,
+                           "totalBalance":  986.5,
+                           "unplannedDays":  3
+                       },
+    "arrivalChart":  {
+                         "legend":  [
+                                        {
+                                            "key":  "onTime",
+                                            "label":  "Early / On Time",
+                                            "color":  "#22c55e"
+                                        },
+                                        {
+                                            "key":  "late",
+                                            "label":  "Late Arrival",
+                                            "color":  "#f59e0b"
+                                        },
+                                        {
+                                            "key":  "leave",
+                                            "label":  "No Logs / On Leave",
+                                            "color":  "#a855f7"
+                                        },
+                                        {
+                                            "key":  "holiday",
+                                            "label":  "Holiday / Weekly Off",
+                                            "color":  "#3b82f6"
+                                        }
+                                    ],
+                         "series":  [
+                                        {
+                                            "date":  "15 Jul",
+                                            "onTime":  28,
+                                            "late":  8,
+                                            "leave":  5,
+                                            "holiday":  7
+                                        },
+                                        {
+                                            "date":  "16 Jul",
+                                            "onTime":  30,
+                                            "late":  6,
+                                            "leave":  4,
+                                            "holiday":  8
+                                        },
+                                        {
+                                            "date":  "17 Jul",
+                                            "onTime":  26,
+                                            "late":  10,
+                                            "leave":  6,
+                                            "holiday":  6
+                                        },
+                                        {
+                                            "date":  "18 Jul",
+                                            "onTime":  0,
+                                            "late":  0,
+                                            "leave":  0,
+                                            "holiday":  48
+                                        },
+                                        {
+                                            "date":  "19 Jul",
+                                            "onTime":  0,
+                                            "late":  0,
+                                            "leave":  0,
+                                            "holiday":  48
+                                        },
+                                        {
+                                            "date":  "20 Jul",
+                                            "onTime":  29,
+                                            "late":  7,
+                                            "leave":  5,
+                                            "holiday":  7
+                                        },
+                                        {
+                                            "date":  "21 Jul",
+                                            "onTime":  31,
+                                            "late":  5,
+                                            "leave":  4,
+                                            "holiday":  8
+                                        }
+                                    ]
+                     },
+    "wfhChart":  {
+                     "legend":  [
+                                    {
+                                        "key":  "wfh",
+                                        "label":  "Work From Home",
+                                        "color":  "#eab308"
+                                    },
+                                    {
+                                        "key":  "onDuty",
+                                        "label":  "On Duty",
+                                        "color":  "#ec4899"
+                                    },
+                                    {
+                                        "key":  "holiday",
+                                        "label":  "Holiday / Weekly Off",
+                                        "color":  "#3b82f6"
+                                    }
+                                ],
+                     "series":  [
+                                    {
+                                        "date":  "15 Jul",
+                                        "wfh":  3,
+                                        "onDuty":  1,
+                                        "holiday":  7
+                                    },
+                                    {
+                                        "date":  "16 Jul",
+                                        "wfh":  2,
+                                        "onDuty":  0,
+                                        "holiday":  8
+                                    },
+                                    {
+                                        "date":  "17 Jul",
+                                        "wfh":  4,
+                                        "onDuty":  2,
+                                        "holiday":  6
+                                    },
+                                    {
+                                        "date":  "18 Jul",
+                                        "wfh":  0,
+                                        "onDuty":  0,
+                                        "holiday":  48
+                                    },
+                                    {
+                                        "date":  "19 Jul",
+                                        "wfh":  0,
+                                        "onDuty":  0,
+                                        "holiday":  48
+                                    },
+                                    {
+                                        "date":  "20 Jul",
+                                        "wfh":  3,
+                                        "onDuty":  1,
+                                        "holiday":  7
+                                    },
+                                    {
+                                        "date":  "21 Jul",
+                                        "wfh":  2,
+                                        "onDuty":  1,
+                                        "holiday":  8
+                                    }
+                                ]
+                 },
+    "attendanceAnalytics":  {
+                                "most-hours":  {
+                                                   "title":  "Avg. work hours leaderboard",
+                                                   "yMax":  12,
+                                                   "valueSuffix":  "h",
+                                                   "department":  {
+                                                                      "leaderboard":  [
+                                                                                          {
+                                                                                              "name":  "Engineering",
+                                                                                              "value":  "9.2h",
+                                                                                              "color":  "#ef7b52"
+                                                                                          },
+                                                                                          {
+                                                                                              "name":  "Product Design",
+                                                                                              "value":  "8.8h",
+                                                                                              "color":  "#22c55e"
+                                                                                          },
+                                                                                          {
+                                                                                              "name":  "QA",
+                                                                                              "value":  "8.5h",
+                                                                                              "color":  "#3b82f6"
+                                                                                          },
+                                                                                          {
+                                                                                              "name":  "HR",
+                                                                                              "value":  "8.1h",
+                                                                                              "color":  "#a855f7"
+                                                                                          },
+                                                                                          {
+                                                                                              "name":  "Sales",
+                                                                                              "value":  "7.9h",
+                                                                                              "color":  "#f59e0b"
+                                                                                          }
+                                                                                      ],
+                                                                      "series":  [
+                                                                                     {
+                                                                                         "date":  "15 Jul",
+                                                                                         "Engineering":  9.1,
+                                                                                         "Product Design":  8.6,
+                                                                                         "QA":  8.3,
+                                                                                         "HR":  8.0,
+                                                                                         "Sales":  7.6
+                                                                                     },
+                                                                                     {
+                                                                                         "date":  "16 Jul",
+                                                                                         "Engineering":  9.4,
+                                                                                         "Product Design":  8.9,
+                                                                                         "QA":  8.5,
+                                                                                         "HR":  8.2,
+                                                                                         "Sales":  7.8
+                                                                                     },
+                                                                                     {
+                                                                                         "date":  "17 Jul",
+                                                                                         "Engineering":  8.8,
+                                                                                         "Product Design":  8.4,
+                                                                                         "QA":  8.1,
+                                                                                         "HR":  7.9,
+                                                                                         "Sales":  7.5
+                                                                                     },
+                                                                                     {
+                                                                                         "date":  "18 Jul",
+                                                                                         "Engineering":  0,
+                                                                                         "Product Design":  0,
+                                                                                         "QA":  0,
+                                                                                         "HR":  0,
+                                                                                         "Sales":  0
+                                                                                     },
+                                                                                     {
+                                                                                         "date":  "19 Jul",
+                                                                                         "Engineering":  0,
+                                                                                         "Product Design":  0,
+                                                                                         "QA":  0,
+                                                                                         "HR":  0,
+                                                                                         "Sales":  0
+                                                                                     },
+                                                                                     {
+                                                                                         "date":  "20 Jul",
+                                                                                         "Engineering":  9.3,
+                                                                                         "Product Design":  8.7,
+                                                                                         "QA":  8.4,
+                                                                                         "HR":  8.1,
+                                                                                         "Sales":  7.9
+                                                                                     },
+                                                                                     {
+                                                                                         "date":  "21 Jul",
+                                                                                         "Engineering":  9.0,
+                                                                                         "Product Design":  8.8,
+                                                                                         "QA":  8.6,
+                                                                                         "HR":  8.0,
+                                                                                         "Sales":  8.1
+                                                                                     }
+                                                                                 ]
+                                                                  },
+                                                   "project":  {
+                                                                   "leaderboard":  [
+                                                                                       {
+                                                                                           "name":  "EMS",
+                                                                                           "value":  "9.4h",
+                                                                                           "color":  "#ef7b52"
+                                                                                       },
+                                                                                       {
+                                                                                           "name":  "CEGMA",
+                                                                                           "value":  "8.9h",
+                                                                                           "color":  "#22c55e"
+                                                                                       },
+                                                                                       {
+                                                                                           "name":  "HOME DEPOT",
+                                                                                           "value":  "8.6h",
+                                                                                           "color":  "#3b82f6"
+                                                                                       },
+                                                                                       {
+                                                                                           "name":  "Cloud Transformation",
+                                                                                           "value":  "8.2h",
+                                                                                           "color":  "#a855f7"
+                                                                                       },
+                                                                                       {
+                                                                                           "name":  "People Experience",
+                                                                                           "value":  "7.8h",
+                                                                                           "color":  "#f59e0b"
+                                                                                       }
+                                                                                   ],
+                                                                   "series":  [
+                                                                                  {
+                                                                                      "date":  "15 Jul",
+                                                                                      "EMS":  9.2,
+                                                                                      "CEGMA":  8.7,
+                                                                                      "HOME DEPOT":  8.4,
+                                                                                      "Cloud Transformation":  8.0,
+                                                                                      "People Experience":  7.5
+                                                                                  },
+                                                                                  {
+                                                                                      "date":  "16 Jul",
+                                                                                      "EMS":  9.5,
+                                                                                      "CEGMA":  9.0,
+                                                                                      "HOME DEPOT":  8.6,
+                                                                                      "Cloud Transformation":  8.3,
+                                                                                      "People Experience":  7.7
+                                                                                  },
+                                                                                  {
+                                                                                      "date":  "17 Jul",
+                                                                                      "EMS":  9.1,
+                                                                                      "CEGMA":  8.6,
+                                                                                      "HOME DEPOT":  8.3,
+                                                                                      "Cloud Transformation":  7.9,
+                                                                                      "People Experience":  7.4
+                                                                                  },
+                                                                                  {
+                                                                                      "date":  "18 Jul",
+                                                                                      "EMS":  0,
+                                                                                      "CEGMA":  0,
+                                                                                      "HOME DEPOT":  0,
+                                                                                      "Cloud Transformation":  0,
+                                                                                      "People Experience":  0
+                                                                                  },
+                                                                                  {
+                                                                                      "date":  "19 Jul",
+                                                                                      "EMS":  0,
+                                                                                      "CEGMA":  0,
+                                                                                      "HOME DEPOT":  0,
+                                                                                      "Cloud Transformation":  0,
+                                                                                      "People Experience":  0
+                                                                                  },
+                                                                                  {
+                                                                                      "date":  "20 Jul",
+                                                                                      "EMS":  9.6,
+                                                                                      "CEGMA":  8.9,
+                                                                                      "HOME DEPOT":  8.7,
+                                                                                      "Cloud Transformation":  8.2,
+                                                                                      "People Experience":  7.9
+                                                                                  },
+                                                                                  {
+                                                                                      "date":  "21 Jul",
+                                                                                      "EMS":  9.3,
+                                                                                      "CEGMA":  8.8,
+                                                                                      "HOME DEPOT":  8.5,
+                                                                                      "Cloud Transformation":  8.1,
+                                                                                      "People Experience":  7.8
+                                                                                  }
+                                                                              ]
+                                                               }
+                                               },
+                                "overtime":  {
+                                                 "title":  "Overtime hours leaderboard",
+                                                 "yMax":  4,
+                                                 "valueSuffix":  "h",
+                                                 "department":  {
+                                                                    "leaderboard":  [
+                                                                                        {
+                                                                                            "name":  "Engineering",
+                                                                                            "value":  "2.4h",
+                                                                                            "color":  "#ef7b52"
+                                                                                        },
+                                                                                        {
+                                                                                            "name":  "QA",
+                                                                                            "value":  "1.8h",
+                                                                                            "color":  "#3b82f6"
+                                                                                        },
+                                                                                        {
+                                                                                            "name":  "Sales",
+                                                                                            "value":  "1.2h",
+                                                                                            "color":  "#f59e0b"
+                                                                                        },
+                                                                                        {
+                                                                                            "name":  "Product Design",
+                                                                                            "value":  "0.9h",
+                                                                                            "color":  "#22c55e"
+                                                                                        },
+                                                                                        {
+                                                                                            "name":  "HR",
+                                                                                            "value":  "0.4h",
+                                                                                            "color":  "#a855f7"
+                                                                                        }
+                                                                                    ],
+                                                                    "series":  [
+                                                                                   {
+                                                                                       "date":  "15 Jul",
+                                                                                       "Engineering":  2.1,
+                                                                                       "QA":  1.5,
+                                                                                       "Sales":  1.0,
+                                                                                       "Product Design":  0.7,
+                                                                                       "HR":  0.3
+                                                                                   },
+                                                                                   {
+                                                                                       "date":  "16 Jul",
+                                                                                       "Engineering":  2.6,
+                                                                                       "QA":  1.9,
+                                                                                       "Sales":  1.3,
+                                                                                       "Product Design":  1.0,
+                                                                                       "HR":  0.4
+                                                                                   },
+                                                                                   {
+                                                                                       "date":  "17 Jul",
+                                                                                       "Engineering":  2.0,
+                                                                                       "QA":  1.6,
+                                                                                       "Sales":  0.9,
+                                                                                       "Product Design":  0.8,
+                                                                                       "HR":  0.2
+                                                                                   },
+                                                                                   {
+                                                                                       "date":  "18 Jul",
+                                                                                       "Engineering":  0,
+                                                                                       "QA":  0,
+                                                                                       "Sales":  0,
+                                                                                       "Product Design":  0,
+                                                                                       "HR":  0
+                                                                                   },
+                                                                                   {
+                                                                                       "date":  "19 Jul",
+                                                                                       "Engineering":  0,
+                                                                                       "QA":  0,
+                                                                                       "Sales":  0,
+                                                                                       "Product Design":  0,
+                                                                                       "HR":  0
+                                                                                   },
+                                                                                   {
+                                                                                       "date":  "20 Jul",
+                                                                                       "Engineering":  2.8,
+                                                                                       "QA":  2.0,
+                                                                                       "Sales":  1.4,
+                                                                                       "Product Design":  1.1,
+                                                                                       "HR":  0.5
+                                                                                   },
+                                                                                   {
+                                                                                       "date":  "21 Jul",
+                                                                                       "Engineering":  2.3,
+                                                                                       "QA":  1.7,
+                                                                                       "Sales":  1.1,
+                                                                                       "Product Design":  0.9,
+                                                                                       "HR":  0.4
+                                                                                   }
+                                                                               ]
+                                                                },
+                                                 "project":  {
+                                                                 "leaderboard":  [
+                                                                                     {
+                                                                                         "name":  "EMS",
+                                                                                         "value":  "2.8h",
+                                                                                         "color":  "#ef7b52"
+                                                                                     },
+                                                                                     {
+                                                                                         "name":  "HOME DEPOT",
+                                                                                         "value":  "2.1h",
+                                                                                         "color":  "#3b82f6"
+                                                                                     },
+                                                                                     {
+                                                                                         "name":  "CEGMA",
+                                                                                         "value":  "1.6h",
+                                                                                         "color":  "#22c55e"
+                                                                                     },
+                                                                                     {
+                                                                                         "name":  "Cloud Transformation",
+                                                                                         "value":  "1.1h",
+                                                                                         "color":  "#a855f7"
+                                                                                     },
+                                                                                     {
+                                                                                         "name":  "People Experience",
+                                                                                         "value":  "0.6h",
+                                                                                         "color":  "#f59e0b"
+                                                                                     }
+                                                                                 ],
+                                                                 "series":  [
+                                                                                {
+                                                                                    "date":  "15 Jul",
+                                                                                    "EMS":  2.4,
+                                                                                    "HOME DEPOT":  1.8,
+                                                                                    "CEGMA":  1.4,
+                                                                                    "Cloud Transformation":  0.9,
+                                                                                    "People Experience":  0.5
+                                                                                },
+                                                                                {
+                                                                                    "date":  "16 Jul",
+                                                                                    "EMS":  3.0,
+                                                                                    "HOME DEPOT":  2.2,
+                                                                                    "CEGMA":  1.7,
+                                                                                    "Cloud Transformation":  1.2,
+                                                                                    "People Experience":  0.6
+                                                                                },
+                                                                                {
+                                                                                    "date":  "17 Jul",
+                                                                                    "EMS":  2.5,
+                                                                                    "HOME DEPOT":  1.9,
+                                                                                    "CEGMA":  1.5,
+                                                                                    "Cloud Transformation":  1.0,
+                                                                                    "People Experience":  0.4
+                                                                                },
+                                                                                {
+                                                                                    "date":  "18 Jul",
+                                                                                    "EMS":  0,
+                                                                                    "HOME DEPOT":  0,
+                                                                                    "CEGMA":  0,
+                                                                                    "Cloud Transformation":  0,
+                                                                                    "People Experience":  0
+                                                                                },
+                                                                                {
+                                                                                    "date":  "19 Jul",
+                                                                                    "EMS":  0,
+                                                                                    "HOME DEPOT":  0,
+                                                                                    "CEGMA":  0,
+                                                                                    "Cloud Transformation":  0,
+                                                                                    "People Experience":  0
+                                                                                },
+                                                                                {
+                                                                                    "date":  "20 Jul",
+                                                                                    "EMS":  3.1,
+                                                                                    "HOME DEPOT":  2.4,
+                                                                                    "CEGMA":  1.8,
+                                                                                    "Cloud Transformation":  1.3,
+                                                                                    "People Experience":  0.7
+                                                                                },
+                                                                                {
+                                                                                    "date":  "21 Jul",
+                                                                                    "EMS":  2.7,
+                                                                                    "HOME DEPOT":  2.0,
+                                                                                    "CEGMA":  1.5,
+                                                                                    "Cloud Transformation":  1.1,
+                                                                                    "People Experience":  0.6
+                                                                                }
+                                                                            ]
+                                                             }
+                                             },
+                                "shortage":  {
+                                                 "title":  "Work hours shortage leaderboard",
+                                                 "yMax":  3,
+                                                 "valueSuffix":  "h",
+                                                 "department":  {
+                                                                    "leaderboard":  [
+                                                                                        {
+                                                                                            "name":  "Sales",
+                                                                                            "value":  "1.8h",
+                                                                                            "color":  "#f59e0b"
+                                                                                        },
+                                                                                        {
+                                                                                            "name":  "HR",
+                                                                                            "value":  "1.3h",
+                                                                                            "color":  "#a855f7"
+                                                                                        },
+                                                                                        {
+                                                                                            "name":  "QA",
+                                                                                            "value":  "0.9h",
+                                                                                            "color":  "#3b82f6"
+                                                                                        },
+                                                                                        {
+                                                                                            "name":  "Product Design",
+                                                                                            "value":  "0.6h",
+                                                                                            "color":  "#22c55e"
+                                                                                        },
+                                                                                        {
+                                                                                            "name":  "Engineering",
+                                                                                            "value":  "0.3h",
+                                                                                            "color":  "#ef7b52"
+                                                                                        }
+                                                                                    ],
+                                                                    "series":  [
+                                                                                   {
+                                                                                       "date":  "15 Jul",
+                                                                                       "Sales":  1.6,
+                                                                                       "HR":  1.1,
+                                                                                       "QA":  0.8,
+                                                                                       "Product Design":  0.5,
+                                                                                       "Engineering":  0.2
+                                                                                   },
+                                                                                   {
+                                                                                       "date":  "16 Jul",
+                                                                                       "Sales":  1.9,
+                                                                                       "HR":  1.4,
+                                                                                       "QA":  1.0,
+                                                                                       "Product Design":  0.7,
+                                                                                       "Engineering":  0.4
+                                                                                   },
+                                                                                   {
+                                                                                       "date":  "17 Jul",
+                                                                                       "Sales":  1.5,
+                                                                                       "HR":  1.2,
+                                                                                       "QA":  0.7,
+                                                                                       "Product Design":  0.4,
+                                                                                       "Engineering":  0.2
+                                                                                   },
+                                                                                   {
+                                                                                       "date":  "18 Jul",
+                                                                                       "Sales":  0,
+                                                                                       "HR":  0,
+                                                                                       "QA":  0,
+                                                                                       "Product Design":  0,
+                                                                                       "Engineering":  0
+                                                                                   },
+                                                                                   {
+                                                                                       "date":  "19 Jul",
+                                                                                       "Sales":  0,
+                                                                                       "HR":  0,
+                                                                                       "QA":  0,
+                                                                                       "Product Design":  0,
+                                                                                       "Engineering":  0
+                                                                                   },
+                                                                                   {
+                                                                                       "date":  "20 Jul",
+                                                                                       "Sales":  2.0,
+                                                                                       "HR":  1.5,
+                                                                                       "QA":  1.1,
+                                                                                       "Product Design":  0.8,
+                                                                                       "Engineering":  0.3
+                                                                                   },
+                                                                                   {
+                                                                                       "date":  "21 Jul",
+                                                                                       "Sales":  1.7,
+                                                                                       "HR":  1.2,
+                                                                                       "QA":  0.8,
+                                                                                       "Product Design":  0.5,
+                                                                                       "Engineering":  0.3
+                                                                                   }
+                                                                               ]
+                                                                },
+                                                 "project":  {
+                                                                 "leaderboard":  [
+                                                                                     {
+                                                                                         "name":  "People Experience",
+                                                                                         "value":  "1.9h",
+                                                                                         "color":  "#f59e0b"
+                                                                                     },
+                                                                                     {
+                                                                                         "name":  "Cloud Transformation",
+                                                                                         "value":  "1.4h",
+                                                                                         "color":  "#a855f7"
+                                                                                     },
+                                                                                     {
+                                                                                         "name":  "CEGMA",
+                                                                                         "value":  "1.0h",
+                                                                                         "color":  "#22c55e"
+                                                                                     },
+                                                                                     {
+                                                                                         "name":  "HOME DEPOT",
+                                                                                         "value":  "0.7h",
+                                                                                         "color":  "#3b82f6"
+                                                                                     },
+                                                                                     {
+                                                                                         "name":  "EMS",
+                                                                                         "value":  "0.4h",
+                                                                                         "color":  "#ef7b52"
+                                                                                     }
+                                                                                 ],
+                                                                 "series":  [
+                                                                                {
+                                                                                    "date":  "15 Jul",
+                                                                                    "People Experience":  1.7,
+                                                                                    "Cloud Transformation":  1.2,
+                                                                                    "CEGMA":  0.9,
+                                                                                    "HOME DEPOT":  0.6,
+                                                                                    "EMS":  0.3
+                                                                                },
+                                                                                {
+                                                                                    "date":  "16 Jul",
+                                                                                    "People Experience":  2.0,
+                                                                                    "Cloud Transformation":  1.5,
+                                                                                    "CEGMA":  1.1,
+                                                                                    "HOME DEPOT":  0.8,
+                                                                                    "EMS":  0.4
+                                                                                },
+                                                                                {
+                                                                                    "date":  "17 Jul",
+                                                                                    "People Experience":  1.6,
+                                                                                    "Cloud Transformation":  1.3,
+                                                                                    "CEGMA":  0.8,
+                                                                                    "HOME DEPOT":  0.5,
+                                                                                    "EMS":  0.3
+                                                                                },
+                                                                                {
+                                                                                    "date":  "18 Jul",
+                                                                                    "People Experience":  0,
+                                                                                    "Cloud Transformation":  0,
+                                                                                    "CEGMA":  0,
+                                                                                    "HOME DEPOT":  0,
+                                                                                    "EMS":  0
+                                                                                },
+                                                                                {
+                                                                                    "date":  "19 Jul",
+                                                                                    "People Experience":  0,
+                                                                                    "Cloud Transformation":  0,
+                                                                                    "CEGMA":  0,
+                                                                                    "HOME DEPOT":  0,
+                                                                                    "EMS":  0
+                                                                                },
+                                                                                {
+                                                                                    "date":  "20 Jul",
+                                                                                    "People Experience":  2.1,
+                                                                                    "Cloud Transformation":  1.6,
+                                                                                    "CEGMA":  1.2,
+                                                                                    "HOME DEPOT":  0.9,
+                                                                                    "EMS":  0.5
+                                                                                },
+                                                                                {
+                                                                                    "date":  "21 Jul",
+                                                                                    "People Experience":  1.8,
+                                                                                    "Cloud Transformation":  1.3,
+                                                                                    "CEGMA":  0.9,
+                                                                                    "HOME DEPOT":  0.6,
+                                                                                    "EMS":  0.4
+                                                                                }
+                                                                            ]
+                                                             }
+                                             },
+                                "breaks":  {
+                                               "title":  "Most breaks taken leaderboard",
+                                               "yMax":  5,
+                                               "valueSuffix":  "",
+                                               "department":  {
+                                                                  "leaderboard":  [
+                                                                                      {
+                                                                                          "name":  "Sales",
+                                                                                          "value":  "3.4",
+                                                                                          "color":  "#f59e0b"
+                                                                                      },
+                                                                                      {
+                                                                                          "name":  "HR",
+                                                                                          "value":  "2.9",
+                                                                                          "color":  "#a855f7"
+                                                                                      },
+                                                                                      {
+                                                                                          "name":  "Product Design",
+                                                                                          "value":  "2.5",
+                                                                                          "color":  "#22c55e"
+                                                                                      },
+                                                                                      {
+                                                                                          "name":  "QA",
+                                                                                          "value":  "2.1",
+                                                                                          "color":  "#3b82f6"
+                                                                                      },
+                                                                                      {
+                                                                                          "name":  "Engineering",
+                                                                                          "value":  "1.6",
+                                                                                          "color":  "#ef7b52"
+                                                                                      }
+                                                                                  ],
+                                                                  "series":  [
+                                                                                 {
+                                                                                     "date":  "15 Jul",
+                                                                                     "Sales":  3.2,
+                                                                                     "HR":  2.7,
+                                                                                     "Product Design":  2.3,
+                                                                                     "QA":  2.0,
+                                                                                     "Engineering":  1.4
+                                                                                 },
+                                                                                 {
+                                                                                     "date":  "16 Jul",
+                                                                                     "Sales":  3.5,
+                                                                                     "HR":  3.0,
+                                                                                     "Product Design":  2.6,
+                                                                                     "QA":  2.2,
+                                                                                     "Engineering":  1.7
+                                                                                 },
+                                                                                 {
+                                                                                     "date":  "17 Jul",
+                                                                                     "Sales":  3.1,
+                                                                                     "HR":  2.8,
+                                                                                     "Product Design":  2.4,
+                                                                                     "QA":  1.9,
+                                                                                     "Engineering":  1.5
+                                                                                 },
+                                                                                 {
+                                                                                     "date":  "18 Jul",
+                                                                                     "Sales":  0,
+                                                                                     "HR":  0,
+                                                                                     "Product Design":  0,
+                                                                                     "QA":  0,
+                                                                                     "Engineering":  0
+                                                                                 },
+                                                                                 {
+                                                                                     "date":  "19 Jul",
+                                                                                     "Sales":  0,
+                                                                                     "HR":  0,
+                                                                                     "Product Design":  0,
+                                                                                     "QA":  0,
+                                                                                     "Engineering":  0
+                                                                                 },
+                                                                                 {
+                                                                                     "date":  "20 Jul",
+                                                                                     "Sales":  3.6,
+                                                                                     "HR":  3.1,
+                                                                                     "Product Design":  2.7,
+                                                                                     "QA":  2.3,
+                                                                                     "Engineering":  1.8
+                                                                                 },
+                                                                                 {
+                                                                                     "date":  "21 Jul",
+                                                                                     "Sales":  3.3,
+                                                                                     "HR":  2.9,
+                                                                                     "Product Design":  2.5,
+                                                                                     "QA":  2.1,
+                                                                                     "Engineering":  1.6
+                                                                                 }
+                                                                             ]
+                                                              },
+                                               "project":  {
+                                                               "leaderboard":  [
+                                                                                   {
+                                                                                       "name":  "People Experience",
+                                                                                       "value":  "3.6",
+                                                                                       "color":  "#f59e0b"
+                                                                                   },
+                                                                                   {
+                                                                                       "name":  "CEGMA",
+                                                                                       "value":  "3.0",
+                                                                                       "color":  "#22c55e"
+                                                                                   },
+                                                                                   {
+                                                                                       "name":  "Cloud Transformation",
+                                                                                       "value":  "2.6",
+                                                                                       "color":  "#a855f7"
+                                                                                   },
+                                                                                   {
+                                                                                       "name":  "HOME DEPOT",
+                                                                                       "value":  "2.2",
+                                                                                       "color":  "#3b82f6"
+                                                                                   },
+                                                                                   {
+                                                                                       "name":  "EMS",
+                                                                                       "value":  "1.7",
+                                                                                       "color":  "#ef7b52"
+                                                                                   }
+                                                                               ],
+                                                               "series":  [
+                                                                              {
+                                                                                  "date":  "15 Jul",
+                                                                                  "People Experience":  3.3,
+                                                                                  "CEGMA":  2.8,
+                                                                                  "Cloud Transformation":  2.4,
+                                                                                  "HOME DEPOT":  2.0,
+                                                                                  "EMS":  1.5
+                                                                              },
+                                                                              {
+                                                                                  "date":  "16 Jul",
+                                                                                  "People Experience":  3.7,
+                                                                                  "CEGMA":  3.1,
+                                                                                  "Cloud Transformation":  2.7,
+                                                                                  "HOME DEPOT":  2.3,
+                                                                                  "EMS":  1.8
+                                                                              },
+                                                                              {
+                                                                                  "date":  "17 Jul",
+                                                                                  "People Experience":  3.4,
+                                                                                  "CEGMA":  2.9,
+                                                                                  "Cloud Transformation":  2.5,
+                                                                                  "HOME DEPOT":  2.1,
+                                                                                  "EMS":  1.6
+                                                                              },
+                                                                              {
+                                                                                  "date":  "18 Jul",
+                                                                                  "People Experience":  0,
+                                                                                  "CEGMA":  0,
+                                                                                  "Cloud Transformation":  0,
+                                                                                  "HOME DEPOT":  0,
+                                                                                  "EMS":  0
+                                                                              },
+                                                                              {
+                                                                                  "date":  "19 Jul",
+                                                                                  "People Experience":  0,
+                                                                                  "CEGMA":  0,
+                                                                                  "Cloud Transformation":  0,
+                                                                                  "HOME DEPOT":  0,
+                                                                                  "EMS":  0
+                                                                              },
+                                                                              {
+                                                                                  "date":  "20 Jul",
+                                                                                  "People Experience":  3.8,
+                                                                                  "CEGMA":  3.2,
+                                                                                  "Cloud Transformation":  2.8,
+                                                                                  "HOME DEPOT":  2.4,
+                                                                                  "EMS":  1.9
+                                                                              },
+                                                                              {
+                                                                                  "date":  "21 Jul",
+                                                                                  "People Experience":  3.5,
+                                                                                  "CEGMA":  3.0,
+                                                                                  "Cloud Transformation":  2.6,
+                                                                                  "HOME DEPOT":  2.2,
+                                                                                  "EMS":  1.7
+                                                                              }
+                                                                          ]
+                                                           }
+                                           }
+                            },
+    "leaveDailySeries":  [
+                             {
+                                 "date":  "15 Jul",
+                                 "count":  2
+                             },
+                             {
+                                 "date":  "16 Jul",
+                                 "count":  1
+                             },
+                             {
+                                 "date":  "17 Jul",
+                                 "count":  3
+                             },
+                             {
+                                 "date":  "18 Jul",
+                                 "count":  0
+                             },
+                             {
+                                 "date":  "19 Jul",
+                                 "count":  0
+                             },
+                             {
+                                 "date":  "20 Jul",
+                                 "count":  2
+                             },
+                             {
+                                 "date":  "21 Jul",
+                                 "count":  1
+                             }
+                         ],
+    "leaveByType":  [
+                        {
+                            "name":  "Paid Leave",
+                            "value":  12,
+                            "color":  "#3b82f6"
+                        },
+                        {
+                            "name":  "Casual Leave",
+                            "value":  8,
+                            "color":  "#22c55e"
+                        },
+                        {
+                            "name":  "Sick Leave",
+                            "value":  5,
+                            "color":  "#eab308"
+                        },
+                        {
+                            "name":  "Unpaid Leave",
+                            "value":  2,
+                            "color":  "#f97316"
+                        }
+                    ],
+    "leaveAnalytics":  {
+                           "most":  {
+                                        "title":  "Most leave taken",
+                                        "department":  {
+                                                           "chart":  [
+                                                                         {
+                                                                             "name":  "Engineering",
+                                                                             "days":  4,
+                                                                             "color":  "#ef7b52"
+                                                                         },
+                                                                         {
+                                                                             "name":  "AIML",
+                                                                             "days":  2,
+                                                                             "color":  "#06b6d4"
+                                                                         },
+                                                                         {
+                                                                             "name":  "HR",
+                                                                             "days":  1,
+                                                                             "color":  "#a855f7"
+                                                                         },
+                                                                         {
+                                                                             "name":  "Sales",
+                                                                             "days":  1,
+                                                                             "color":  "#f59e0b"
+                                                                         },
+                                                                         {
+                                                                             "name":  "Finance",
+                                                                             "days":  0,
+                                                                             "color":  "#64748b"
+                                                                         }
+                                                                     ],
+                                                           "rows":  [
+                                                                        {
+                                                                            "name":  "Karthik Iyer",
+                                                                            "designation":  "Engineering Manager",
+                                                                            "department":  "Engineering",
+                                                                            "location":  "Hyderabad",
+                                                                            "instances":  2,
+                                                                            "total":  "4 days"
+                                                                        },
+                                                                        {
+                                                                            "name":  "Priya Menon",
+                                                                            "designation":  "HR Business Partner",
+                                                                            "department":  "Human Resources",
+                                                                            "location":  "Hyderabad",
+                                                                            "instances":  1,
+                                                                            "total":  "2 days"
+                                                                        },
+                                                                        {
+                                                                            "name":  "Arjun Rao",
+                                                                            "designation":  "DevOps Engineer",
+                                                                            "department":  "Engineering",
+                                                                            "location":  "Hyderabad",
+                                                                            "instances":  1,
+                                                                            "total":  "1 day"
+                                                                        }
+                                                                    ]
+                                                       },
+                                        "project":  {
+                                                        "chart":  [
+                                                                      {
+                                                                          "name":  "EMS",
+                                                                          "days":  3,
+                                                                          "color":  "#ef7b52"
+                                                                      },
+                                                                      {
+                                                                          "name":  "CEGMA",
+                                                                          "days":  2,
+                                                                          "color":  "#22c55e"
+                                                                      },
+                                                                      {
+                                                                          "name":  "HOME DEPOT",
+                                                                          "days":  1,
+                                                                          "color":  "#3b82f6"
+                                                                      },
+                                                                      {
+                                                                          "name":  "Cloud Transformation",
+                                                                          "days":  1,
+                                                                          "color":  "#a855f7"
+                                                                      },
+                                                                      {
+                                                                          "name":  "People Experience",
+                                                                          "days":  0,
+                                                                          "color":  "#f59e0b"
+                                                                      }
+                                                                  ],
+                                                        "rows":  [
+                                                                     {
+                                                                         "name":  "Karthik Iyer",
+                                                                         "designation":  "Engineering Manager",
+                                                                         "department":  "EMS",
+                                                                         "location":  "Hyderabad",
+                                                                         "instances":  2,
+                                                                         "total":  "3 days"
+                                                                     },
+                                                                     {
+                                                                         "name":  "Sneha Reddy",
+                                                                         "designation":  "UX Designer",
+                                                                         "department":  "CEGMA",
+                                                                         "location":  "Hyderabad",
+                                                                         "instances":  1,
+                                                                         "total":  "2 days"
+                                                                     },
+                                                                     {
+                                                                         "name":  "Sneha Reddy",
+                                                                         "designation":  "UI Designer",
+                                                                         "department":  "HOME DEPOT",
+                                                                         "location":  "Hyderabad",
+                                                                         "instances":  1,
+                                                                         "total":  "1 day"
+                                                                     }
+                                                                 ]
+                                                    }
+                                    },
+                           "unplanned":  {
+                                             "title":  "Unplanned leave taken",
+                                             "department":  {
+                                                                "chart":  [
+                                                                              {
+                                                                                  "name":  "Engineering",
+                                                                                  "days":  2,
+                                                                                  "color":  "#ef7b52"
+                                                                              },
+                                                                              {
+                                                                                  "name":  "Sales",
+                                                                                  "days":  1,
+                                                                                  "color":  "#f59e0b"
+                                                                              },
+                                                                              {
+                                                                                  "name":  "HR",
+                                                                                  "days":  1,
+                                                                                  "color":  "#a855f7"
+                                                                              },
+                                                                              {
+                                                                                  "name":  "QA",
+                                                                                  "days":  0,
+                                                                                  "color":  "#3b82f6"
+                                                                              },
+                                                                              {
+                                                                                  "name":  "Finance",
+                                                                                  "days":  0,
+                                                                                  "color":  "#64748b"
+                                                                              }
+                                                                          ],
+                                                                "rows":  [
+                                                                             {
+                                                                                 "name":  "Arjun Rao",
+                                                                                 "designation":  "DevOps Engineer",
+                                                                                 "department":  "Engineering",
+                                                                                 "location":  "Hyderabad",
+                                                                                 "instances":  1,
+                                                                                 "total":  "1 day"
+                                                                             },
+                                                                             {
+                                                                                 "name":  "Meera Kapoor",
+                                                                                 "designation":  "HR Manager",
+                                                                                 "department":  "HR",
+                                                                                 "location":  "Hyderabad",
+                                                                                 "instances":  1,
+                                                                                 "total":  "1 day"
+                                                                             }
+                                                                         ]
+                                                            },
+                                             "project":  {
+                                                             "chart":  [
+                                                                           {
+                                                                               "name":  "EMS",
+                                                                               "days":  2,
+                                                                               "color":  "#ef7b52"
+                                                                           },
+                                                                           {
+                                                                               "name":  "People Experience",
+                                                                               "days":  1,
+                                                                               "color":  "#f59e0b"
+                                                                           },
+                                                                           {
+                                                                               "name":  "CEGMA",
+                                                                               "days":  0,
+                                                                               "color":  "#22c55e"
+                                                                           },
+                                                                           {
+                                                                               "name":  "HOME DEPOT",
+                                                                               "days":  0,
+                                                                               "color":  "#3b82f6"
+                                                                           },
+                                                                           {
+                                                                               "name":  "Cloud Transformation",
+                                                                               "days":  0,
+                                                                               "color":  "#a855f7"
+                                                                           }
+                                                                       ],
+                                                             "rows":  [
+                                                                          {
+                                                                              "name":  "Arjun Rao",
+                                                                              "designation":  "DevOps Engineer",
+                                                                              "department":  "EMS",
+                                                                              "location":  "Hyderabad",
+                                                                              "instances":  1,
+                                                                              "total":  "1 day"
+                                                                          },
+                                                                          {
+                                                                              "name":  "Lakshmi Patel",
+                                                                              "designation":  "CPO",
+                                                                              "department":  "People Experience",
+                                                                              "location":  "Hyderabad",
+                                                                              "instances":  1,
+                                                                              "total":  "1 day"
+                                                                          }
+                                                                      ]
+                                                         }
+                                         },
+                           "balance":  {
+                                           "title":  "Leave balance available",
+                                           "department":  {
+                                                              "chart":  [
+                                                                            {
+                                                                                "name":  "Finance",
+                                                                                "days":  18,
+                                                                                "color":  "#64748b"
+                                                                            },
+                                                                            {
+                                                                                "name":  "HR",
+                                                                                "days":  16,
+                                                                                "color":  "#a855f7"
+                                                                            },
+                                                                            {
+                                                                                "name":  "QA",
+                                                                                "days":  14,
+                                                                                "color":  "#3b82f6"
+                                                                            },
+                                                                            {
+                                                                                "name":  "Product Design",
+                                                                                "days":  12,
+                                                                                "color":  "#22c55e"
+                                                                            },
+                                                                            {
+                                                                                "name":  "Engineering",
+                                                                                "days":  9,
+                                                                                "color":  "#ef7b52"
+                                                                            }
+                                                                        ],
+                                                              "rows":  [
+                                                                           {
+                                                                               "name":  "Aditya Shah",
+                                                                               "designation":  "Finance Manager",
+                                                                               "department":  "Finance",
+                                                                               "location":  "Hyderabad",
+                                                                               "instances":  0,
+                                                                               "total":  "18 days"
+                                                                           },
+                                                                           {
+                                                                               "name":  "Meera Kapoor",
+                                                                               "designation":  "HR Manager",
+                                                                               "department":  "HR",
+                                                                               "location":  "Hyderabad",
+                                                                               "instances":  0,
+                                                                               "total":  "16 days"
+                                                                           },
+                                                                           {
+                                                                               "name":  "Meera Kapoor",
+                                                                               "designation":  "QA Lead",
+                                                                               "department":  "QA",
+                                                                               "location":  "Hyderabad",
+                                                                               "instances":  0,
+                                                                               "total":  "14 days"
+                                                                           }
+                                                                       ]
+                                                          },
+                                           "project":  {
+                                                           "chart":  [
+                                                                         {
+                                                                             "name":  "People Experience",
+                                                                             "days":  17,
+                                                                             "color":  "#f59e0b"
+                                                                         },
+                                                                         {
+                                                                             "name":  "Cloud Transformation",
+                                                                             "days":  15,
+                                                                             "color":  "#a855f7"
+                                                                         },
+                                                                         {
+                                                                             "name":  "CEGMA",
+                                                                             "days":  13,
+                                                                             "color":  "#22c55e"
+                                                                         },
+                                                                         {
+                                                                             "name":  "HOME DEPOT",
+                                                                             "days":  11,
+                                                                             "color":  "#3b82f6"
+                                                                         },
+                                                                         {
+                                                                             "name":  "EMS",
+                                                                             "days":  8,
+                                                                             "color":  "#ef7b52"
+                                                                         }
+                                                                     ],
+                                                           "rows":  [
+                                                                        {
+                                                                            "name":  "Lakshmi Patel",
+                                                                            "designation":  "CPO",
+                                                                            "department":  "People Experience",
+                                                                            "location":  "Hyderabad",
+                                                                            "instances":  0,
+                                                                            "total":  "17 days"
+                                                                        },
+                                                                        {
+                                                                            "name":  "Aditya Shah",
+                                                                            "designation":  "Cloud Lead",
+                                                                            "department":  "Cloud Transformation",
+                                                                            "location":  "Hyderabad",
+                                                                            "instances":  0,
+                                                                            "total":  "15 days"
+                                                                        },
+                                                                        {
+                                                                            "name":  "Divya Nair",
+                                                                            "designation":  "Delivery Manager",
+                                                                            "department":  "CEGMA",
+                                                                            "location":  "Hyderabad",
+                                                                            "instances":  0,
+                                                                            "total":  "13 days"
+                                                                        }
+                                                                    ]
+                                                       }
+                                       }
+                       },
+    "analyticsPills":  [
+                           {
+                               "id":  "most-hours",
+                               "label":  "Most Hours Worked"
+                           },
+                           {
+                               "id":  "overtime",
+                               "label":  "Overtime Hours"
+                           },
+                           {
+                               "id":  "shortage",
+                               "label":  "Work Hours Shortage"
+                           },
+                           {
+                               "id":  "breaks",
+                               "label":  "Most Breaks Taken"
+                           }
+                       ],
+    "leaveAnalyticsPills":  [
+                                {
+                                    "id":  "most",
+                                    "label":  "Most Leave Taken"
+                                },
+                                {
+                                    "id":  "unplanned",
+                                    "label":  "Unplanned Leave Taken"
+                                },
+                                {
+                                    "id":  "balance",
+                                    "label":  "Leave Balance Available"
+                                }
+                            ]
+}

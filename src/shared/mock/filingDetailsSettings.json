@@ -1,0 +1,166 @@
+{
+  "organizationId": "org-platform",
+  "copy": {
+    "incomeTaxTab": "Income Tax",
+    "pfTab": "Provident Fund (PF)",
+    "esiTab": "Employee State Insurance (ESI)",
+    "ptTab": "Professional Tax (PT)",
+    "incomeTaxTitle": "Income Tax filing details",
+    "pfTitle": "Provident Fund (PF)",
+    "esiTitle": "Employee State Insurance (ESI)",
+    "ptRegisteredStatesTitle": "PT Registered states",
+    "ptRegisteredStatesHint": "Register the states below to enable accurate PT compliance",
+    "ptStatesSidebarTitle": "PT Registered States",
+    "ptLocationsTitle": "Registered PT Locations for {state}",
+    "addPfButton": "Add New PF Statutory Info",
+    "addEsiButton": "Add New ESI Statutory Info",
+    "addPtStateButton": "Add New PT State",
+    "addPtLocationButton": "Add New Location",
+    "editItDrawerTitle": "Edit Income Tax filing details",
+    "addPfDrawerTitle": "Add PF Filing details",
+    "editPfDrawerTitle": "Edit PF Filing details",
+    "addEsiDrawerTitle": "Add ESI Filing details",
+    "editEsiDrawerTitle": "Edit ESI Filing details",
+    "addPtStateDrawerTitle": "Add New PT State",
+    "addPtLocationDrawerTitle": "Add New Location - {state}",
+    "editPtLocationDrawerTitle": "Edit Location - {state}",
+    "saveAndClose": "Save & close",
+    "addLocationButton": "Add",
+    "linkedLocationsTitle": "Location of employees linked to {state}",
+    "linkedLocationsHint": "Employees in these locations will pay the same PT as per {state}",
+    "linkedStatesPlaceholder": "Type to add States",
+    "statesTagged": "{count} states tagged",
+    "notAvailable": "N/A",
+    "itContextMenu": [
+      "Edit filing details"
+    ],
+    "fields": {
+      "pan": "PAN",
+      "tan": "TAN",
+      "tanCircleNumber": "TAN Circle Number",
+      "citLocation": "CIT (TDS) Location",
+      "form12gSignatory": "Form 12G Signatory",
+      "signatoryDesignation": "Signatory Designation",
+      "signatoryFatherName": "Signatory Father's Name",
+      "name": "Name",
+      "registrationNumber": "Registration Number (Est ID)",
+      "registrationDate": "Registration Date",
+      "signatory": "Signatory",
+      "signatoryOptional": "Signatory (optional)",
+      "establishmentId": "Establishment ID",
+      "employeeLinkage": "Location of employees linked to this state",
+      "state": "State",
+      "locationName": "Location Name"
+    },
+    "placeholders": {
+      "name": "Enter name",
+      "registrationNumber": "Enter Registration Number",
+      "registrationDate": "Select Date",
+      "signatory": "Select Signatory",
+      "establishmentId": "Enter Establishment ID",
+      "locationName": "Enter location name",
+      "state": "Select state"
+    }
+  },
+  "signatoryEmployeeIds": [
+    "emp-023",
+    "emp-026",
+    "emp-029"
+  ],
+  "signatoryProfiles": {},
+  "stateOptions": [
+    {
+      "label": "Telangana",
+      "value": "telangana"
+    },
+    {
+      "label": "Andhra Pradesh",
+      "value": "andhra-pradesh"
+    },
+    {
+      "label": "Karnataka",
+      "value": "karnataka"
+    },
+    {
+      "label": "Maharashtra",
+      "value": "maharashtra"
+    },
+    {
+      "label": "Tamil Nadu",
+      "value": "tamil-nadu"
+    }
+  ],
+  "linkedLocationOptions": [
+    {
+      "label": "Hyderabad, Telangana",
+      "value": "hyderabad-telangana"
+    },
+    {
+      "label": "Bengaluru, Karnataka",
+      "value": "bengaluru-karnataka"
+    },
+    {
+      "label": "Mumbai, Maharashtra",
+      "value": "mumbai-maharashtra"
+    },
+    {
+      "label": "Eficens Hyderabad",
+      "value": "branch-eficens-hyd"
+    },
+    {
+      "label": "STELZ Bengaluru",
+      "value": "branch-stelz-blr"
+    },
+    {
+      "label": "Stock Navii Mumbai",
+      "value": "branch-stocknavii-mum"
+    }
+  ],
+  "incomeTax": {
+    "signatoryEmployeeId": "emp-023"
+  },
+  "pfEntries": [
+    {
+      "id": "pf-1",
+      "name": "PF",
+      "signatoryEmployeeId": "emp-023"
+    }
+  ],
+  "esiEntries": [
+    {
+      "id": "esi-1",
+      "name": "ESI",
+      "signatoryEmployeeId": "emp-023"
+    }
+  ],
+  "ptStates": [
+    {
+      "id": "telangana",
+      "name": "Telangana",
+      "taggedCount": 0,
+      "locations": [
+        {
+          "id": "pt-loc-1",
+          "name": "Telangana",
+          "signatoryEmployeeId": "emp-023",
+          "employeeLinkage": "N/A",
+          "linkedLocations": []
+        }
+      ]
+    }
+  ],
+  "locationOptions": [
+    {
+      "label": "Eficens Hyderabad",
+      "value": "branch-eficens-hyd"
+    },
+    {
+      "label": "STELZ Bengaluru",
+      "value": "branch-stelz-blr"
+    },
+    {
+      "label": "Stock Navii Mumbai",
+      "value": "branch-stocknavii-mum"
+    }
+  ]
+}

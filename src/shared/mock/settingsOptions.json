@@ -1,0 +1,357 @@
+{
+    "defaults":  {
+                     "language":  "en-IN",
+                     "dateFormat":  "dd-mmm-yyyy",
+                     "currency":  "inr",
+                     "geofencing":  "office",
+                     "leaveYearCycle":  "calendar",
+                     "carryForward":  "10",
+                     "shiftStart":  "09:30",
+                     "shiftEnd":  "18:30",
+                     "graceMinutes":  "15",
+                     "casualLeaveQuota":  12,
+                     "sickLeaveQuota":  10,
+                     "earnedLeaveQuota":  18,
+                     "wfhDaysMonth":  8,
+                     "wfhDaysYear":  24
+                 },
+    "languageOptions":  [
+                            {
+                                "label":  "English (India)",
+                                "value":  "en-IN"
+                            },
+                            {
+                                "label":  "English (US)",
+                                "value":  "en-US"
+                            }
+                        ],
+    "dateFormatOptions":  [
+                              {
+                                  "label":  "DD MMM YYYY",
+                                  "value":  "dd-mmm-yyyy"
+                              },
+                              {
+                                  "label":  "MM/DD/YYYY",
+                                  "value":  "mm-dd-yyyy"
+                              }
+                          ],
+    "financialYearStartOptions":  [
+                                      {
+                                          "label":  "April",
+                                          "value":  "april"
+                                      },
+                                      {
+                                          "label":  "January",
+                                          "value":  "january"
+                                      }
+                                  ],
+    "currencyOptions":  [
+                            {
+                                "label":  "INR (₹)",
+                                "value":  "inr"
+                            }
+                        ],
+    "financePageTabs":  [
+                            {
+                                "id":  "summary",
+                                "label":  "Summary"
+                            },
+                            {
+                                "id":  "my-pay",
+                                "label":  "My Pay"
+                            },
+                            {
+                                "id":  "payslips",
+                                "label":  "Pay Slips"
+                            },
+                            {
+                                "id":  "tax",
+                                "label":  "Manage Tax"
+                            }
+                        ],
+    "payslipsPageTabs":  [
+                             {
+                                 "id":  "payroll-analytics",
+                                 "label":  "Payroll Analytics"
+                             },
+                             {
+                                 "id":  "run-payroll",
+                                 "label":  "Run Payroll"
+                             },
+                             {
+                                 "id":  "loans",
+                                 "label":  "Loans"
+                             },
+                             {
+                                 "id":  "settings",
+                                 "label":  "Settings"
+                             }
+                         ],
+    "payrollSettingsSubTabs":  [
+                                   {
+                                       "id":  "pay-groups",
+                                       "label":  "Pay Groups"
+                                   },
+                                   {
+                                       "id":  "leave-encashment",
+                                       "label":  "Leave Encashment"
+                                   },
+                                   {
+                                       "id":  "notice-period-buyout",
+                                       "label":  "Notice Period Buyout"
+                                   },
+                                   {
+                                       "id":  "approval-workflow",
+                                       "label":  "Approval workflow"
+                                   }
+                               ],
+    "defaultPayrollSettingsSubTab":  "pay-groups",
+    "payGroupConfigureTabs":  [
+                                  {
+                                      "id":  "summary",
+                                      "label":  "Summary"
+                                  },
+                                  {
+                                      "id":  "pay-schedule",
+                                      "label":  "Pay schedule"
+                                  },
+                                  {
+                                      "id":  "contributions",
+                                      "label":  "Contributions"
+                                  },
+                                  {
+                                      "id":  "salary-components",
+                                      "label":  "Salary Components"
+                                  },
+                                  {
+                                      "id":  "salary-structures",
+                                      "label":  "Salary Structures"
+                                  },
+                                  {
+                                      "id":  "taxes-deductions",
+                                      "label":  "Taxes \u0026 Deductions"
+                                  },
+                                  {
+                                      "id":  "filing-details",
+                                      "label":  "Filing Details"
+                                  },
+                                  {
+                                      "id":  "other-settings",
+                                      "label":  "Other Settings"
+                                  }
+                              ],
+    "defaultPayGroupConfigureTab":  "summary",
+    "payrollAnalyticsCopy":  {
+                                 "lastReleasedLabel":  "Last payroll released",
+                                 "upcomingLabel":  "Upcoming payroll",
+                                 "summaryHeading":  "Payroll Summary",
+                                 "currentMonthTitle":  "Current month",
+                                 "branchWiseTitle":  "Branch wise",
+                                 "allProjectsLabel":  "All projects",
+                                 "allBranchesLabel":  "All branches",
+                                 "netPayrollHint":  "Net payroll cost",
+                                 "projectPlaceholder":  "Select project",
+                                 "branchPlaceholder":  "Select branch",
+                                 "selectedTotalLabel":  "Total payroll cost",
+                                 "selectedTotalHint":  "Current month · based on project and branch selection"
+                             },
+    "payrollAnalyticsSubTabs":  [
+                                    {
+                                        "id":  "analytics",
+                                        "label":  "Analytics"
+                                    },
+                                    {
+                                        "id":  "compensation-domains",
+                                        "label":  "Compensation Domains"
+                                    }
+                                ],
+    "defaultPayrollAnalyticsSubTab":  "analytics",
+    "compensationDomainsCopy":  {
+                                    "pageTitle":  "Compensation Domains",
+                                    "pageSubtitle":  "12-month payroll forecast with bonus and adjustment planning",
+                                    "addAdjustmentButton":  "Add bonus / adjustment",
+                                    "modalTitle":  "Add monthly adjustment",
+                                    "editModalTitle":  "Edit adjustment",
+                                    "modalDescription":  "Choose whether the adjustment applies to one month only or carries forward to all following forecast months.",
+                                    "recurrenceLabel":  "Apply adjustment",
+                                    "recurrenceOneTime":  "Non-recurring",
+                                    "recurrenceRecurring":  "Recurring",
+                                    "recurrenceOneTimeHint":  "Amount and count impact apply only to the selected month.",
+                                    "recurrenceRecurringHint":  "Amount and count impact carry forward from the selected month to all later months.",
+                                    "recurringNotesSection":  "Recurring adjustments (starts this month)",
+                                    "carriedForwardNotesSection":  "Carried forward from earlier months",
+                                    "monthLabel":  "Month",
+                                    "typeLabel":  "Adjustment type",
+                                    "amountLabel":  "Amount (INR)",
+                                    "employeeLabel":  "Employee",
+                                    "employeePlaceholder":  "Select employee (optional)",
+                                    "headcountImpactLabel":  "Compensation count impact",
+                                    "reasonLabel":  "Reason",
+                                    "reasonPlaceholder":  "e.g. Diwali bonus for delivery team",
+                                    "saveButton":  "Save adjustment",
+                                    "cancelButton":  "Cancel",
+                                    "increaseNotesTitle":  "Month-wise increase notes",
+                                    "increaseNotesEmpty":  "No manual adjustments added yet.",
+                                    "columns":  {
+                                                    "month":  "Upcoming month",
+                                                    "estimatedAmount":  "Estimated amount",
+                                                    "compensationCount":  "Compensation count",
+                                                    "fixedPay":  "Fixed pay",
+                                                    "bonusVariablePay":  "Bonus / variable pay",
+                                                    "other":  "Other"
+                                                }
+                                },
+    "compensationAdjustmentTypes":  [
+                                        {
+                                            "label":  "Bonus / variable pay",
+                                            "value":  "bonus"
+                                        },
+                                        {
+                                            "label":  "New joiner impact",
+                                            "value":  "new_joiner"
+                                        },
+                                        {
+                                            "label":  "Outgoing employee impact",
+                                            "value":  "employee_exit"
+                                        },
+                                        {
+                                            "label":  "Overtime / incentives",
+                                            "value":  "overtime"
+                                        },
+                                        {
+                                            "label":  "Reimbursements",
+                                            "value":  "reimbursement"
+                                        },
+                                        {
+                                            "label":  "Statutory adjustments",
+                                            "value":  "statutory"
+                                        },
+                                        {
+                                            "label":  "Other",
+                                            "value":  "other"
+                                        }
+                                    ],
+    "payrollCurrencyTabs":  [
+                                {
+                                    "id":  "inr",
+                                    "label":  "INR"
+                                },
+                                {
+                                    "id":  "usd",
+                                    "label":  "USD"
+                                }
+                            ],
+    "usdExchangeRate":  83.5,
+    "taxDeclarationTabs":  [
+                               {
+                                   "id":  "all",
+                                   "label":  "My declarations"
+                               },
+                               {
+                                   "id":  "d1",
+                                   "label":  "1.5 Lac deductions"
+                               },
+                               {
+                                   "id":  "d2",
+                                   "label":  "Other deductions"
+                               },
+                               {
+                                   "id":  "d3",
+                                   "label":  "Tax saving allowances"
+                               },
+                               {
+                                   "id":  "d4",
+                                   "label":  "House Property"
+                               },
+                               {
+                                   "id":  "d5",
+                                   "label":  "Income \u0026 loss from other sources"
+                               }
+                           ],
+    "loanStatusFilterOptions":  [
+                                    {
+                                        "id":  "outstanding",
+                                        "label":  "Outstanding Loans"
+                                    },
+                                    {
+                                        "id":  "cleared",
+                                        "label":  "Cleared Loans"
+                                    },
+                                    {
+                                        "id":  "requested",
+                                        "label":  "Loan Requests"
+                                    }
+                                ],
+    "loanCategoryOptions":  [
+                                {
+                                    "label":  "Category",
+                                    "value":  "all"
+                                },
+                                {
+                                    "label":  "Personal",
+                                    "value":  "Personal"
+                                },
+                                {
+                                    "label":  "Medical",
+                                    "value":  "Medical"
+                                },
+                                {
+                                    "label":  "Education",
+                                    "value":  "Education"
+                                }
+                            ],
+    "payslipCurrencyOptions":  [
+                                   {
+                                       "label":  "INR - India Rupee",
+                                       "value":  "INR"
+                                   }
+                               ],
+    "currencyPrefix":  "INR",
+    "bankAccountPrefix":  "4501",
+    "defaultFinanceTab":  "summary",
+    "defaultPayslipsTab":  "payroll-analytics",
+    "defaultLoanStatusFilter":  "outstanding",
+    "defaultLoanCategory":  "all",
+    "geofencingOptions":  [
+                              {
+                                  "label":  "Enabled for office",
+                                  "value":  "office"
+                              },
+                              {
+                                  "label":  "Disabled",
+                                  "value":  "off"
+                              }
+                          ],
+    "leaveYearCycleOptions":  [
+                                  {
+                                      "label":  "Calendar year",
+                                      "value":  "calendar"
+                                  },
+                                  {
+                                      "label":  "Financial year",
+                                      "value":  "financial"
+                                  }
+                              ],
+    "carryForwardOptions":  [
+                                {
+                                    "label":  "Allow up to 10 EL days",
+                                    "value":  "10"
+                                },
+                                {
+                                    "label":  "No carry forward",
+                                    "value":  "0"
+                                }
+                            ],
+    "attendanceAccordions":  [
+                                 {
+                                     "id":  "work-week",
+                                     "title":  "Work week configuration",
+                                     "content":  "Monday to Friday is the standard work week. Saturday and Sunday are weekly offs for General and Flexi shifts."
+                                 },
+                                 {
+                                     "id":  "regularization",
+                                     "title":  "Regularization policy",
+                                     "content":  "Employees may submit up to 3 attendance regularizations per month. Manager approval is mandatory."
+                                 }
+                             ]
+}

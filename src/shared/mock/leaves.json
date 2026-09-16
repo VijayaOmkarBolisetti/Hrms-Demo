@@ -1,0 +1,292 @@
+{
+  "typeOptions": [
+    {
+      "label": "Casual Leave",
+      "value": "Casual Leave"
+    },
+    {
+      "label": "Sick Leave",
+      "value": "Sick Leave"
+    },
+    {
+      "label": "Earned Leave",
+      "value": "Earned Leave"
+    },
+    {
+      "label": "Comp Off",
+      "value": "Comp Off"
+    },
+    {
+      "label": "Work From Home",
+      "value": "Work From Home"
+    }
+  ],
+  "defaultLeaveType": "Casual Leave",
+  "heatmap": {
+    "leaveCellIndexes": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "wfhCellIndexes": [
+      20,
+      27,
+      28
+    ]
+  },
+  "requests": [
+    {
+      "id": "leave-rdt-001",
+      "employeeId": "emp-023",
+      "employeeName": "Sneha Reddy",
+      "department": "Human Resources",
+      "leaveType": "Casual Leave",
+      "fromDate": "2026-06-12",
+      "toDate": "2026-06-12",
+      "days": 1,
+      "reason": "Personal appointment in Hyderabad.",
+      "status": "Approved",
+      "appliedOn": "2026-06-08",
+      "approver": "Board of Directors"
+    },
+    {
+      "id": "leave-rdt-002",
+      "employeeId": "emp-023",
+      "employeeName": "Sneha Reddy",
+      "department": "Human Resources",
+      "leaveType": "Earned Leave",
+      "fromDate": "2026-05-20",
+      "toDate": "2026-05-21",
+      "days": 2,
+      "reason": "Family travel.",
+      "status": "Approved",
+      "appliedOn": "2026-05-10",
+      "approver": "Board of Directors"
+    },
+    {
+      "id": "leave-rdt-003",
+      "employeeId": "emp-023",
+      "employeeName": "Sneha Reddy",
+      "department": "Human Resources",
+      "leaveType": "Work From Home",
+      "fromDate": "2026-07-03",
+      "toDate": "2026-07-03",
+      "days": 1,
+      "reason": "Vendor calls from home.",
+      "status": "Approved",
+      "appliedOn": "2026-07-01",
+      "approver": "Board of Directors"
+    },
+    {
+      "id": "leave-rdt-004",
+      "employeeId": "emp-024",
+      "employeeName": "Karthik Iyer",
+      "department": "Research",
+      "leaveType": "Casual Leave",
+      "fromDate": "2026-07-08",
+      "toDate": "2026-07-08",
+      "days": 1,
+      "reason": "Personal errand.",
+      "status": "Approved",
+      "appliedOn": "2026-07-05",
+      "approver": "Sneha Reddy"
+    },
+    {
+      "id": "leave-rdt-005",
+      "employeeId": "emp-024",
+      "employeeName": "Karthik Iyer",
+      "department": "Research",
+      "leaveType": "Sick Leave",
+      "fromDate": "2026-06-25",
+      "toDate": "2026-06-25",
+      "days": 1,
+      "reason": "Medical rest advised.",
+      "status": "Approved",
+      "appliedOn": "2026-06-25",
+      "approver": "Sneha Reddy"
+    },
+    {
+      "id": "leave-rdt-006",
+      "employeeId": "emp-024",
+      "employeeName": "Karthik Iyer",
+      "department": "Research",
+      "leaveType": "Work From Home",
+      "fromDate": "2026-07-09",
+      "toDate": "2026-07-10",
+      "days": 2,
+      "reason": "Deep-focus analysis from home.",
+      "status": "Approved",
+      "appliedOn": "2026-07-06",
+      "approver": "Sneha Reddy"
+    },
+    {
+      "id": "leave-rdt-007",
+      "employeeId": "emp-025",
+      "employeeName": "Divya Nair",
+      "department": "Research",
+      "leaveType": "Casual Leave",
+      "fromDate": "2026-06-30",
+      "toDate": "2026-06-30",
+      "days": 1,
+      "reason": "Personal commitment.",
+      "status": "Approved",
+      "appliedOn": "2026-06-27",
+      "approver": "Sneha Reddy"
+    },
+    {
+      "id": "leave-rdt-008",
+      "employeeId": "emp-025",
+      "employeeName": "Divya Nair",
+      "department": "Research",
+      "leaveType": "Earned Leave",
+      "fromDate": "2026-06-16",
+      "toDate": "2026-06-19",
+      "days": 4,
+      "reason": "Family travel to Kochi.",
+      "status": "Approved",
+      "appliedOn": "2026-06-02",
+      "approver": "Sneha Reddy"
+    },
+    {
+      "id": "leave-rdt-009",
+      "employeeId": "emp-025",
+      "employeeName": "Divya Nair",
+      "department": "Research",
+      "leaveType": "Work From Home",
+      "fromDate": "2026-07-02",
+      "toDate": "2026-07-02",
+      "days": 1,
+      "reason": "Internet appointment + report writing.",
+      "status": "Approved",
+      "appliedOn": "2026-06-30",
+      "approver": "Sneha Reddy"
+    },
+    {
+      "id": "leave-rdt-010",
+      "employeeId": "emp-024",
+      "employeeName": "Karthik Iyer",
+      "department": "Research",
+      "leaveType": "Casual Leave",
+      "fromDate": "2026-07-24",
+      "toDate": "2026-07-24",
+      "days": 1,
+      "reason": "Personal appointment.",
+      "status": "Pending",
+      "appliedOn": "2026-07-13",
+      "approver": "Sneha Reddy"
+    },
+    {
+      "id": "leave-rdt-011",
+      "employeeId": "emp-025",
+      "employeeName": "Divya Nair",
+      "department": "Research",
+      "leaveType": "Work From Home",
+      "fromDate": "2026-07-17",
+      "toDate": "2026-07-17",
+      "days": 1,
+      "reason": "Remote client workshop prep.",
+      "status": "Approved",
+      "appliedOn": "2026-07-12",
+      "approver": "Sneha Reddy"
+    },
+    {
+      "id": "leave-rdt-012",
+      "employeeId": "emp-023",
+      "employeeName": "Sneha Reddy",
+      "department": "Human Resources",
+      "leaveType": "Comp Off",
+      "fromDate": "2026-07-31",
+      "toDate": "2026-07-31",
+      "days": 1,
+      "reason": "Compensatory leave for quarter-close weekend support.",
+      "status": "Approved",
+      "appliedOn": "2026-07-08",
+      "approver": "Board of Directors"
+    },
+    {
+      "id": "leave-rdt-013",
+      "employeeId": "emp-024",
+      "employeeName": "Karthik Iyer",
+      "department": "Research",
+      "leaveType": "Earned Leave",
+      "fromDate": "2026-08-10",
+      "toDate": "2026-08-12",
+      "days": 3,
+      "reason": "Planned family vacation.",
+      "status": "Approved",
+      "appliedOn": "2026-06-30",
+      "approver": "Sneha Reddy"
+    },
+    {
+      "id": "leave-stelz-001",
+      "employeeId": "emp-026",
+      "employeeName": "Priya Menon",
+      "department": "Human Resources",
+      "leaveType": "Casual Leave",
+      "fromDate": "2026-07-05",
+      "toDate": "2026-07-05",
+      "days": 1,
+      "reason": "Personal work.",
+      "status": "Approved",
+      "appliedOn": "2026-07-02",
+      "approver": "Board of Directors"
+    },
+    {
+      "id": "leave-sn-001",
+      "employeeId": "emp-029",
+      "employeeName": "Meera Kapoor",
+      "department": "Human Resources",
+      "leaveType": "Sick Leave",
+      "fromDate": "2026-07-01",
+      "toDate": "2026-07-01",
+      "days": 1,
+      "reason": "Fever.",
+      "status": "Approved",
+      "appliedOn": "2026-07-01",
+      "approver": "Org Admin"
+    }
+  ],
+  "balances": [
+    {
+      "type": "Casual Leave",
+      "total": 12,
+      "used": 3,
+      "available": 9,
+      "pending": 1,
+      "color": "#3B82F6"
+    },
+    {
+      "type": "Sick Leave",
+      "total": 10,
+      "used": 1,
+      "available": 9,
+      "pending": 0,
+      "color": "#EF4444"
+    },
+    {
+      "type": "Earned Leave",
+      "total": 18,
+      "used": 6,
+      "available": 12,
+      "pending": 0,
+      "color": "#8B5CF6"
+    },
+    {
+      "type": "Comp Off",
+      "total": 2,
+      "used": 0,
+      "available": 2,
+      "pending": 0,
+      "color": "#F59E0B"
+    },
+    {
+      "type": "Work From Home",
+      "total": 24,
+      "used": 4,
+      "available": 20,
+      "pending": 1,
+      "color": "#0E7490"
+    }
+  ]
+}

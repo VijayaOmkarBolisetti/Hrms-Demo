@@ -1,0 +1,71 @@
+{
+    "activeEmail":  "org.admin@eficens.com",
+    "accounts":  [
+                     {
+                         "email":  "global.admin@eficens.com",
+                         "employeeId":  "emp-000",
+                         "role":  "super_admin",
+                         "passwordHint":  "any"
+                     },
+                     {
+                         "email":  "org.admin@eficens.com",
+                         "employeeId":  "emp-023",
+                         "role":  "org_admin",
+                         "passwordHint":  "any"
+                     },
+                     {
+                         "email":  "org.admin@stelz.com",
+                         "employeeId":  "emp-026",
+                         "role":  "org_admin",
+                         "passwordHint":  "any"
+                     },
+                     {
+                         "email":  "org.admin@stocknavii.com",
+                         "employeeId":  "emp-029",
+                         "role":  "org_admin",
+                         "passwordHint":  "any"
+                     },
+                     {
+                         "email":  "emp.gwd@eficens.com",
+                         "employeeId":  "emp-024",
+                         "role":  "branch_admin",
+                         "branchId":  "branch-eficens-gwd",
+                         "passwordHint":  "any"
+                     },
+                     {
+                         "email":  "emp.blr@stelz.com",
+                         "employeeId":  "emp-027",
+                         "role":  "branch_admin",
+                         "branchId":  "branch-stelz-blr",
+                         "passwordHint":  "any"
+                     },
+                     {
+                         "email":  "emp.mum@stocknavii.com",
+                         "employeeId":  "emp-030",
+                         "role":  "branch_admin",
+                         "branchId":  "branch-stocknavii-mum",
+                         "passwordHint":  "any"
+                     },
+                     {
+                         "email":  "emp.usa@eficens.com",
+                         "employeeId":  "emp-025",
+                         "role":  "employee",
+                         "branchId":  "branch-eficens-usa",
+                         "passwordHint":  "any"
+                     },
+                     {
+                         "email":  "emp.ops@stelz.com",
+                         "employeeId":  "emp-028",
+                         "role":  "employee",
+                         "branchId":  "branch-stelz-blr",
+                         "passwordHint":  "any"
+                     },
+                     {
+                         "email":  "emp.trader@stocknavii.com",
+                         "employeeId":  "emp-031",
+                         "role":  "employee",
+                         "branchId":  "branch-stocknavii-mum",
+                         "passwordHint":  "any"
+                     }
+                 ]
+}

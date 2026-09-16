@@ -1,0 +1,147 @@
+{
+    "plans":  [
+                  {
+                      "id":  "plan-starter",
+                      "name":  "Starter",
+                      "monthlyPrice":  49900,
+                      "currency":  "INR",
+                      "seatLimit":  50,
+                      "features":  [
+                                       "Core HR",
+                                       "Attendance",
+                                       "Leave"
+                                   ]
+                  },
+                  {
+                      "id":  "plan-growth",
+                      "name":  "Growth",
+                      "monthlyPrice":  129900,
+                      "currency":  "INR",
+                      "seatLimit":  200,
+                      "features":  [
+                                       "Core HR",
+                                       "Attendance",
+                                       "Leave",
+                                       "Timesheets",
+                                       "Assets"
+                                   ]
+                  },
+                  {
+                      "id":  "plan-enterprise",
+                      "name":  "Enterprise",
+                      "monthlyPrice":  299900,
+                      "currency":  "INR",
+                      "seatLimit":  1000,
+                      "features":  [
+                                       "All modules",
+                                       "SSO",
+                                       "Priority support",
+                                       "Custom roles"
+                                   ]
+                  }
+              ],
+    "subscriptions":  [
+                          {
+                              "id":  "sub-stelz",
+                              "organizationId":  "org-stelz",
+                              "organizationName":  "STELZ",
+                              "planId":  "plan-growth",
+                              "planName":  "Growth",
+                              "status":  "Active",
+                              "seatsPurchased":  50,
+                              "seatsUsed":  3,
+                              "billingCycle":  "Annual",
+                              "amount":  1558800,
+                              "currency":  "INR",
+                              "startDate":  "2025-05-01",
+                              "endDate":  "2026-04-30",
+                              "autoRenew":  true,
+                              "purchasedOn":  "2025-04-18"
+                          },
+                          {
+                              "id":  "sub-stocknavii",
+                              "organizationId":  "org-stocknavii",
+                              "organizationName":  "Stock Navii",
+                              "planId":  "plan-enterprise",
+                              "planName":  "Enterprise",
+                              "status":  "Active",
+                              "seatsPurchased":  100,
+                              "seatsUsed":  3,
+                              "billingCycle":  "Annual",
+                              "amount":  3598800,
+                              "currency":  "INR",
+                              "startDate":  "2025-06-01",
+                              "endDate":  "2026-05-31",
+                              "autoRenew":  true,
+                              "purchasedOn":  "2025-05-20"
+                          }
+                      ],
+    "roleAssignments":  [
+                            {
+                                "employeeId":  "emp-000",
+                                "role":  "super_admin",
+                                "organizationId":  "org-platform"
+                            },
+                            {
+                                "employeeId":  "emp-023",
+                                "role":  "org_admin",
+                                "organizationId":  "org-platform"
+                            },
+                            {
+                                "employeeId":  "emp-026",
+                                "role":  "org_admin",
+                                "organizationId":  "org-stelz"
+                            },
+                            {
+                                "employeeId":  "emp-029",
+                                "role":  "org_admin",
+                                "organizationId":  "org-stocknavii"
+                            },
+                            {
+                                "employeeId":  "emp-024",
+                                "role":  "employee",
+                                "organizationId":  "org-platform",
+                                "branchId":  "branch-eficens-gwd"
+                            },
+                            {
+                                "employeeId":  "emp-025",
+                                "role":  "employee",
+                                "organizationId":  "org-platform",
+                                "branchId":  "branch-eficens-usa"
+                            },
+                            {
+                                "employeeId":  "emp-027",
+                                "role":  "employee",
+                                "organizationId":  "org-stelz",
+                                "branchId":  "branch-stelz-blr"
+                            },
+                            {
+                                "employeeId":  "emp-028",
+                                "role":  "employee",
+                                "organizationId":  "org-stelz",
+                                "branchId":  "branch-stelz-blr"
+                            },
+                            {
+                                "employeeId":  "emp-030",
+                                "role":  "employee",
+                                "organizationId":  "org-stocknavii",
+                                "branchId":  "branch-stocknavii-mum"
+                            },
+                            {
+                                "employeeId":  "emp-031",
+                                "role":  "employee",
+                                "organizationId":  "org-stocknavii",
+                                "branchId":  "branch-stocknavii-mum"
+                            }
+                        ],
+    "billingCycleOptions":  [
+                                {
+                                    "label":  "Annual",
+                                    "value":  "Annual"
+                                },
+                                {
+                                    "label":  "Monthly",
+                                    "value":  "Monthly"
+                                }
+                            ]
+}

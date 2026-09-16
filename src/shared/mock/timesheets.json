@@ -1,0 +1,133 @@
+{
+  "mySummary": {
+    "submitted": 2,
+    "approved": 18,
+    "revised": 1,
+    "pendingLabel": "July 2026 · Current Month",
+    "pendingCount": 4
+  },
+  "teamSummary": {
+    "submitted": 6,
+    "approved": 42,
+    "revised": 2,
+    "pendingLabel": "July 2026 · Current Month",
+    "pendingCount": 12
+  },
+  "entries": [
+    {
+      "id": "ts-rdt-1",
+      "date": "2026-07-15",
+      "employeeId": "emp-023",
+      "employeeName": "Sneha Reddy",
+      "project": "Cloud Transformation",
+      "projectId": "proj-rdt-clinical",
+      "description": "API gateway hardening and review",
+      "hours": 8,
+      "status": "Approved",
+      "organizationId": "org-platform",
+      "projectName": "Clinical Insights"
+    },
+    {
+      "id": "ts-rdt-2",
+      "date": "2026-07-14",
+      "employeeId": "emp-024",
+      "employeeName": "Karthik Iyer",
+      "project": "Cloud Transformation",
+      "projectId": "proj-rdt-clinical",
+      "description": "Incident response playbooks",
+      "hours": 7.5,
+      "status": "Submitted",
+      "organizationId": "org-platform",
+      "projectName": "Clinical Insights"
+    },
+    {
+      "id": "ts-rdt-3",
+      "date": "2026-07-15",
+      "employeeId": "emp-025",
+      "employeeName": "Divya Nair",
+      "project": "BFSI Digital Core",
+      "projectId": "proj-rdt-clinical",
+      "description": "Sprint planning and 1:1s",
+      "hours": 8,
+      "status": "Approved",
+      "organizationId": "org-platform",
+      "projectName": "Clinical Insights"
+    }
+  ],
+  "teamRows": [
+    {
+      "employeeId": "emp-023",
+      "employeeName": "Sneha Reddy",
+      "projects": "Cloud Transformation (70%), Internal DX (30%)",
+      "pendingDays": 2,
+      "hours": 38,
+      "approved": 30,
+      "submitted": 8,
+      "id": "tsteam-rdt-1"
+    },
+    {
+      "employeeId": "emp-024",
+      "employeeName": "Karthik Iyer",
+      "projects": "BFSI Digital Core (100%)",
+      "pendingDays": 1,
+      "hours": 40,
+      "approved": 32,
+      "submitted": 8,
+      "id": "tsteam-rdt-2"
+    },
+    {
+      "employeeId": "emp-025",
+      "employeeName": "Divya Nair",
+      "projects": "BFSI Digital Core (100%)",
+      "pendingDays": 4,
+      "hours": 32,
+      "approved": 24,
+      "submitted": 8,
+      "id": "tsteam-rdt-3"
+    }
+  ],
+  "approvals": [
+    {
+      "id": "tsappr-rdt-1",
+      "employeeId": "emp-024",
+      "employeeName": "Karthik Iyer",
+      "period": "13 Jul – 15 Jul 2026",
+      "hours": 15.5,
+      "status": "Pending",
+      "submittedOn": "2026-07-15",
+      "project": "Cloud Transformation"
+    },
+    {
+      "id": "tsappr-rdt-2",
+      "employeeId": "emp-025",
+      "employeeName": "Divya Nair",
+      "period": "14 Jul – 15 Jul 2026",
+      "hours": 16,
+      "status": "Pending",
+      "submittedOn": "2026-07-15",
+      "project": "BFSI Digital Core"
+    }
+  ],
+  "reportStats": [
+    {
+      "label": "Hours logged (MTD)",
+      "value": "1,248h",
+      "hint": "Across all active projects"
+    },
+    {
+      "label": "Avg hours / person",
+      "value": "37.2h",
+      "hint": "Last 7 working days"
+    },
+    {
+      "label": "On-time submissions",
+      "value": "86%",
+      "hint": "Submitted before cutoff"
+    },
+    {
+      "label": "Pending approvals",
+      "value": "12",
+      "hint": "Awaiting manager action"
+    }
+  ]
+}

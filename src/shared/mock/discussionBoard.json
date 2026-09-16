@@ -1,0 +1,242 @@
+{
+  "copy": {
+    "navLabel": "Discussions",
+    "pageTitle": "Discussion Board",
+    "selectBranch": "Select a branch",
+    "channelsTitle": "Channels",
+    "membersTitle": "Members",
+    "online": "Online",
+    "offline": "Away",
+    "messagePlaceholder": "Message #{channel}",
+    "emptyChannelTitle": "Welcome to #{channel}",
+    "emptyChannelBody": "This is the start of the conversation. Say hello to your branch team!",
+    "attachImage": "Upload image",
+    "gifPicker": "GIFs",
+    "emojiPicker": "Emoji",
+    "send": "Send",
+    "searchGifs": "Search GIFs",
+    "noGifs": "No GIFs found",
+    "react": "Add reaction",
+    "branchLockedHint": "You can only access your branch discussion board",
+    "orgAdminHint": "Pick a branch to view and join its discussion board",
+    "events": "Events",
+    "membersNav": "Members",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "mentionEveryone": "everyone",
+    "mentionEveryoneHint": "Notify everyone in this branch",
+    "mentionPeople": "People",
+    "noMentions": "No matches"
+  },
+  "channels": [
+    {
+      "id": "general",
+      "name": "general",
+      "category": "Text Channels",
+      "description": "Everyday chat for everyone in this branch"
+    },
+    {
+      "id": "social",
+      "name": "social",
+      "category": "Text Channels",
+      "description": "Coffee chats, weekends, and team vibes"
+    },
+    {
+      "id": "project-updates",
+      "name": "project-updates",
+      "category": "Text Channels",
+      "description": "Share progress and blockers"
+    },
+    {
+      "id": "help-desk",
+      "name": "help-desk",
+      "category": "Text Channels",
+      "description": "Ask HR or admins for quick help",
+      "readonlyForEmployees": true
+    }
+  ],
+  "emojiCategories": [
+    {
+      "id": "smileys",
+      "label": "Smileys",
+      "emojis": [
+        "😀",
+        "😁",
+        "😂",
+        "🤣",
+        "😊",
+        "😍",
+        "🥰",
+        "😎",
+        "🤩",
+        "😇",
+        "🙂",
+        "😉",
+        "😋",
+        "🤗",
+        "🤔",
+        "😴",
+        "🥳",
+        "😤",
+        "😢",
+        "😭",
+        "🤯",
+        "🫡",
+        "🤝",
+        "👍",
+        "👎",
+        "👏",
+        "🙌",
+        "🔥",
+        "✨",
+        "✅",
+        "🎉",
+        "💯"
+      ]
+    },
+    {
+      "id": "work",
+      "label": "Work",
+      "emojis": [
+        "💼",
+        "📁",
+        "📌",
+        "📝",
+        "📊",
+        "📈",
+        "🗓️",
+        "⏰",
+        "💡",
+        "🚀",
+        "🎯",
+        "🛠️",
+        "💻",
+        "🖥️",
+        "⌨️",
+        "📎",
+        "🗂️",
+        "📣",
+        "🔔",
+        "☕"
+      ]
+    },
+    {
+      "id": "hearts",
+      "label": "Hearts",
+      "emojis": [
+        "❤️",
+        "🧡",
+        "💛",
+        "💚",
+        "💙",
+        "💜",
+        "🖤",
+        "🤍",
+        "💕",
+        "💖",
+        "💗",
+        "💓"
+      ]
+    }
+  ],
+  "gifLibrary": [
+    {
+      "id": "gif-1",
+      "title": "Team High Five",
+      "tags": [
+        "team",
+        "highfive",
+        "celebrate"
+      ],
+      "url": "https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif"
+    },
+    {
+      "id": "gif-2",
+      "title": "Great Job",
+      "tags": [
+        "great",
+        "job",
+        "clap"
+      ],
+      "url": "https://media.giphy.com/media/artj92V8o75VPL7SdO/giphy.gif"
+    },
+    {
+      "id": "gif-3",
+      "title": "Coffee Time",
+      "tags": [
+        "coffee",
+        "break",
+        "morning"
+      ],
+      "url": "https://media.giphy.com/media/3oKIPnAiaMzpwsOWQU/giphy.gif"
+    },
+    {
+      "id": "gif-4",
+      "title": "Ship It",
+      "tags": [
+        "ship",
+        "deploy",
+        "rocket"
+      ],
+      "url": "https://media.giphy.com/media/xT0xeJpnrWC4XWblEk/giphy.gif"
+    },
+    {
+      "id": "gif-5",
+      "title": "Thinking",
+      "tags": [
+        "think",
+        "hmm"
+      ],
+      "url": "https://media.giphy.com/media/d3mlE7uhX8KFgEmY/giphy.gif"
+    },
+    {
+      "id": "gif-6",
+      "title": "Welcome",
+      "tags": [
+        "welcome",
+        "hello",
+        "hi"
+      ],
+      "url": "https://media.giphy.com/media/ASd0Ukj0y3qMM/giphy.gif"
+    },
+    {
+      "id": "gif-7",
+      "title": "Party",
+      "tags": [
+        "party",
+        "celebrate",
+        "friday"
+      ],
+      "url": "https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif"
+    },
+    {
+      "id": "gif-8",
+      "title": "Thank You",
+      "tags": [
+        "thanks",
+        "thankyou"
+      ],
+      "url": "https://media.giphy.com/media/3oz8xIsloV7Q5Fa0Ao/giphy.gif"
+    }
+  ],
+  "seedMessages": [
+    {
+      "id": "msg-rdt-1",
+      "branchId": "branch-eficens-hyd",
+      "channelId": "general",
+      "authorId": "emp-023",
+      "content": "Morning team — standup in 10 mins. Drop blockers here if you can't join. @everyone",
+      "createdAt": "2026-07-21T03:30:00.000Z",
+      "reactions": [
+        {
+          "emoji": "👍",
+          "userIds": [
+            "emp-024",
+            "emp-024"
+          ]
+        }
+      ],
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "announcementPriorityOptions": [
+    {
+      "label": "High",
+      "value": "High"
+    },
+    {
+      "label": "Medium",
+      "value": "Medium"
+    },
+    {
+      "label": "Low",
+      "value": "Low"
+    }
+  ],
+  "holidays": [],
+  "announcements": [
+    {
+      "id": "announcement-rdt-001",
+      "title": "Q2 Research Showcase",
+      "body": "Join leadership on 17 July for our Q2 review, study wins, and open Q&A. All Eficens teams welcome.",
+      "author": "Sneha Reddy",
+      "authorId": "emp-023",
+      "date": "2026-07-14",
+      "priority": "High",
+      "scope": "org",
+      "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=200&h=140&fit=crop",
+      "link": "https://www.eficens.com"
+    },
+    {
+      "id": "announcement-rdt-002",
+      "title": "FY27 Benefits Enrolment Window",
+      "body": "Benefits selections are open until 31 July. Review dependants and coverage in the benefits portal.",
+      "author": "Sneha Reddy",
+      "authorId": "emp-023",
+      "date": "2026-07-12",
+      "priority": "Medium",
+      "scope": "org",
+      "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=200&h=140&fit=crop"
+    },
+    {
+      "id": "announcement-rdt-003",
+      "title": "Research Town Hall — July",
+      "body": "The monthly town hall is scheduled for 22 July at 3:00 PM. Leadership will share delivery updates and answer employee questions.",
+      "author": "Sneha Reddy",
+      "authorId": "emp-023",
+      "date": "2026-07-15",
+      "priority": "High",
+      "scope": "org",
+      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=200&h=140&fit=crop"
+    },
+    {
+      "id": "announcement-rdt-004",
+      "title": "Hyderabad Office Maintenance",
+      "body": "Air-conditioning maintenance is planned for Saturday, 18 July. Employees visiting the office should use the east collaboration wing.",
+      "author": "Karthik Iyer",
+      "authorId": "emp-024",
+      "date": "2026-07-13",
+      "priority": "Medium",
+      "scope": "branch",
+      "branchId": "branch-eficens-hyd",
+      "branchName": "Eficens Hyderabad",
+      "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=200&h=140&fit=crop"
+    },
+    {
+      "id": "announcement-rdt-005",
+      "title": "Learning Week Registrations Open",
+      "body": "Register for analytics, research writing, and leadership workshops before 24 July. Seats are available on a first-come basis.",
+      "author": "Sneha Reddy",
+      "authorId": "emp-023",
+      "date": "2026-07-11",
+      "priority": "Medium",
+      "scope": "org",
+      "image": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=200&h=140&fit=crop"
+    },
+    {
+      "id": "announcement-rdt-006",
+      "title": "Quarterly Pulse Survey",
+      "body": "The employee pulse survey is now open. Share your feedback anonymously by 29 July to help shape next quarter's priorities.",
+      "author": "Sneha Reddy",
+      "authorId": "emp-023",
+      "date": "2026-07-10",
+      "priority": "Low",
+      "scope": "org",
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=200&h=140&fit=crop"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-001",
+      "source": "People Ops Digest",
+      "title": "Hybrid work playbook refreshed for FY27",
+      "summary": "New guidance on WFH days, core hours, and collaboration rituals across Eficens teams.",
+      "date": "2026-07-14",
+      "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=640&h=360&fit=crop"
+    },
+    {
+      "id": "news-002",
+      "source": "Engineering Blog",
+      "title": "Cloud Transformation milestone unlocked",
+      "summary": "Platform Engineering shipped the Dallas edge region with zero-downtime cutover.",
+      "date": "2026-07-12",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=640&h=360&fit=crop"
+    },
+    {
+      "id": "news-003",
+      "source": "Culture Desk",
+      "title": "Wellness week dates announced",
+      "summary": "Ergonomic assessments and mindfulness sessions open for booking from 20 July.",
+      "date": "2026-07-09",
+      "image": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=640&h=360&fit=crop"
+    }
+  ],
+  "appToday": "2026-07-16",
+  "weekTimesheets": [
+    {
+      "dateRange": "13-07-2026 - 19-07-2026",
+      "hours": [
+        8,
+        7.5,
+        8.2,
+        9,
+        6.5,
+        1.5,
+        0
+      ]
+    },
+    {
+      "dateRange": "06-07-2026 - 12-07-2026",
+      "hours": [
+        7,
+        8,
+        8.5,
+        7.8,
+        8,
+        0,
+        0
+      ]
+    },
+    {
+      "dateRange": "29-06-2026 - 05-07-2026",
+      "hours": [
+        6.5,
+        7.5,
+        8,
+        8.2,
+        7,
+        2,
+        1
+      ]
+    }
+  ],
+  "weekHours": [
+    8,
+    7.5,
+    8.2,
+    9,
+    6.5,
+    1.5,
+    0
+  ],
+  "monthTimesheetPct": 78,
+  "last30DaysTimesheet": {
+    "submittedPct": 28.4,
+    "projects": [
+      {
+        "code": "EMS",
+        "label": "EMS",
+        "pct": 18.2,
+        "color": "#c4b5fd",
+        "trackColor": "#ede9fe"
+      },
+      {
+        "code": "CEGM",
+        "label": "CEGM",
+        "pct": 10.2,
+        "color": "#fda4af",
+        "trackColor": "#ffe4e6"
+      }
+    ],
+    "pending": {
+      "label": "Pending",
+      "pct": 71.6,
+      "color": "#2dd4bf",
+      "trackColor": "#ccfbf1",
+      "daysPending": 16,
+      "workingDays": 22,
+      "hoursPending": 126,
+      "hoursTotal": 176
+    }
+  },
+  "weekDateRange": "13-07-2026 - 19-07-2026",
+  "activities": [
+    {
+      "id": "activity-001",
+      "title": "Leave request submitted",
+      "description": "Sneha Reddy requested casual leave for 24 July.",
+      "time": "18 minutes ago",
+      "type": "leave",
+      "user": "Sneha Reddy"
+    },
+    {
+      "id": "activity-002",
+      "title": "Profile updated",
+      "description": "Sneha Reddy completed her bank and emergency contact details.",
+      "time": "42 minutes ago",
+      "type": "profile",
+      "user": "Sneha Reddy"
+    },
+    {
+      "id": "activity-003",
+      "title": "Asset assigned",
+      "description": "Apple MacBook Air M3 assigned during onboarding.",
+      "time": "2 hours ago",
+      "type": "asset",
+      "user": "Sneha Reddy"
+    },
+    {
+      "id": "activity-004",
+      "title": "Attendance regularised",
+      "description": "Ishaan Verma regularised attendance for 14 July.",
+      "time": "3 hours ago",
+      "type": "attendance",
+      "user": "Ishaan Verma"
+    },
+    {
+      "id": "activity-005",
+      "title": "New announcement published",
+      "description": "FY27 Benefits Enrolment Window is now visible to all employees.",
+      "time": "1 day ago",
+      "type": "announcement",
+      "user": "Priya Menon"
+    }
+  ],
+  "birthdays": [],
+  "notifications": [
+    {
+      "id": "notification-001",
+      "title": "Leave approval pending",
+      "message": "Sneha Reddy’s casual leave request awaits your approval.",
+      "time": "18 minutes ago",
+      "read": false,
+      "type": "leave"
+    },
+    {
+      "id": "notification-002",
+      "title": "Late check-in",
+      "message": "Priya Menon checked in after the grace period today.",
+      "time": "1 hour ago",
+      "read": false,
+      "type": "attendance"
+    },
+    {
+      "id": "notification-003",
+      "title": "WFH intimation — Project EMS",
+      "message": "Karthik Iyer intimate WFH for tomorrow via Project EMS.",
+      "time": "2 hours ago",
+      "read": false,
+      "type": "leave"
+    },
+    {
+      "id": "notification-004",
+      "title": "Holiday added — Hyderabad",
+      "message": "Branch admin published Hyderabad Branch Day (1 Aug) for your branch.",
+      "time": "Yesterday",
+      "read": false,
+      "type": "info"
+    },
+    {
+      "id": "notification-005",
+      "title": "Benefits enrolment is open",
+      "message": "Review and submit your FY27 benefit choices before 31 July.",
+      "time": "3 days ago",
+      "read": true,
+      "type": "info"
+    },
+    {
+      "id": "notification-006",
+      "title": "Profile verification complete",
+      "message": "Your PAN and Aadhaar documents have been verified.",
+      "time": "5 days ago",
+      "read": true,
+      "type": "success"
+    }
+  ],
+  "quickStats": [
+    {
+      "label": "Total Employees",
+      "value": 172,
+      "change": "+8 this quarter",
+      "changeType": "up",
+      "color": "#2563EB"
+    },
+    {
+      "label": "Present Today",
+      "value": "148 / 166",
+      "change": "89.2% attendance",
+      "changeType": "up",
+      "color": "#16A34A"
+    },
+    {
+      "label": "On Leave",
+      "value": 7,
+      "change": "2 pending approvals",
+      "changeType": "neutral",
+      "color": "#F59E0B"
+    },
+    {
+      "label": "Open Positions",
+      "value": 14,
+      "change": "+3 this month",
+      "changeType": "up",
+      "color": "#8B5CF6"
+    }
+  ]
+}

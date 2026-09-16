@@ -1,0 +1,269 @@
+{
+  "page": {
+    "title": "Projects",
+    "searchPlaceholder": "Search projects...",
+    "newButtonLabel": "New Project",
+    "emptyMessage": "No projects match your filters.",
+    "selectProjectPlaceholder": "Select a project"
+  },
+  "clientPage": {
+    "newButtonLabel": "New Client",
+    "emptyMessage": "No clients match your search.",
+    "detailBackLabel": "Back",
+    "addProjectLabel": "Add Project",
+    "projectsEmpty": "No projects for this client yet.",
+    "documentsEmpty": "No documents uploaded yet.",
+    "tabs": [
+      {
+        "id": "details",
+        "label": "Details"
+      },
+      {
+        "id": "projects",
+        "label": "Projects"
+      },
+      {
+        "id": "documents",
+        "label": "Documents"
+      }
+    ]
+  },
+  "clientModal": {
+    "title": "Add New Customer",
+    "createButton": "Add Customer",
+    "cancelButton": "Cancel",
+    "descriptionMax": 200,
+    "descriptionHelper": "characters",
+    "typeOptions": [
+      {
+        "label": "Startup",
+        "value": "startup"
+      },
+      {
+        "label": "SMB",
+        "value": "smb"
+      },
+      {
+        "label": "Enterprise",
+        "value": "enterprise"
+      },
+      {
+        "label": "Government",
+        "value": "government"
+      },
+      {
+        "label": "Other",
+        "value": "other"
+      }
+    ],
+    "customerTypeOptions": [
+      {
+        "label": "Direct",
+        "value": "direct"
+      },
+      {
+        "label": "Partner",
+        "value": "partner"
+      },
+      {
+        "label": "Reseller",
+        "value": "reseller"
+      },
+      {
+        "label": "Internal",
+        "value": "internal"
+      }
+    ],
+    "fields": {
+      "name": {
+        "label": "Company Name",
+        "placeholder": "Enter company name",
+        "required": true
+      },
+      "type": {
+        "label": "Type",
+        "placeholder": "Select type",
+        "required": true
+      },
+      "industry": {
+        "label": "Industry",
+        "placeholder": "Enter industry",
+        "required": true
+      },
+      "website": {
+        "label": "Website",
+        "placeholder": "https://example.com"
+      },
+      "address": {
+        "label": "Address",
+        "placeholder": "Enter address"
+      },
+      "taxId": {
+        "label": "Tax ID",
+        "placeholder": "Enter tax ID"
+      },
+      "code": {
+        "label": "Customer Code",
+        "placeholder": "Enter customer code",
+        "required": true
+      },
+      "customerType": {
+        "label": "Customer Type",
+        "placeholder": "Select customer type",
+        "required": true
+      },
+      "lineOfBusiness": {
+        "label": "Line of Business",
+        "placeholder": "Enter line of business"
+      },
+      "description": {
+        "label": "Description",
+        "placeholder": "Enter description"
+      },
+      "contactPerson": {
+        "label": "Contact Person",
+        "placeholder": "Enter contact person name",
+        "required": true
+      },
+      "designation": {
+        "label": "Designation",
+        "placeholder": "Enter designation"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "Enter email"
+      },
+      "phone": {
+        "label": "Phone Number",
+        "placeholder": "Enter phone number"
+      }
+    }
+  },
+  "filterOptions": [
+    {
+      "label": "All",
+      "value": "all"
+    },
+    {
+      "label": "Billable",
+      "value": "billable"
+    },
+    {
+      "label": "Nonbillable",
+      "value": "nonbillable"
+    },
+    {
+      "label": "Reseller",
+      "value": "reseller"
+    }
+  ],
+  "cardLabels": {
+    "startDate": "Start Date",
+    "activeEmployees": "Active Employees"
+  },
+  "modal": {
+    "title": "Create New Project",
+    "createButton": "Create Project",
+    "cancelButton": "Cancel",
+    "authorizedSectionTitle": "Authorized Source from Customer",
+    "descriptionMax": 100,
+    "descriptionHelper": "Maximum 100 characters allowed",
+    "fields": {
+      "customer": {
+        "label": "Customer",
+        "placeholder": "Select a Customer",
+        "required": true
+      },
+      "name": {
+        "label": "Project Name",
+        "placeholder": "Enter Project Name",
+        "required": true
+      },
+      "code": {
+        "label": "Project Code",
+        "placeholder": "Enter project code",
+        "required": true
+      },
+      "startDate": {
+        "label": "Start Date",
+        "placeholder": "dd-mm-yyyy",
+        "required": true
+      },
+      "endDate": {
+        "label": "End Date",
+        "placeholder": "dd-mm-yyyy",
+        "required": false
+      },
+      "budget": {
+        "label": "Budget",
+        "placeholder": "Enter project budget",
+        "required": false
+      },
+      "reseller": {
+        "label": "Reseller Project",
+        "description": "Is this a reseller project?"
+      },
+      "billable": {
+        "label": "Billable Project",
+        "description": "Is this a billable project?"
+      },
+      "description": {
+        "label": "Description",
+        "placeholder": "Enter project description",
+        "required": false
+      },
+      "emailDl": {
+        "label": "Email DL",
+        "placeholder": "Enter project DL",
+        "required": false
+      },
+      "manager": {
+        "label": "Project Manager",
+        "placeholder": "Select a project manager",
+        "required": false
+      },
+      "authName": {
+        "label": "Name",
+        "placeholder": "Enter personnel name"
+      },
+      "authDesignation": {
+        "label": "Designation",
+        "placeholder": "Enter designation"
+      },
+      "authPhone": {
+        "label": "Phone Number",
+        "placeholder": "Enter phone number"
+      },
+      "authEmail": {
+        "label": "Email",
+        "placeholder": "Enter email"
+      }
+    }
+  },
+  "customers": [
+    {
+      "id": "cust-rdt-internal",
+      "organizationId": "org-platform",
+      "name": "Eficens Internal",
+      "code": "EFC-INT",
+      "industry": "Research",
+      "status": "Active"
+    },
+    {
+      "id": "cust-stz-internal",
+      "organizationId": "org-stelz",
+      "name": "STELZ Internal",
+      "code": "STZ-INT",
+      "industry": "Education",
+      "status": "Active"
+    },
+    {
+      "id": "cust-snv-internal",
+      "organizationId": "org-stocknavii",
+      "name": "Stock Navii Internal",
+      "code": "SNV-INT",
+      "industry": "FinTech",
+      "status": "Active"
+    }
+  ]
+}

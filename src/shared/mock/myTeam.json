@@ -1,0 +1,323 @@
+{
+  "copy": {
+    "pageTitle": "My Team",
+    "pageSubtitle": "Team summary, attendance, leave, and reimbursements",
+    "employeeSubtitle": "View your team summary",
+    "directReports": "Direct Reports",
+    "peers": "Peers",
+    "whoIsOff": "Who is on leave today",
+    "whoIsOffEmpty": "No employee is on leave today.",
+    "notInYet": "Not in yet today",
+    "onTime": "Employees On Time today",
+    "lateArrivals": "Late Arrivals today",
+    "wfhOnDuty": "Work from Home / On Duty today",
+    "remoteClockIns": "Remote Clock-ins today",
+    "viewEmployees": "View Employees",
+    "teamCalendar": "Team calendar",
+    "attendanceTitle": "Team Attendance",
+    "attendanceHint": "Today’s attendance snapshot for your team.",
+    "drawerEmpty": "No employees in this list.",
+    "scheduledIn": "Scheduled",
+    "arrivedAt": "Arrived",
+    "lateBy": "Late by",
+    "onTimeLabel": "On time",
+    "noNote": "No remark",
+    "leaveOverview": "Leave Overview",
+    "leaveApprovals": "Leave Approvals",
+    "leavePendingTitle": "Pending Leave Approvals",
+    "leavePendingEmpty": "Hooray, no pending leave approvals!",
+    "compOffEmpty": "Hooray, no pending Compensatory off approvals!",
+    "unplannedLeave": "Unplanned Leave",
+    "noLeaveTaken": "No Leave Taken",
+    "mostLeaveTaken": "Most Leave Taken",
+    "leaveBalanceTitle": "Leave Balance (Available / Total)",
+    "reimbursement": "Reimbursement",
+    "waitingApproval": "Waiting For Approval",
+    "approvedClaims": "Approved Claims",
+    "pastClaims": "Past Claims",
+    "pastAdvances": "Past Advances",
+    "rejectedClaims": "Rejected Claims",
+    "pendingAdvancesTitle": "Pending Advance Request Approvals",
+    "pendingAdvancesDesc": "The following are your team's advance requests that are waiting for approval.",
+    "pendingAdvancesEmpty": "No pending advance requests are there to show.",
+    "pendingClaimsTitle": "Pending Expense Claim Approvals",
+    "pendingClaimsDesc": "The following are your team's expense claims that are waiting for approval.",
+    "pendingClaimsEmpty": "No pending expense claims/advance settlements are there to show.",
+    "approvedAdvancesTitle": "Pending Advance Payments & Booking Confirmations",
+    "approvedAdvancesDesc": "The following are your team's advance requests that have been approved but are yet to be paid.",
+    "approvedClaimsTitle": "Expense Claims in Process",
+    "approvedClaimsDesc": "The following are your team's expense claims that are approved but yet to be paid.",
+    "pastClaimsTitle": "Past Expense Claims",
+    "pastClaimsDesc": "All expense claims of your team that are paid will be shown here.",
+    "pastClaimsEmpty": "No claims are there to show within the date range selected.",
+    "pastAdvancesTitle": "Past Advance Settlements",
+    "pastAdvancesDesc": "All advance settlements of your team that are paid will be shown here.",
+    "rejectedTitle": "Rejected Claims",
+    "rejectedDesc": "Expense claims and advances that were rejected for your team.",
+    "rejectedEmpty": "No rejected claims are there to show.",
+    "profileChangesTitle": "Profile Changes",
+    "profileChangesEmpty": "No pending profile change requests from your team.",
+    "performanceTitle": "Performance",
+    "performanceEmpty": "No performance reviews pending for your team.",
+    "emptyTeam": "No team members to show."
+  },
+  "attendanceBuckets": {
+    "onTime": [
+      {
+        "employeeId": "emp-023",
+        "scheduledIn": "09:30 AM",
+        "arrivedAt": "09:22 AM",
+        "lateBy": null,
+        "note": "On time",
+        "name": "Sneha Reddy",
+        "designation": "Org Administrator",
+        "department": "Human Resources",
+        "location": "Hyderabad"
+      }
+    ],
+    "late": [
+      {
+        "employeeId": "emp-024",
+        "scheduledIn": "09:30 AM",
+        "arrivedAt": "09:48 AM",
+        "lateBy": "18 mins",
+        "note": "Traffic delay",
+        "name": "Karthik Iyer",
+        "designation": "Research Analyst",
+        "department": "Research",
+        "location": "Hyderabad"
+      }
+    ],
+    "wfh": [
+      {
+        "employeeId": "emp-025",
+        "scheduledIn": "09:30",
+        "arrivedAt": "09:28",
+        "lateBy": null,
+        "note": "Work from home",
+        "name": "Divya Nair",
+        "designation": "Senior Analyst",
+        "department": "Research",
+        "location": "Hyderabad"
+      }
+    ],
+    "remote": [
+      {
+        "employeeId": "emp-024",
+        "scheduledIn": "09:30",
+        "arrivedAt": "09:28",
+        "lateBy": null,
+        "note": "Remote",
+        "name": "Karthik Iyer",
+        "designation": "Research Analyst",
+        "department": "Research",
+        "location": "Hyderabad"
+      }
+    ]
+  },
+  "leaveOverview": {
+    "totals": [
+      {
+        "id": "sick",
+        "label": "Total Sick Leave",
+        "count": 2
+      },
+      {
+        "id": "paid",
+        "label": "Total Paid Leave",
+        "count": 5
+      },
+      {
+        "id": "unpaid",
+        "label": "Total Unpaid Leave",
+        "count": 1
+      },
+      {
+        "id": "floater",
+        "label": "Total Floater Leave",
+        "count": 0
+      },
+      {
+        "id": "special",
+        "label": "Total Special Leave",
+        "count": 0
+      },
+      {
+        "id": "casual",
+        "label": "Total Casual Leave",
+        "count": 3
+      },
+      {
+        "id": "compOff",
+        "label": "Total Comp Offs",
+        "count": 1
+      }
+    ],
+    "unplanned": [
+      {
+        "employeeId": "emp-024",
+        "name": "Karthik Iyer",
+        "designation": "Research Analyst",
+        "leaveType": "Sick Leave",
+        "days": 1,
+        "department": "Research",
+        "location": "Hyderabad"
+      }
+    ],
+    "noLeaveTaken": [
+      {
+        "employeeId": "emp-023",
+        "name": "Sneha Reddy",
+        "designation": "Org Administrator",
+        "department": "Human Resources",
+        "location": "Hyderabad"
+      }
+    ],
+    "mostLeaveTaken": [
+      {
+        "employeeId": "emp-025",
+        "name": "Divya Nair",
+        "designation": "Senior Analyst",
+        "days": 4,
+        "department": "Research",
+        "location": "Hyderabad"
+      }
+    ],
+    "balances": [
+      {
+        "employeeId": "emp-023",
+        "name": "Sneha Reddy",
+        "designation": "Org Administrator",
+        "department": "Human Resources",
+        "location": "Hyderabad",
+        "sick": "6/6",
+        "paid": "10/12",
+        "unpaid": "0/5",
+        "casual": "4/6",
+        "compOff": "1/2"
+      },
+      {
+        "employeeId": "emp-024",
+        "name": "Karthik Iyer",
+        "designation": "Research Analyst",
+        "department": "Research",
+        "location": "Hyderabad",
+        "sick": "4/6",
+        "paid": "8/12",
+        "unpaid": "1/5",
+        "casual": "3/6",
+        "compOff": "0/2"
+      },
+      {
+        "employeeId": "emp-025",
+        "name": "Divya Nair",
+        "designation": "Senior Analyst",
+        "department": "Research",
+        "location": "Hyderabad",
+        "sick": "5/6",
+        "paid": "11/12",
+        "unpaid": "0/5",
+        "casual": "5/6",
+        "compOff": "2/2"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "claim-101",
+      "claimNumber": "RC-101",
+      "title": "Local conveyance — client meetup",
+      "employeeId": "EFI-1001",
+      "employeeName": "Meera Kapoor",
+      "designation": "HR Manager",
+      "department": "HR",
+      "location": "Hyderabad",
+      "expenses": "INR 1,280",
+      "approvedAmount": "INR 0",
+      "status": "waiting",
+      "claimStatus": "Pending",
+      "actionTakenBy": "—",
+      "waitingOn": "Branch Admin"
+    },
+    {
+      "id": "claim-102",
+      "claimNumber": "RC-102",
+      "title": "Team lunch — sprint retro",
+      "employeeId": "EFI-1003",
+      "employeeName": "Sneha Reddy",
+      "designation": "UI Designer",
+      "department": "Design",
+      "location": "Hyderabad",
+      "expenses": "INR 3,650",
+      "approvedAmount": "INR 0",
+      "status": "waiting",
+      "claimStatus": "Pending",
+      "actionTakenBy": "—",
+      "waitingOn": "Branch Admin"
+    },
+    {
+      "id": "claim-103",
+      "claimNumber": "RC-103",
+      "title": "Internet allowance — WFH",
+      "employeeId": "EFI-1005",
+      "employeeName": "Arjun Rao",
+      "designation": "Backend Developer",
+      "department": "Engineering",
+      "location": "Hyderabad",
+      "expenses": "INR 999",
+      "approvedAmount": "INR 0",
+      "status": "waiting",
+      "claimStatus": "Pending",
+      "actionTakenBy": "Branch Admin",
+      "waitingOn": "Org Admin"
+    },
+    {
+      "id": "claim-201",
+      "claimNumber": "RC-201",
+      "title": "Hotel stay — Bangalore visit",
+      "employeeId": "EFI-1002",
+      "employeeName": "Karthik Iyer",
+      "designation": "Engineering Manager",
+      "department": "Engineering",
+      "location": "Hyderabad",
+      "expenses": "INR 8,400",
+      "approvedAmount": "INR 8,400",
+      "status": "approved",
+      "claimStatus": "Approved",
+      "actionTakenBy": "HR",
+      "waitingOn": "Finance"
+    },
+    {
+      "id": "claim-301",
+      "claimNumber": "RC-301",
+      "title": "Stationery reorder",
+      "employeeId": "EFI-1007",
+      "employeeName": "Lakshmi Patel",
+      "designation": "Finance Analyst",
+      "department": "Finance",
+      "location": "Hyderabad",
+      "expenses": "INR 1,150",
+      "approvedAmount": "INR 1,150",
+      "status": "past",
+      "claimStatus": "Paid",
+      "actionTakenBy": "Finance",
+      "waitingOn": "—"
+    },
+    {
+      "id": "claim-401",
+      "claimNumber": "RC-401",
+      "title": "Personal gadget claim",
+      "employeeId": "INFY-2003",
+      "employeeName": "Ishaan Verma",
+      "designation": "Senior Account Executive",
+      "department": "Sales",
+      "location": "Hyderabad",
+      "expenses": "INR 12,000",
+      "approvedAmount": "INR 0",
+      "status": "rejected",
+      "claimStatus": "Rejected",
+      "actionTakenBy": "Manager",
+      "waitingOn": "—"
+    }
+  ]
+}

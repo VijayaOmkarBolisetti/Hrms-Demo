@@ -1,0 +1,531 @@
+{
+  "copy": {
+    "pageTitle": "Annual Salary Structure",
+    "structureTypeLabel": "Structure type",
+    "basicStructureLabel": "Basic Structure",
+    "createButton": "Create Basic Salary Structure",
+    "searchPlaceholder": "Search",
+    "emptyTitle": "No salary structures yet",
+    "columns": {
+      "name": "Salary structure name",
+      "employeesAssigned": "Employees assigned",
+      "created": "Created",
+      "lastModified": "Last modified",
+      "actions": "Actions"
+    },
+    "employeesDrawer": {
+      "title": "Assigned employees",
+      "subtitle": "Employees under {name}",
+      "employeeIdHeader": "Employee ID",
+      "nameHeader": "Name",
+      "empty": "No employees assigned",
+      "close": "Close"
+    },
+    "modal": {
+      "createTitle": "Create Annual salary structure",
+      "editTitle": "Update Annual salary structure",
+      "cancel": "Cancel",
+      "create": "Create",
+      "update": "Update",
+      "infoBanner": "This is an annual wage salary structure and the formula/values of salary components should be defined on an annual basis. For example: 5,00,000 per annum",
+      "nameLabel": "Name of the structure",
+      "namePlaceholder": "Enter Name",
+      "addDescription": "+ Add Description",
+      "descriptionLabel": "Description (optional)",
+      "configureStatutory": "Configure PF, ESI and TDS for this structure",
+      "pfLabel": "Provident Fund (PF)",
+      "esiLabel": "Employee State Insurance (ESI)",
+      "esiEligibilityHint": "Only employees earning ₹{limit} or less per month are ESI eligible.",
+      "esiMonthlyWageLimit": 21000,
+      "tdsLabel": "Tax Deducted at Source (TDS)",
+      "insuranceLabel": "Health Insurance",
+      "tdsSlabOption": "Deduct income tax based on income tax slabs",
+      "tdsSlabHint": "This will consider earnings and declarations of employees to calculate income tax",
+      "tdsFlatOption": "Deduct flat income tax based on the formula below",
+      "flatTaxPercentLabel": "Flat tax %",
+      "earningsHeading": "Earnings - Formula for Value / Fixed Value",
+      "deductionsHeading": "Contributions & Deductions - Base Value for Calculation",
+      "addComponent": "+ Add Component",
+      "formulaLabel": "Formula for Value / Fixed Value",
+      "characteristics": "Characteristics",
+      "previewSalary": "Preview salary",
+      "selectComponent": "Select a component",
+      "fbpLabel": "This structure is eligible for Flexible benefit plan (FBP)",
+      "presetLabel": "Basic structure template",
+      "presetHint": "Choose a basic structure template. PF, insurance and deductions will be applied automatically."
+    },
+    "preview": {
+      "title": "Salary preview",
+      "subtitle": "Payslip-style preview for {name}",
+      "unnamedStructure": "Structure",
+      "currencyPrefix": "₹",
+      "annualCtcLabel": "Annual CTC",
+      "defaultAnnualCtc": 500000,
+      "monthlyTab": "Monthly",
+      "annualTab": "Annually",
+      "payslipTitleMonthly": "Payslip Preview — Monthly",
+      "payslipTitleAnnual": "Payslip Preview — Annually",
+      "structureLabel": "Salary structure",
+      "sampleEmployeeNote": "Sample employee details for preview",
+      "nameLabel": "Name",
+      "employeeNumberLabel": "Employee Number",
+      "dateJoinedLabel": "Date Joined",
+      "designationLabel": "Designation",
+      "bankAccountLabel": "Bank Account",
+      "uanLabel": "UAN",
+      "panLabel": "PAN Number",
+      "payableDaysLabel": "Actual Payable Days",
+      "workingDaysLabel": "Total Working Days",
+      "lopDaysLabel": "Loss Of Pay Days",
+      "daysPayableLabel": "Days Payable",
+      "defaultPayableDays": 30,
+      "defaultWorkingDays": 30,
+      "defaultLopDays": 0,
+      "earningsTitle": "Earnings",
+      "contributionsTitle": "Contributions",
+      "taxesDeductionsTitle": "Taxes & Deductions",
+      "totalEarningsLabel": "Total Earnings (A)",
+      "totalContributionsLabel": "Total Contributions (B)",
+      "totalTaxesDeductionsLabel": "Total Taxes & Deductions (C)",
+      "netSalaryLabel": "Net Salary Payable (A − B − C)",
+      "netSalaryInWordsLabel": "Net Salary in Words:",
+      "emptyLine": "—",
+      "tdsLabel": "Income Tax",
+      "tdsSlabNote": "Illustrative TDS estimate based on tax slabs",
+      "tdsFlatNote": "Flat TDS at {percent}%",
+      "footerNote": "* All amounts are in {currency}. This is a system-generated salary preview and does not require a signature.",
+      "hint": "Switch Monthly / Annually to view period amounts. Values follow structure formulas for the sample CTC.",
+      "close": "Close",
+      "invalidCtc": "Enter a valid annual CTC greater than 0",
+      "esiEmployeeRate": 0.0075,
+      "esiMonthlyWageLimit": 21000,
+      "esiEligibleNote": "ESI applied — monthly gross ₹{monthly} is within the ₹{limit} eligibility limit.",
+      "esiNotEligibleNote": "ESI not applied — monthly gross ₹{monthly} exceeds ₹{limit}. Only employees earning ₹{limit} or less per month are ESI eligible.",
+      "professionalTaxAnnual": 2400,
+      "slabTdsRate": 0.05,
+      "contributionComponentIds": [
+        "pf-employee",
+        "esi-employee"
+      ]
+    },
+    "characteristicLabels": {
+      "taxable": "Taxable",
+      "includedInCtc": "Included in CTC",
+      "recurring": "Recurring with every pay cycle",
+      "arrears": "Included in arrear calculation"
+    },
+    "actions": {
+      "edit": "Edit",
+      "duplicate": "Duplicate",
+      "delete": "Delete"
+    }
+  },
+  "presets": [
+    {
+      "id": "general-pf-insurance",
+      "name": "General Employees (PF + Insurance)",
+      "description": "Standard employees with PF and health insurance enabled.",
+      "pfEnabled": true,
+      "esiEnabled": true,
+      "tdsEnabled": true,
+      "tdsMode": "slab",
+      "flatTaxPercent": 0,
+      "insuranceEnabled": true,
+      "consultantFlatDeduction": false,
+      "stipendOnly": false
+    },
+    {
+      "id": "general-no-pf-insurance",
+      "name": "General Employees without PF with Insurance",
+      "description": "Employees without PF contribution but with health insurance.",
+      "pfEnabled": false,
+      "esiEnabled": true,
+      "tdsEnabled": true,
+      "tdsMode": "slab",
+      "flatTaxPercent": 0,
+      "insuranceEnabled": true,
+      "consultantFlatDeduction": false,
+      "stipendOnly": false
+    },
+    {
+      "id": "general-pf-no-insurance",
+      "name": "General Employees with PF without Insurance",
+      "description": "Employees with PF enabled and no health insurance deduction.",
+      "pfEnabled": true,
+      "esiEnabled": false,
+      "tdsEnabled": true,
+      "tdsMode": "slab",
+      "flatTaxPercent": 0,
+      "insuranceEnabled": false,
+      "consultantFlatDeduction": false,
+      "stipendOnly": false
+    },
+    {
+      "id": "consultants",
+      "name": "Consultants",
+      "description": "Consultants with 10% salary deduction. No PF and no insurance.",
+      "pfEnabled": false,
+      "esiEnabled": false,
+      "tdsEnabled": true,
+      "tdsMode": "flat",
+      "flatTaxPercent": 10,
+      "insuranceEnabled": false,
+      "consultantFlatDeduction": true,
+      "stipendOnly": false
+    },
+    {
+      "id": "interns",
+      "name": "Interns",
+      "description": "Interns receive stipend / total pay without cuttings.",
+      "pfEnabled": false,
+      "esiEnabled": false,
+      "tdsEnabled": false,
+      "tdsMode": "slab",
+      "flatTaxPercent": 0,
+      "insuranceEnabled": false,
+      "consultantFlatDeduction": false,
+      "stipendOnly": true
+    }
+  ],
+  "componentCatalog": [
+    {
+      "id": "basic",
+      "name": "Basic",
+      "section": "earnings",
+      "defaultFormula": "[CTC]*0.4",
+      "locked": true,
+      "characteristics": [
+        "taxable",
+        "includedInCtc",
+        "recurring",
+        "arrears"
+      ]
+    },
+    {
+      "id": "hra",
+      "name": "HRA",
+      "section": "earnings",
+      "defaultFormula": "[BASIC]*0.5",
+      "locked": true,
+      "characteristics": [
+        "taxable",
+        "includedInCtc",
+        "recurring",
+        "arrears"
+      ]
+    },
+    {
+      "id": "medical",
+      "name": "Medical Allowance",
+      "section": "earnings",
+      "defaultFormula": "15000",
+      "locked": false,
+      "characteristics": [
+        "taxable",
+        "includedInCtc",
+        "recurring",
+        "arrears"
+      ]
+    },
+    {
+      "id": "special",
+      "name": "Special Allowance",
+      "section": "earnings",
+      "defaultFormula": "0",
+      "locked": true,
+      "characteristics": [
+        "taxable",
+        "includedInCtc",
+        "recurring",
+        "arrears"
+      ]
+    },
+    {
+      "id": "pf-employee",
+      "name": "PF Employee",
+      "section": "deductions",
+      "defaultFormula": "[BASIC]*0.12",
+      "locked": true,
+      "characteristics": [
+        "includedInCtc",
+        "recurring"
+      ]
+    },
+    {
+      "id": "esi-employee",
+      "name": "ESI Employee",
+      "section": "deductions",
+      "defaultFormula": "[CTC]",
+      "locked": true,
+      "characteristics": [
+        "includedInCtc",
+        "recurring"
+      ]
+    },
+    {
+      "id": "professional-tax",
+      "name": "Professional Tax",
+      "section": "deductions",
+      "defaultFormula": "[CTC]",
+      "locked": false,
+      "characteristics": [
+        "recurring"
+      ]
+    },
+    {
+      "id": "health-insurance",
+      "name": "Health Insurance",
+      "section": "deductions",
+      "defaultFormula": "17400",
+      "locked": false,
+      "characteristics": [
+        "includedInCtc",
+        "recurring"
+      ]
+    },
+    {
+      "id": "consultant-deduction",
+      "name": "Consultant Deduction (10%)",
+      "section": "deductions",
+      "defaultFormula": "[GROSS]*0.10",
+      "locked": true,
+      "characteristics": [
+        "taxable",
+        "recurring"
+      ]
+    },
+    {
+      "id": "stipend",
+      "name": "Stipend",
+      "section": "earnings",
+      "defaultFormula": "[CTC]",
+      "locked": true,
+      "characteristics": [
+        "includedInCtc",
+        "recurring"
+      ]
+    }
+  ],
+  "structures": [
+    {
+      "id": "ss-general-pf-insurance",
+      "presetId": "general-pf-insurance",
+      "name": "General Employees (PF + Insurance)",
+      "description": "Standard employees with PF and health insurance enabled.",
+      "pfEnabled": true,
+      "esiEnabled": true,
+      "tdsEnabled": true,
+      "tdsMode": "slab",
+      "flatTaxPercent": 0,
+      "insuranceEnabled": true,
+      "fbpEligible": false,
+      "createdBy": "Balaram Kishore",
+      "createdAt": "2022-12-08T12:52:00",
+      "modifiedBy": "Balaram Kishore",
+      "modifiedAt": "2024-09-25T13:24:00",
+      "assignedEmployeeIds": [
+        "emp-023",
+        "emp-024",
+        "emp-025",
+        "emp-026",
+        "emp-027",
+        "emp-028",
+        "emp-029",
+        "emp-030"
+      ],
+      "components": [
+        {
+          "componentId": "basic",
+          "formula": "[CTC]*0.4"
+        },
+        {
+          "componentId": "hra",
+          "formula": "[BASIC]*0.5"
+        },
+        {
+          "componentId": "medical",
+          "formula": "15000"
+        },
+        {
+          "componentId": "special",
+          "formula": "0"
+        },
+        {
+          "componentId": "pf-employee",
+          "formula": "[BASIC]*0.12"
+        },
+        {
+          "componentId": "esi-employee",
+          "formula": "[CTC]"
+        },
+        {
+          "componentId": "professional-tax",
+          "formula": "[CTC]"
+        },
+        {
+          "componentId": "health-insurance",
+          "formula": "17400"
+        }
+      ]
+    },
+    {
+      "id": "ss-general-no-pf-insurance",
+      "presetId": "general-no-pf-insurance",
+      "name": "General Employees without PF with Insurance",
+      "description": "Employees without PF contribution but with health insurance.",
+      "pfEnabled": false,
+      "esiEnabled": true,
+      "tdsEnabled": true,
+      "tdsMode": "slab",
+      "flatTaxPercent": 0,
+      "insuranceEnabled": true,
+      "fbpEligible": false,
+      "createdBy": "Balaram Kishore",
+      "createdAt": "2022-12-08T12:55:00",
+      "modifiedBy": "Balaram Kishore",
+      "modifiedAt": "2024-09-20T10:10:00",
+      "assignedEmployeeIds": [
+        "emp-031",
+        "emp-024",
+        "emp-025"
+      ],
+      "components": [
+        {
+          "componentId": "basic",
+          "formula": "[CTC]*0.4"
+        },
+        {
+          "componentId": "hra",
+          "formula": "[BASIC]*0.5"
+        },
+        {
+          "componentId": "medical",
+          "formula": "15000"
+        },
+        {
+          "componentId": "special",
+          "formula": "0"
+        },
+        {
+          "componentId": "esi-employee",
+          "formula": "[CTC]"
+        },
+        {
+          "componentId": "professional-tax",
+          "formula": "[CTC]"
+        },
+        {
+          "componentId": "health-insurance",
+          "formula": "17400"
+        }
+      ]
+    },
+    {
+      "id": "ss-general-pf-no-insurance",
+      "presetId": "general-pf-no-insurance",
+      "name": "General Employees with PF without Insurance",
+      "description": "Employees with PF enabled and no health insurance deduction.",
+      "pfEnabled": true,
+      "esiEnabled": false,
+      "tdsEnabled": true,
+      "tdsMode": "slab",
+      "flatTaxPercent": 0,
+      "insuranceEnabled": false,
+      "fbpEligible": false,
+      "createdBy": "Balaram Kishore",
+      "createdAt": "2023-01-15T11:20:00",
+      "modifiedBy": "Balaram Kishore",
+      "modifiedAt": "2024-08-12T16:40:00",
+      "assignedEmployeeIds": [],
+      "components": [
+        {
+          "componentId": "basic",
+          "formula": "[CTC]*0.4"
+        },
+        {
+          "componentId": "hra",
+          "formula": "[BASIC]*0.5"
+        },
+        {
+          "componentId": "medical",
+          "formula": "15000"
+        },
+        {
+          "componentId": "special",
+          "formula": "0"
+        },
+        {
+          "componentId": "pf-employee",
+          "formula": "[BASIC]*0.12"
+        },
+        {
+          "componentId": "professional-tax",
+          "formula": "[CTC]"
+        }
+      ]
+    },
+    {
+      "id": "ss-consultants",
+      "presetId": "consultants",
+      "name": "Consultants",
+      "description": "Consultants with 10% salary deduction. No PF and no insurance.",
+      "pfEnabled": false,
+      "esiEnabled": false,
+      "tdsEnabled": true,
+      "tdsMode": "flat",
+      "flatTaxPercent": 10,
+      "insuranceEnabled": false,
+      "fbpEligible": false,
+      "createdBy": "Balaram Kishore",
+      "createdAt": "2023-03-02T09:30:00",
+      "modifiedBy": "Balaram Kishore",
+      "modifiedAt": "2024-07-01T14:05:00",
+      "assignedEmployeeIds": [
+        "emp-025",
+        "emp-029"
+      ],
+      "components": [
+        {
+          "componentId": "basic",
+          "formula": "[CTC]*0.6"
+        },
+        {
+          "componentId": "special",
+          "formula": "0"
+        },
+        {
+          "componentId": "consultant-deduction",
+          "formula": "[GROSS]*0.10"
+        }
+      ]
+    },
+    {
+      "id": "ss-interns",
+      "presetId": "interns",
+      "name": "Interns",
+      "description": "Interns receive stipend / total pay without cuttings.",
+      "pfEnabled": false,
+      "esiEnabled": false,
+      "tdsEnabled": false,
+      "tdsMode": "slab",
+      "flatTaxPercent": 0,
+      "insuranceEnabled": false,
+      "fbpEligible": false,
+      "createdBy": "Balaram Kishore",
+      "createdAt": "2023-06-10T10:00:00",
+      "modifiedBy": "Balaram Kishore",
+      "modifiedAt": "2024-06-18T11:15:00",
+      "assignedEmployeeIds": [
+        "emp-030",
+        "emp-024",
+        "emp-025"
+      ],
+      "components": [
+        {
+          "componentId": "stipend",
+          "formula": "[CTC]"
+        }
+      ]
+    }
+  ]
+}

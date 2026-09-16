@@ -1,0 +1,364 @@
+{
+    "common":  {
+                   "enabled":  "Enabled",
+                   "disabled":  "Disabled",
+                   "yes":  "Yes",
+                   "cancel":  "Cancel",
+                   "update":  "Update",
+                   "close":  "Close",
+                   "gotIt":  "Got it",
+                   "edit":  "Edit",
+                   "override":  "Override",
+                   "overrideOn":  "Override on",
+                   "overrideBadge":  "Override",
+                   "defaultBadge":  "Default",
+                   "configured":  "Configured",
+                   "notConfigured":  "Not Configured",
+                   "saveConfiguration":  "Save configuration",
+                   "backToPayGroups":  "Back to Pay groups",
+                   "legalEntity":  "Legal Entity",
+                   "payrollProvider":  "Payroll Provider",
+                   "payFrequency":  "Pay Frequency",
+                   "currency":  "Currency"
+               },
+    "list":  {
+                 "title":  "Pay groups",
+                 "subtitle":  "Create pay groups for various countries, legal entities, or pay periods",
+                 "addButton":  "Add pay group",
+                 "emptyTitle":  "No pay groups yet",
+                 "upgradeTitle":  "Upgrade for more Pay groups",
+                 "upgradeSubtitle":  "Additional pay groups help you manage payroll better for different legal entities or pay periods.",
+                 "upgradeButton":  "Upgrade now",
+                 "configureTitle":  "Configure",
+                 "columns":  {
+                                 "name":  "Name",
+                                 "country":  "Country",
+                                 "employees":  "Employees",
+                                 "payCycle":  "Pay cycle",
+                                 "lastPayrollRun":  "Last payroll run",
+                                 "actions":  "Actions"
+                             }
+             },
+    "addModal":  {
+                     "title":  "Add pay group",
+                     "description":  "Select employees branch-wise or individually. Each employee can belong to only one pay group.",
+                     "nameLabel":  "Pay group name",
+                     "legalEntityLabel":  "Legal entity",
+                     "countryLabel":  "Country",
+                     "payCycleLabel":  "Pay cycle",
+                     "branchFilterLabel":  "Filter by branch",
+                     "allBranchesLabel":  "All branches",
+                     "selectAllAvailable":  "Select all available",
+                     "createButton":  "Create pay group",
+                     "noEmployees":  "No employees found.",
+                     "alreadyInGroup":  "Already in {groupName}",
+                     "selectedCount":  "{count} employee{plural} selected",
+                     "countryOptions":  [
+                                            {
+                                                "label":  "IN",
+                                                "value":  "IN"
+                                            },
+                                            {
+                                                "label":  "US",
+                                                "value":  "US"
+                                            }
+                                        ],
+                     "payCycleOptions":  [
+                                             {
+                                                 "label":  "Monthly",
+                                                 "value":  "Monthly"
+                                             },
+                                             {
+                                                 "label":  "Weekly",
+                                                 "value":  "Weekly"
+                                             },
+                                             {
+                                                 "label":  "Bi-weekly",
+                                                 "value":  "Bi-weekly"
+                                             }
+                                         ]
+                 },
+    "placeholderTabs":  {
+                            "leaveEncashment":  "Leave encashment settings will be available here.",
+                            "noticePeriodBuyout":  "Notice period buyout settings will be available here.",
+                            "approvalWorkflow":  "Approval workflow settings will be available here.",
+                            "salaryComponents":  "Configure salary components for this pay group from payroll admin.",
+                            "otherSettings":  "Additional pay group settings can be managed here."
+                        },
+    "summary":  {
+                    "payScheduleTitle":  "Pay schedule",
+                    "contributionsTitle":  "Contributions",
+                    "salaryStructuresTitle":  "Salary Structures",
+                    "taxesTitle":  "Taxes \u0026 Deductions",
+                    "filingTitle":  "Filing Details",
+                    "runningSince":  "Running since",
+                    "payScheduleEndDate":  "Pay schedule end date",
+                    "payDaysInMonth":  "Pay days in a month",
+                    "weeklyOffsPaid":  "Weekly offs paid",
+                    "holidaysPaid":  "Holidays paid",
+                    "annualRemuneration":  "Annual remuneration",
+                    "monthlyRemuneration":  "Monthly remuneration",
+                    "dailyRemuneration":  "Daily remuneration",
+                    "hourlyRemuneration":  "Hourly remuneration",
+                    "pieceRemuneration":  "Piece remuneration",
+                    "pfLabel":  "Provident Fund (PF)",
+                    "esiLabel":  "Employee State Insurance (ESI)",
+                    "rangeBasedStructure":  "Range Based Structure",
+                    "customStructure":  "Custom Structure",
+                    "itDeclarations":  "IT Declarations",
+                    "taxRegimeChanges":  "Tax Regime changes",
+                    "professionalTax":  "Professional Tax",
+                    "taxesDeductionsTitle":  "Taxes \u0026 Deductions",
+                    "incomeTaxTab":  "Income Tax",
+                    "professionalTaxTab":  "Professional Tax",
+                    "itDeclarationsTitle":  "IT Declarations due date",
+                    "monthlyDeclarationWindow":  "Monthly Declaration Window",
+                    "fyyCutOffDate":  "Financial Year (FY) Cut-off Date",
+                    "itDueWindowValue":  "1st to 22nd of every month",
+                    "itFyCutoffValue":  "22nd January",
+                    "forEmployeesJoiningAfter":  "For employees joining after the FY Cut-off date",
+                    "itJoiningRule":  "30 days from Date of Joining, or by 22nd February (whichever is earlier)",
+                    "itRequiresApprovalBefore":  "Requires approval for any IT Declaration submitted before Jan 22",
+                    "itRequiresApprovalAfter":  "Requires approval for any IT Declaration submitted after Jan 22",
+                    "itReminderEmails":  "Reminder emails are enabled",
+                    "itProofSubmissionTitle":  "IT Declaration proof submission",
+                    "itProofSubmissionRule":  "Proof submission is required while adding investment declarations",
+                    "taxRegimeTitle":  "Tax Regime",
+                    "employeesAllowedChangeRegime":  "Employees Allowed to Change Regime",
+                    "taxRegimeCutoffDate":  "Cut-Off Date",
+                    "taxRegimeAllowedValue":  "Yes",
+                    "taxRegimeCutoffValue":  "22nd January",
+                    "taxRegimeDueRule":  "30 days from Date of Joining, or by 22nd February (whichever is earlier)",
+                    "ptEnabledTitle":  "Professional Tax (PT) is Enabled",
+                    "ptMaxLimit":  "The maximum limit of Professional Tax (PT) is INR 2,500 exempted under Section 16(iii)",
+                    "ptFilingNote":  "To configure/update the PT registration details, mapping of states and view statutory slabs please navigate to Filing details section.",
+                    "itContextMenu":  [
+                                          "Update IT Declaration Due Date",
+                                          "Update Tax Regime",
+                                          "Update Visibility of Investment Deductions"
+                                      ],
+                    "filingDetailsSuffix":  "details have been added",
+                    "filingLabels":  {
+                                         "it":  "IT",
+                                         "pf":  "PF",
+                                         "esi":  "ESI",
+                                         "pt":  "Professional Tax"
+                                     }
+                },
+    "paySchedule":  {
+                        "updateButton":  "Update pay schedule",
+                        "drawerTitle":  "Update Pay Schedule settings",
+                        "settingsSectionTitle":  "Pay schedule settings",
+                        "changeEndDate":  "Change end date",
+                        "payrollRunTill":  "Payroll has already been run till {period}",
+                        "runningPayrollSince":  "Running payroll since",
+                        "payScheduleEndDate":  "Pay schedule end date",
+                        "payableDaysTitle":  "Payable days calculation",
+                        "lopWarning":  "If Pay Days in a month is less than Actual Days, or Weekly Offs / Holidays are not paid, it will have significant impact when deduction of salary happens due to LOP.",
+                        "explainHow":  "Explain How?",
+                        "payDaysLabel":  "Pay Days in a month",
+                        "weeklyOffsLabel":  "Weekly offs are paid",
+                        "weeklyOffsHint":  "Employees will be paid for all the days in a month including the weekends",
+                        "holidaysLabel":  "Holidays are paid",
+                        "holidaysHint":  "Employees will be paid for all the days in a month including the holidays",
+                        "remunerationTitle":  "Remuneration types",
+                        "remunerationHint":  "Select the remuneration types that are applicable in your organization",
+                        "detailLabels":  {
+                                             "runningSince":  "Running Payroll on HRMS since",
+                                             "endDate":  "Pay Schedule End Date",
+                                             "payDays":  "Pay Days in a Month",
+                                             "weeklyOffs":  "Weekly Offs are Paid",
+                                             "holidays":  "Holidays are Paid",
+                                             "annual":  "Annual Remuneration",
+                                             "monthly":  "Monthly Remuneration",
+                                             "daily":  "Daily Remuneration",
+                                             "hourly":  "Hourly Remuneration",
+                                             "lopDeduction":  "LOP Deduction",
+                                             "piece":  "Piece Remuneration"
+                                         },
+                        "payDaysOptions":  [
+                                               {
+                                                   "label":  "Actual days in the month",
+                                                   "value":  "Actual days in the month"
+                                               },
+                                               {
+                                                   "label":  "30 days",
+                                                   "value":  "30 days"
+                                               },
+                                               {
+                                                   "label":  "26 days",
+                                                   "value":  "26 days"
+                                               }
+                                           ],
+                        "remunerationTypes":  [
+                                                  {
+                                                      "id":  "annual",
+                                                      "label":  "Annual",
+                                                      "description":  "Select this if your employees salary is defined on an annual basis. eg: 6,00,000 per annum",
+                                                      "isDefault":  true
+                                                  },
+                                                  {
+                                                      "id":  "monthly",
+                                                      "label":  "Monthly",
+                                                      "description":  "Select this if your employees salary is defined on a monthly basis. eg: 50,000 per month",
+                                                      "isDefault":  false
+                                                  },
+                                                  {
+                                                      "id":  "daily",
+                                                      "label":  "Daily",
+                                                      "description":  "Select this if your employees salary is defined on a daily basis.",
+                                                      "isDefault":  false
+                                                  },
+                                                  {
+                                                      "id":  "hourly",
+                                                      "label":  "Hourly",
+                                                      "description":  "Select this if your employees salary is defined on an hourly basis.",
+                                                      "isDefault":  false
+                                                  }
+                                              ],
+                        "lopExplainTitle":  "Understand with an Example:",
+                        "lopExplainBody":  "If the pay days in a month is set to 30 instead of actual days, and an employee takes 2 days LOP in a 31-day month, salary deduction will be calculated on 30 days. This can change the per-day rate and impact net pay.",
+                        "lopExplainLines":  [
+                                                "Total days in month: 31",
+                                                "Pay days considered: 30",
+                                                "LOP days: 2"
+                                            ],
+                        "lopExplainFormula":  "Deduction = (Monthly salary / 30) × 2",
+                        "changeEndDateTitle":  "Change pay \u0026 attendance end date",
+                        "changeEndDateWarning":  "Payroll has already been run till {period}. Changing the end date is a critical operation and may affect upcoming payroll cycles.",
+                        "lastFinalizedLabel":  "Last finalized pay period",
+                        "newCycleEndDateLabel":  "New desired payroll cycle end date for Jul-2026",
+                        "attendanceCutoffCheckbox":  "Employees\u0027 attendance cut-off date is not same as pay period end date.",
+                        "learnMore":  "Learn more",
+                        "cycleTableHeaders":  [
+                                                  "Unit",
+                                                  "Jul",
+                                                  "Aug",
+                                                  "Sep"
+                                              ],
+                        "cycleTableRows":  [
+                                               {
+                                                   "unit":  "Pay Period",
+                                                   "jul":  "01 Jul - 31 Jul",
+                                                   "aug":  "01 Aug - 31 Aug",
+                                                   "sep":  "01 Sep - 30 Sep"
+                                               },
+                                               {
+                                                   "unit":  "Pay Days",
+                                                   "jul":  "31/31",
+                                                   "aug":  "31/31",
+                                                   "sep":  "30/30"
+                                               }
+                                           ],
+                        "newCycleEndDateOptions":  [
+                                                       {
+                                                           "label":  "Jul Last Day",
+                                                           "value":  "Jul Last Day"
+                                                       },
+                                                       {
+                                                           "label":  "Jul 25th",
+                                                           "value":  "Jul 25th"
+                                                       },
+                                                       {
+                                                           "label":  "Jul 20th",
+                                                           "value":  "Jul 20th"
+                                                       }
+                                                   ],
+                        "attendanceCutoffTitle":  "Attendance Cut-off Date",
+                        "attendanceCutoffBody":  "Attendance cut-off date is the last date until which attendance is considered for the current payroll cycle. Any attendance regularization or LOP after this date is processed in the next payroll.",
+                        "attendanceCutoffExampleTitle":  "Example",
+                        "attendanceCutoffExampleBody":  "Pay period: 1 Dec – 31 Dec. If cut-off is 25 Dec, LOP on 27 Dec will be recovered in January payroll.",
+                        "attendanceCutoffTimelineTitle":  "Timeline",
+                        "attendanceCutoffTimeline":  [
+                                                         "Nov 26–30 → Previous month carry-over",
+                                                         "Dec 1–25 → Current pay period (included)",
+                                                         "Dec 26–31 → Processed in next payroll"
+                                                     ]
+                    },
+    "contributions":  {
+                          "pfTitle":  "Provident Fund (PF)",
+                          "esiTitle":  "Employee State Insurance (ESI)",
+                          "pfEditTitle":  "Edit Provident Fund (PF)",
+                          "esiEditTitle":  "Edit Employee State Insurance (ESI)",
+                          "enablePf":  "Enable PF",
+                          "enablePfHint":  "Apply provident fund contribution for this pay group",
+                          "enableEsi":  "Enable ESI",
+                          "enableEsiHint":  "Apply employee state insurance contribution for this pay group",
+                          "esiEligibilityTitle":  "ESI eligibility",
+                          "esiEligibilityHint":  "Only employees with monthly wages of ₹{limit} or less are eligible for ESI.",
+                          "esiMonthlyWageLimit":  21000,
+                          "calculationMethod":  "Calculation method",
+                          "statutoryFormula":  "Statutory formula",
+                          "fixedAmount":  "Fixed amount",
+                          "fixedAmountHint":  "Use a fixed PF contribution amount (default INR 1,800)",
+                          "pfAmountLabel":  "PF amount (INR)",
+                          "fixedAmountSummary":  "Fixed PF amount:",
+                          "modeFormulaLabel":  "Statutory formula",
+                          "modeFixedLabel":  "Fixed INR {amount}",
+                          "statusSeparator":  " · ",
+                          "esiFormulaTitle":  "ESI formula",
+                          "employeePercentLabel":  "Employee %",
+                          "employerPercentLabel":  "Employer %",
+                          "overrideTitle":  "Override",
+                          "pfOverrideHint":  "Mark PF as overridden when employee-level or special rules apply instead of the selected method.",
+                          "overrideActiveMessage":  "Override active — {type} rules for this pay group are treated as manually overridden.",
+                          "pfFormulaLines":  [
+                                                 "Employee PF = (Basic + DA) × 12%",
+                                                 "Employer EPF = (Basic + DA) × 3.67%",
+                                                 "Employer EPS = min((Basic + DA), 15,000) × 8.33%",
+                                                 "Total Employer Contribution = Employer EPF + Employer EPS"
+                                             ],
+                          "esiEmployeeFormula":  "Employee contribution: {percent}% of gross wages",
+                          "esiEmployerFormula":  "Employer contribution: {percent}% of gross wages",
+                          "defaultFixedAmount":  1800,
+                          "defaultEmployeePercent":  0.75,
+                          "defaultEmployerPercent":  3.25
+                      },
+    "defaults":  {
+                     "paySchedule":  {
+                                         "runningPayrollSince":  "Dec-2022",
+                                         "payScheduleEndDate":  "Last Day of the Month",
+                                         "payDaysInMonth":  "Actual days in the month",
+                                         "weeklyOffsPaid":  true,
+                                         "holidaysPaid":  true,
+                                         "annualRemuneration":  true,
+                                         "monthlyRemuneration":  false,
+                                         "dailyRemuneration":  false,
+                                         "hourlyRemuneration":  false,
+                                         "lopDeduction":  "Based on Days in a Month",
+                                         "pieceRemuneration":  false,
+                                         "lastPayrollRunTill":  "Jun-2026",
+                                         "attendanceCutoffDifferent":  false,
+                                         "newCycleEndDate":  "Jul Last Day"
+                                     },
+                     "contributions":  {
+                                           "pfEnabled":  true,
+                                           "pfCalculationMode":  "formula",
+                                           "esiEnabled":  false
+                                       },
+                     "salaryStructures":  {
+                                              "rangeBased":  false,
+                                              "custom":  true
+                                          },
+                     "taxesDeductions":  {
+                                             "itDeclarations":  true,
+                                             "taxRegimeChanges":  true,
+                                             "professionalTax":  true
+                                         },
+                     "filingDetails":  {
+                                           "it":  true,
+                                           "pf":  true,
+                                           "esi":  false,
+                                           "pt":  true
+                                       },
+                     "group":  {
+                                   "defaultName":  "Default pay group",
+                                   "payCycle":  "Monthly",
+                                   "payrollProvider":  "HRMS Payroll",
+                                   "currency":  "India Rupee",
+                                   "defaultCountry":  "IN",
+                                   "lastRunPrefix":  "a day ago / ",
+                                   "notRunPrefix":  "Not run / "
+                               }
+                 }
+}
