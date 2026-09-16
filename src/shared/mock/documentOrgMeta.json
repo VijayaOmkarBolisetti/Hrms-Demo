@@ -1,18 +1,6 @@
 {
-    "org-platform":  {
-                        "legalName":  "Eficens Technologies Private Limited",
-                        "footerAddress":  "Eficens Tower, Gachibowli, Hyderabad - 500032, Telangana, India"
-                    },
-    "org-stelz":  {
-                      "legalName":  "STELZ Elevate Private Limited",
-                      "footerAddress":  "STELZ Hub, Outer Ring Road, Bengaluru - 560103, Karnataka, India"
-                  },
-    "org-stocknavii":  {
-                           "legalName":  "Stock Navii Financial Technologies Private Limited",
-                           "footerAddress":  "Stock Navii Tower, BKC, Mumbai - 400051, Maharashtra, India"
-                       },
-    "org-platform":  {
-                         "legalName":  "Eficens Technologies Private Limited",
-                         "footerAddress":  "Eficens Tower, HITEC City, Hyderabad - 500081, Telangana, India"
-                     }
+    "org-platform": {
+        "legalName": "Eficens Technologies Private Limited",
+        "footerAddress": "Eficens Tower, HITEC City, Hyderabad - 500081, Telangana, India"
+    }
 }

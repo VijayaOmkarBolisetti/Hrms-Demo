@@ -1,82 +1,50 @@
 [
     {
-        "id":  "shift-eficens-hyd-general",
-        "organizationId":  "org-platform",
-        "branchId":  "branch-eficens-hyd",
-        "name":  "Eficens Hyderabad · General",
-        "startTime":  "09:30",
-        "endTime":  "18:30",
-        "gracePeriod":  "00:15",
-        "workDays":  [
-                         "Monday",
-                         "Tuesday",
-                         "Wednesday",
-                         "Thursday",
-                         "Friday"
-                     ]
+        "id": "shift-eficens-hyd-general",
+        "organizationId": "org-platform",
+        "branchId": "branch-eficens-hyd",
+        "name": "Eficens Hyderabad · General",
+        "startTime": "09:30",
+        "endTime": "18:30",
+        "gracePeriod": "00:15",
+        "workDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+        ]
     },
     {
-        "id":  "shift-eficens-gwd-general",
-        "organizationId":  "org-platform",
-        "branchId":  "branch-eficens-gwd",
-        "name":  "Eficens Gudiwada · General",
-        "startTime":  "09:30",
-        "endTime":  "18:30",
-        "gracePeriod":  "00:15",
-        "workDays":  [
-                         "Monday",
-                         "Tuesday",
-                         "Wednesday",
-                         "Thursday",
-                         "Friday"
-                     ]
+        "id": "shift-eficens-gwd-general",
+        "organizationId": "org-platform",
+        "branchId": "branch-eficens-gwd",
+        "name": "Eficens Gudiwada · General",
+        "startTime": "09:30",
+        "endTime": "18:30",
+        "gracePeriod": "00:15",
+        "workDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+        ]
     },
     {
-        "id":  "shift-eficens-usa-general",
-        "organizationId":  "org-platform",
-        "branchId":  "branch-eficens-usa",
-        "name":  "Eficens USA · General",
-        "startTime":  "09:00",
-        "endTime":  "18:00",
-        "gracePeriod":  "00:15",
-        "workDays":  [
-                         "Monday",
-                         "Tuesday",
-                         "Wednesday",
-                         "Thursday",
-                         "Friday"
-                     ]
-    },
-    {
-        "id":  "shift-stelz-blr-general",
-        "organizationId":  "org-stelz",
-        "branchId":  "branch-stelz-blr",
-        "name":  "STELZ Blr · General",
-        "startTime":  "09:30",
-        "endTime":  "18:30",
-        "gracePeriod":  "00:15",
-        "workDays":  [
-                         "Monday",
-                         "Tuesday",
-                         "Wednesday",
-                         "Thursday",
-                         "Friday"
-                     ]
-    },
-    {
-        "id":  "shift-stocknavii-mum-general",
-        "organizationId":  "org-stocknavii",
-        "branchId":  "branch-stocknavii-mum",
-        "name":  "Stock Navii Mum · General",
-        "startTime":  "09:00",
-        "endTime":  "18:00",
-        "gracePeriod":  "00:15",
-        "workDays":  [
-                         "Monday",
-                         "Tuesday",
-                         "Wednesday",
-                         "Thursday",
-                         "Friday"
-                     ]
+        "id": "shift-eficens-usa-general",
+        "organizationId": "org-platform",
+        "branchId": "branch-eficens-usa",
+        "name": "Eficens USA · General",
+        "startTime": "09:00",
+        "endTime": "18:00",
+        "gracePeriod": "00:15",
+        "workDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+        ]
     }
 ]

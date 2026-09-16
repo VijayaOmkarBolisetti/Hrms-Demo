@@ -215,8 +215,7 @@
     "employeeIds": [
       "emp-024",
       "emp-025",
-      "emp-023",
-      "emp-026"
+      "emp-023"
     ],
     "subDepartmentDefault": "Not Available",
     "employmentStatusMap": {

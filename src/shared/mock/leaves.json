@@ -217,34 +217,6 @@
       "status": "Approved",
       "appliedOn": "2026-06-30",
       "approver": "Sneha Reddy"
-    },
-    {
-      "id": "leave-stelz-001",
-      "employeeId": "emp-026",
-      "employeeName": "Priya Menon",
-      "department": "Human Resources",
-      "leaveType": "Casual Leave",
-      "fromDate": "2026-07-05",
-      "toDate": "2026-07-05",
-      "days": 1,
-      "reason": "Personal work.",
-      "status": "Approved",
-      "appliedOn": "2026-07-02",
-      "approver": "Board of Directors"
-    },
-    {
-      "id": "leave-sn-001",
-      "employeeId": "emp-029",
-      "employeeName": "Meera Kapoor",
-      "department": "Human Resources",
-      "leaveType": "Sick Leave",
-      "fromDate": "2026-07-01",
-      "toDate": "2026-07-01",
-      "days": 1,
-      "reason": "Fever.",
-      "status": "Approved",
-      "appliedOn": "2026-07-01",
-      "approver": "Org Admin"
     }
   ],
   "balances": [

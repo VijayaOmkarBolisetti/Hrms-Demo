@@ -63,9 +63,7 @@
     }
   },
   "signatoryEmployeeIds": [
-    "emp-023",
-    "emp-026",
-    "emp-029"
+    "emp-023"
   ],
   "signatoryProfiles": {},
   "stateOptions": [
@@ -106,14 +104,6 @@
     {
       "label": "Eficens Hyderabad",
       "value": "branch-eficens-hyd"
-    },
-    {
-      "label": "STELZ Bengaluru",
-      "value": "branch-stelz-blr"
-    },
-    {
-      "label": "Stock Navii Mumbai",
-      "value": "branch-stocknavii-mum"
     }
   ],
   "incomeTax": {
@@ -153,14 +143,6 @@
     {
       "label": "Eficens Hyderabad",
       "value": "branch-eficens-hyd"
-    },
-    {
-      "label": "STELZ Bengaluru",
-      "value": "branch-stelz-blr"
-    },
-    {
-      "label": "Stock Navii Mumbai",
-      "value": "branch-stocknavii-mum"
     }
   ]
 }

@@ -1,50 +1,18 @@
 [
     {
-        "id":  "dept-eficens-hr",
-        "organizationId":  "org-platform",
-        "name":  "Human Resources",
-        "head":  "Sneha Reddy",
-        "employees":  1,
-        "description":  "People operations for Eficens."
+        "id": "dept-eficens-hr",
+        "organizationId": "org-platform",
+        "name": "Human Resources",
+        "head": "Sneha Reddy",
+        "employees": 1,
+        "description": "People operations for Eficens."
     },
     {
-        "id":  "dept-eficens-research",
-        "organizationId":  "org-platform",
-        "name":  "Research",
-        "head":  "Karthik Iyer",
-        "employees":  1,
-        "description":  "Core research and analytics delivery."
-    },
-    {
-        "id":  "dept-stelz-hr",
-        "organizationId":  "org-stelz",
-        "name":  "Human Resources",
-        "head":  "Priya Menon",
-        "employees":  1,
-        "description":  "People operations for STELZ."
-    },
-    {
-        "id":  "dept-stelz-ops",
-        "organizationId":  "org-stelz",
-        "name":  "Operations",
-        "head":  "Arjun Rao",
-        "employees":  2,
-        "description":  "Parking ops and site delivery."
-    },
-    {
-        "id":  "dept-snv-hr",
-        "organizationId":  "org-stocknavii",
-        "name":  "Human Resources",
-        "head":  "Meera Kapoor",
-        "employees":  1,
-        "description":  "People operations for Stock Navii."
-    },
-    {
-        "id":  "dept-snv-fin",
-        "organizationId":  "org-stocknavii",
-        "name":  "Product \u0026 Trading",
-        "head":  "Aditya Shah",
-        "employees":  2,
-        "description":  "Fintech product and trading desks."
+        "id": "dept-eficens-research",
+        "organizationId": "org-platform",
+        "name": "Research",
+        "head": "Karthik Iyer",
+        "employees": 1,
+        "description": "Core research and analytics delivery."
     }
 ]

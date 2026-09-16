@@ -326,12 +326,7 @@
       "assignedEmployeeIds": [
         "emp-023",
         "emp-024",
-        "emp-025",
-        "emp-026",
-        "emp-027",
-        "emp-028",
-        "emp-029",
-        "emp-030"
+        "emp-025"
       ],
       "components": [
         {
@@ -385,7 +380,6 @@
       "modifiedBy": "Balaram Kishore",
       "modifiedAt": "2024-09-20T10:10:00",
       "assignedEmployeeIds": [
-        "emp-031",
         "emp-024",
         "emp-025"
       ],
@@ -481,8 +475,7 @@
       "modifiedBy": "Balaram Kishore",
       "modifiedAt": "2024-07-01T14:05:00",
       "assignedEmployeeIds": [
-        "emp-025",
-        "emp-029"
+        "emp-025"
       ],
       "components": [
         {
@@ -516,7 +509,6 @@
       "modifiedBy": "Balaram Kishore",
       "modifiedAt": "2024-06-18T11:15:00",
       "assignedEmployeeIds": [
-        "emp-030",
         "emp-024",
         "emp-025"
       ],

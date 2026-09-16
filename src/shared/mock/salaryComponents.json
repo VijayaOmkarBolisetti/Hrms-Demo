@@ -245,12 +245,6 @@
         "emp-023",
         "emp-024",
         "emp-025",
-        "emp-026",
-        "emp-027",
-        "emp-028",
-        "emp-029",
-        "emp-030",
-        "emp-031",
         "emp-024",
         "emp-025"
       ]
@@ -285,12 +279,6 @@
         "emp-023",
         "emp-024",
         "emp-025",
-        "emp-026",
-        "emp-027",
-        "emp-028",
-        "emp-029",
-        "emp-030",
-        "emp-031",
         "emp-024",
         "emp-025"
       ]
@@ -323,8 +311,7 @@
       "notice": "Medical Allowance is a taxable allowance post F.Y. 2018-19.",
       "systemDefined": false,
       "eligibleEmployeeIds": [
-        "emp-023",
-        "emp-027"
+        "emp-023"
       ]
     },
     {
@@ -357,12 +344,6 @@
         "emp-023",
         "emp-024",
         "emp-025",
-        "emp-026",
-        "emp-027",
-        "emp-028",
-        "emp-029",
-        "emp-030",
-        "emp-031",
         "emp-024",
         "emp-025"
       ]

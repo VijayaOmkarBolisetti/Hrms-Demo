@@ -248,22 +248,6 @@
       "code": "EFC-INT",
       "industry": "Research",
       "status": "Active"
-    },
-    {
-      "id": "cust-stz-internal",
-      "organizationId": "org-stelz",
-      "name": "STELZ Internal",
-      "code": "STZ-INT",
-      "industry": "Education",
-      "status": "Active"
-    },
-    {
-      "id": "cust-snv-internal",
-      "organizationId": "org-stocknavii",
-      "name": "Stock Navii Internal",
-      "code": "SNV-INT",
-      "industry": "FinTech",
-      "status": "Active"
     }
   ]
 }
