@@ -17,6 +17,7 @@ import {
   type PayrollCycle,
 } from '@/shared/data';
 import { cn } from '@/shared/utils/cn';
+import { ProcessPayrollWizard, computePayslips, payrollTotals } from '@/features/finance/ProcessPayrollWizard';
 
 export function RunPayrollPanel() {
   const { session } = useSession();
@@ -29,10 +30,30 @@ export function RunPayrollPanel() {
     () => getEmployeesByOrganization(session.organization.id),
     [session.organization.id],
   );
-  const summary = useMemo(
+  const baseSummary = useMemo(
     () => getPayrollRunSummary(orgPeople.length, cycle),
     [orgPeople.length, cycle],
   );
+  const [wizardOpen, setWizardOpen] = useState(false);
+  const [startStage, setStartStage] = useState<number | undefined>();
+  const [processedIds, setProcessedIds] = useState<string[]>([]);
+  const [lockedIds, setLockedIds] = useState<string[]>([]);
+  const processed = processedIds.includes(cycle.id);
+  const locked = lockedIds.includes(cycle.id);
+  const summary = useMemo(() => {
+    if (!processed) return baseSummary;
+    const t = payrollTotals(computePayslips(orgPeople, cycle.calendarDays));
+    return {
+      ...baseSummary,
+      stepsCompleted: baseSummary.steps.length,
+      processedLabel: `${orgPeople.length}/${orgPeople.length} Employees`,
+      totalPayrollCost: t.cost,
+      totalDeductions: t.deductions,
+      totalContributions: t.contributions,
+      employeeDeposit: t.net,
+      steps: baseSummary.steps.map((st) => ({ ...st, done: true })),
+    };
+  }, [processed, baseSummary, orgPeople, cycle.calendarDays]);
 
   return (
     <div className="space-y-4">
@@ -169,12 +190,14 @@ export function RunPayrollPanel() {
               ))}
             </div>
             <div className="mt-5 flex flex-wrap justify-end gap-2">
-              <Button size="sm">Process Payroll</Button>
-              <Button size="sm" variant="outline">
+              <Button size="sm" disabled={locked} onClick={() => { setStartStage(undefined); setWizardOpen(true); }}>
+                {locked ? 'Payroll Locked' : processed ? 'Continue Payroll' : 'Process Payroll'}
+              </Button>
+              <Button size="sm" variant="outline" disabled={!processed} onClick={() => { setStartStage(3); setWizardOpen(true); }}>
                 Review all employees
               </Button>
-              <Button size="sm" variant="outline" disabled={cycle.status !== 'completed'}>
-                Lock Payroll
+              <Button size="sm" variant="outline" disabled={!processed || locked} onClick={() => { setStartStage(3); setWizardOpen(true); }}>
+                {locked ? 'Locked' : 'Lock Payroll'}
               </Button>
             </div>
           </CardContent>
@@ -203,6 +226,20 @@ export function RunPayrollPanel() {
           </CardContent>
         </Card>
       </div>
+      <ProcessPayrollWizard
+        open={wizardOpen}
+        onClose={() => setWizardOpen(false)}
+        cycleLabel={cycle.label}
+        rangeLabel={cycle.rangeLabel}
+        calendarDays={cycle.calendarDays}
+        employees={orgPeople}
+        steps={baseSummary.steps}
+        initialStage={startStage}
+        processed={processed}
+        locked={locked}
+        onProcessed={() => setProcessedIds((ids) => (ids.includes(cycle.id) ? ids : [...ids, cycle.id]))}
+        onLocked={() => setLockedIds((ids) => (ids.includes(cycle.id) ? ids : [...ids, cycle.id]))}
+      />
     </div>
   );
 }
